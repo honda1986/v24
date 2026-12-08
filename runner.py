@@ -428,11 +428,69 @@ class Task:
 
     def pull_v22(self):
         if self.v22 and os.path.isdir(os.path.join(self.v22, ".git")):
-            ok, out = git(self.v22, "pull", "-q", "--ff-only")
+            clear_stale_lock(self.v22, self.log)
+            # ★PC が Kファイルを足して commit していることがある（fetch_kfile）ので rebase で取り込む
+            ok, out = git(self.v22, "pull", "-q", "--rebase", "--autostash")
             self.log("  v22 を取り込みました" if ok
                      else f"  v22 を取り込めず: {out.strip()[:120]}")
         return (os.path.join(self.v22 or "../v22", "kfile"),
                 os.path.join(self.v22 or "../v22", "raw"))
+
+    def fetch_kfile(self, days=30):
+        """Kファイル（競走成績）を PC で取って v22 に push する（2026-12-09〜）。足した日数を返す
+
+        ★公式の Kファイル置き場（www1.mbrace.or.jp）が GitHub Actions を 403 で断るようになり、
+          v22 の kfile daily は 11/18 を最後に1件も足せていない（ジョブは「成功」と出る）。
+          v24 はモーター純度・結果を Kファイルから作るので「モーター純度が古すぎます」で予想を止めていた。
+          PC からは届くので、v22 の kfile.py をそのまま PC で回す。既にある日は飛ばす（直近 days 日）。
+          v22 に push すれば、GitHub の予備運転も v23 も今までどおり v22 の Kファイルを読める。
+        """
+        v22 = self.v22
+        if not v22 or not os.path.isfile(os.path.join(v22, "kfile.py")):
+            self.log("  ★v22 の kfile.py が見当たらないので、Kファイルを取れません")
+            return 0
+        clear_stale_lock(v22, self.log)
+
+        def run(args, timeout):
+            try:
+                p = subprocess.run([self.python, *args], cwd=v22, capture_output=True, text=True,
+                                   encoding="utf-8", errors="replace", timeout=timeout)
+            except subprocess.TimeoutExpired:
+                self.log(f"  ★{args[0]} は{timeout}秒で切りました")
+                return False, ""
+            return p.returncode == 0, (p.stdout or "") + (p.stderr or "")
+        # LZH の展開に lhafile が要る（Windows 用の wheel がある）。無ければ1回だけ入れる
+        if not run(["-c", "import lhafile"], 60)[0]:
+            ok, out = run(["-m", "pip", "install", "-q", "lhafile"], 300)
+            self.log("  lhafile を入れました" if ok else f"  ★lhafile を入れられず: {out.strip()[-200:]}")
+        before = set(os.listdir(os.path.join(v22, "kfile"))) if os.path.isdir(os.path.join(v22, "kfile")) else set()
+        ok, out = run(["kfile.py", "--days", str(days), "--workers", "3", "--gap", "1.0"], 900)
+        for line in out.splitlines()[-6:]:
+            self.log("  | " + line)
+        after = set(os.listdir(os.path.join(v22, "kfile"))) if os.path.isdir(os.path.join(v22, "kfile")) else set()
+        added = sorted(after - before)
+        if not added:
+            return 0
+        self.log(f"  Kファイルを {len(added)}日ぶん足しました（{added[0][:8]}〜{added[-1][:8]}）")
+        if self.dry:
+            return len(added)
+        ensure_identity(v22)
+        git(v22, "add", "kfile")
+        ok, out = git(v22, "commit", "-q", "-m", f"kfile: {now_jst():%Y-%m-%d} (PC)")
+        if not ok:
+            self.log(f"  ★v22 に commit できず: {out.strip()[:200]}")
+            return len(added)
+        for _ in range(3):
+            if git(v22, "pull", "-q", "--rebase", "--autostash")[0]:
+                ok, out = git(v22, "push", "-q", "origin", "HEAD:main")
+                if ok:
+                    self.log("  v22 に Kファイルを push しました")
+                    return len(added)
+                self.log(f"  ★v22 に push できず（手元では使えます）: {out.strip()[:200]}")
+            else:
+                git(v22, "rebase", "--abort")
+            time.sleep(5)
+        return len(added)
 
     # prefetch.yml: python prefetch.py || true
     def prefetch(self):
@@ -443,6 +501,10 @@ class Task:
         #   丸1日遅れて（D+2 の朝に）入っていた。settle は未確定の組だけを
         #   埋めるので、何度回しても同じ結果になる。
         kfile, raw = self.pull_v22()
+        # ★Kファイルは PC で取る（fetch_kfile）。朝の motor より後に足せた日は、ここでモーター純度も作り直す
+        if self.fetch_kfile():
+            self.run_py("motor.py", "--kfile", kfile, "--days", "400",
+                        "--out", "motor/latest.json", check=False)
         self.run_py("settle.py", "--kfile", kfile, "--raw", raw, check=False)
         self.run_py("calib.py", "--kfile", kfile, check=False)     # 予想の精度
         return f"prefetch: {now_jst():%Y%m%d-%H%M}"
@@ -450,6 +512,7 @@ class Task:
     # motor.yml: v22 を取り込む → motor.py → settle.py
     def motor(self):
         kfile, raw = self.pull_v22()
+        self.fetch_kfile()                  # ★Kファイルは PC で取る（GitHub は 403 で断られる）
         # ★settle は motor と関係が無いので、motor が転んでも必ず走らせる。
         #   前は motor.py の失敗や「500人未満」で例外を投げ、settle まで
         #   届かなかった。結果（的中・払戻）が入らない原因になる。

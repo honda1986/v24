@@ -510,3 +510,50 @@ class TestStaleLock(unittest.TestCase):
     def test_印が無ければ何もしない(self):
         self.assertFalse(runner.clear_stale_lock(self.tmp, self.lines.append))
         self.assertEqual(self.lines, [])
+
+
+class TestFetchKfile(unittest.TestCase):
+    """Kファイルを PC で取って v22 に push する（2026-12-09〜。GitHub は 403 で断られる）"""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        bare = os.path.join(self.tmp, "origin.git")
+        self.v22 = os.path.join(self.tmp, "v22")
+        env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+        run = lambda *a, cwd=None: subprocess.run(["git", *a], cwd=cwd, env=env, capture_output=True, check=True)
+        run("init", "-q", "--bare", "-b", "main", bare)
+        run("clone", "-q", bare, self.v22)
+        run("checkout", "-q", "-b", "main", cwd=self.v22)
+        os.makedirs(os.path.join(self.v22, "kfile"))
+        with open(os.path.join(self.v22, "kfile", "20261117.json.gz"), "w") as f:
+            f.write("old")
+        with open(os.path.join(self.v22, "kfile.py"), "w") as f:      # 1日ぶん足すだけの見本
+            f.write("import os\nopen(os.path.join('kfile','20261208.json.gz'),'w').write('new')\nprint('完了 成功1')\n")
+        with open(os.path.join(self.v22, "lhafile.py"), "w") as f:    # pip で入れに行かないように
+            f.write("")
+        run("-c", "user.name=t", "-c", "user.email=t@t", "add", "-A", cwd=self.v22)
+        run("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "init", cwd=self.v22)
+        run("push", "-q", "origin", "main", cwd=self.v22)
+        self.bare, self.run = bare, run
+        self.lines = []
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_足して_v22_に_push(self):
+        t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
+        self.assertEqual(t.fetch_kfile(), 1)
+        out = self.run("log", "-1", "--format=%s %an", cwd=self.bare).stdout.decode()
+        self.assertIn("kfile:", out)
+        self.assertTrue(any("push しました" in x for x in self.lines))
+
+    def test_増えなければ何もしない(self):
+        with open(os.path.join(self.v22, "kfile.py"), "w") as f:
+            f.write("print('既存は飛ばす')\n")
+        t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
+        self.assertEqual(t.fetch_kfile(), 0)
+
+    def test_v22_が無ければ取らない(self):
+        t = runner.Task(self.tmp, python=sys.executable, v22=os.path.join(self.tmp, "none"), log=self.lines.append)
+        self.assertEqual(t.fetch_kfile(), 0)
+        self.assertTrue(any("見当たらない" in x for x in self.lines))
