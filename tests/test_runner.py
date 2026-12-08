@@ -477,3 +477,36 @@ class TestWorkflows(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestStaleLock(unittest.TestCase):
+    """強制終了で残った .git/index.lock（2026-11-29〜12-09 に PC で起きた）"""
+
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.tmp, ".git"))
+        self.lk = os.path.join(self.tmp, ".git", "index.lock")
+        self.lines = []
+
+    def tearDown(self):
+        import shutil
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_古い印は消す(self):
+        import time
+        open(self.lk, "w").close()
+        t = time.time() - 30 * 60
+        os.utime(self.lk, (t, t))
+        self.assertTrue(runner.clear_stale_lock(self.tmp, self.lines.append))
+        self.assertFalse(os.path.exists(self.lk))
+        self.assertTrue(any("消しました" in x for x in self.lines))
+
+    def test_新しい印は残す(self):
+        open(self.lk, "w").close()
+        self.assertFalse(runner.clear_stale_lock(self.tmp, self.lines.append))
+        self.assertTrue(os.path.exists(self.lk))
+
+    def test_印が無ければ何もしない(self):
+        self.assertFalse(runner.clear_stale_lock(self.tmp, self.lines.append))
+        self.assertEqual(self.lines, [])
