@@ -1962,3 +1962,19 @@ uchisankaku が戻れば自動でそちらを使う。
 - v24 の `v23pc.py`: PC の yosou の回（3分おき、10分で切られる）のあとに、残りの時間で15分ごとに v23 の yosou.py を回して
   push する（`C:\boat\v23` に clone）。通知の宛先は `NTFY_TOPIC_V23`、無ければ `NTFY_TOPIC`
 - v23 の `yosou.yml`: PC の心拍 `yosou/pc_alive.json` が20分以内なら何もしない。PC が止まれば引き継ぐ（公式に届けば動く）
+
+## 37. 11/21〜12/9 に v24 が止まっていた（2026-12-09）
+
+**起きたこと**（2つが重なっていた）
+1. **Kファイルが 11/17 で止まった。** 公式の Kファイル置き場（www1.mbrace.or.jp）が GitHub Actions を 403 で断るようになり、
+   v22 の kfile daily は 11/18 を最後に1件も足せていなかった（ジョブは「成功」と出る）。v24 はモーター純度を Kファイルから
+   作るので、予備運転は毎回「モーター純度が古すぎます」で予想を止め、結果（的中・払戻）も 11/18 から入っていない
+2. **PC が v24 に書き込めなかった。** PC の v24 の `.git/index.lock`（git の作業中の印）が 11/29 01:23 から残り、
+   fetch だけ通って reset・add・commit が黙って失敗し続けた。runner はその失敗をログに出さず「変更なし」で終わっていた。
+   同じ PC から v23 には push できていたので、v23 経由の診断（boatrace-appV23 の pcdiag.py）で分かった
+
+**直し方**
+- v23 の pcdiag.py: PC で回るとき、v24 の60分より古い index.lock を消す（12/9）
+- runner.py: 20分より古い index.lock は消してから進む（`clear_stale_lock`）。reset・commit の失敗は★でログに出す
+- runner.py: **Kファイルは PC で取る**（`Task.fetch_kfile`。v22 の kfile.py を PC で回して v22 に push。直近30日の
+  無い日だけ）。motor（6:00）と prefetch（7・10・13時）で回す。prefetch で足せた日はモーター純度も作り直す
