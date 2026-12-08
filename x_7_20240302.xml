@@ -1,0 +1,57 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="Shift_JIS">
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="cache-control" content="no-cache" />
+    <meta http-equiv="expires" content="0" />
+    <title>Not Found｜BOAT RACE蒲郡オフィシャルサイト@404@</title>
+    <meta name="viewport" content="user-scalable=no" />
+    <!-- ビューポート設定 -->
+    <script type="text/javascript" src="https://www.gamagori-kyotei.com/js/monaca.viewport.js"></script>
+    <script type="text/javascript">
+        monaca.viewport({
+            width : 640
+        });
+    </script>
+    <style type="text/css">
+        html {
+            height: 100%;
+            width: 100%;
+            margin: 0px;
+            padding: 0px;
+        }
+        body {
+            height: 100%;
+            width: 100%;
+            margin: 0px;
+            padding: 0px;
+            background-image: url(../common_img/bg.jpg);
+            background-repeat: repeat-x;
+            background-position: center top;
+            background-color: #F2F2F2;
+        }
+        #error {
+            width:600px;
+            text-align:center;
+            height: 500px;
+            margin-top: -250px;
+            position: absolute;
+            top: 50%;
+            margin-left: -300px;
+            left: 50%;
+        }
+        a img {
+            border: none;
+        }
+    </style>
+</head>
+<body>
+<div id="wrapper">
+    <div id="error">
+        <img src="https://www.gamagori-kyotei.com/images/404.png" alt="404 NOT FOUND" />
+        <a href="https://www.gamagori-kyotei.com/"><img src="https://www.gamagori-kyotei.com/images/b_home.png" alt="ホームへ戻る" /></a>
+    </div>
+</div>
+</body>
+</html>

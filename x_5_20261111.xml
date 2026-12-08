@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+				<!-- 20211026 -->
+		<!-- Google Tag Manager -->
+		<script>
+			(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-WLGCNLZ');
+		</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20211026 -->
+
+		<title>ボートレース多摩川 Official Site</title>
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<meta name="description" content="ボートレース多摩川のオフィシャルウェブサイトです。レースライブ、リプレイ映像や最新レース情報をはじめとした様々な情報を掲載しています。" />
+		<meta name="keywords" content="ボートレース多摩川,多摩川競艇,多摩川,ボートレース,静波まつり,アイドルフェス,たまがわ,ボートピア大郷,是政式,ポイント生活" />
+
+		<meta name="author" content="BoatRace Tamagawa" lang="ja" />
+		<meta name="copyright" content="Copyrights (C) 2015 BoatRace Tamagawa All Rights Reserved." />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+		
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.0.15">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.0.15">
+		<link rel="stylesheet" href="/resources/assets/css/common05.css?ver=1.0.15">
+		<link rel="stylesheet" href="/resources/assets/css/main.min.css?ver=1.0.15">
+		
+		<!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script> -->
+		<!-- <script>window.jQuery || document.write('<script src="/resources/assets/js/jquery-3.6.0.min.js"><\/script>')</script> -->
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common05.js?ver=1.0.4"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.0.4"></script>
+		
+
+	</head>
+
+	<body class="race-open">
+		<!-- 20211026 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLGCNLZ"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20211026 -->
+
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="w_fill">
+			<div id="c_header_info" class="w_content">
+				<!-- ★★★ タイトル ★★★ -->
+				<a id="c_header_info_jotitle" class="a_hover_opacity" href="/"><img src="/cdn/pc/images/common/logo_header.png" alt="BOAT RACE 多摩川"></a>
+				<!-- ★★★ 静波まつり ★★★ -->
+				<div id="c_header_matsuri"><span class="-open"></span></div>
+				<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+				<div id="c_header_dateinfo">
+					<div id="c_header_dateinfo_state" class="-open">開催中</div>
+					<div id="c_header_dateinfo_date"  ><span class="item_date">12/09</span><span class="item_day week">水</span></div>
+					<div id="c_header_dateinfo_kaimon"  >開門時間　09:30</div>				</div>
+				<!-- ★★★ 発売情報 ★★★ -->
+				
+<!-- ▼▼▼ 発売エリアレイアウト生成 ▼▼▼ -->
+<table id="c_header_hatsubai">
+	<thead>
+		<tr><th colspan="4">本日の場間場外発売</th></tr>
+	</thead> 
+	<tbody>
+		<tr>				<td>
+					<span class="jo">蒲郡</span>
+					<span class="par-ico_grade col-G1">ＧⅠ</span>
+					<span class='mark icon_nighter'></span>
+				</td>				<td>
+					<span class="jo">三国</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark icon_morning'></span>
+				</td>				<td>
+					<span class="jo">鳴門</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark icon_morning'></span>
+				</td>				<td>
+					<span class="jo">戸田</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark'></span>
+				</td></tr><tr>				<td>
+					<span class="jo">常滑</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark'></span>
+				</td>				<td>
+					<span class="jo">尼崎</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark icon_ladies'></span><span class='mark'></span>
+				</td>				<td>
+					<span class="jo">福岡</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark'></span>
+				</td>				<td>
+					<span class="jo">丸亀</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark icon_nighter'></span>
+				</td></tr><tr>				<td>
+					<span class="jo">下関</span>
+					<span class="par-ico_grade col-IP">一般</span>
+					<span class='mark icon_nighter'></span>
+				</td><td></td><td></td><td></td></tr>	</tbody>
+</table>
+<!-- ▲▲▲ 発売エリアレイアウト生成 ▲▲▲ -->			</div>
+			<!-- ★★★ ヘッダーメニュー ★★★ -->
+			<div id="c_header_menu" class="w_fill">
+				<nav class="w_content">
+					<div class="c_header_menu_main_block"> 
+<h5>レース情報</h5> 
+<ul> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+</ul> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5>データファイル</h5> 
+<ul> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/racers/">インタビュー・東京支部選手一覧</a></li> 
+</ul> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5>開催日程</h5> 
+<ul> 
+<li><a href="/modules/cal/">開催日程（本場）</a></li> 
+<li><a href="/modules/osato/">開催日程（BTS大郷）</a></li> 
+<li><a href="http://bp-ichihara.com/data.html" rel="noopener" target="_blank">開催日程（BTS市原）</a></li> 
+</ul> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5>アクセス・施設ガイド</h5> 
+<ul> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設ガイド</a></li> 
+</ul> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5>インフォメーション</h5> 
+<ul> 
+<li><a href="/modules/news/">お知らせ</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="https://koremasasiki.jp/cgcm/pc/index.php" rel="noopener" target="_blank">是政式ポイント生活</a></li> 
+<li><a href="/modules/news/?page=index_dento">電話投票キャンペーン</a></li> 
+</ul> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5>各種サービス</h5> 
+<ul> 
+<li><a href="/modules/service/">全国総合払戻サービス</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレスカード</a></li> 
+</ul> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+				</nav>
+			</div>
+
+					</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+			<!-- ここからパンくず ▶▶▶ -->
+							<div class="breadcrumbs">
+					<ul class="w_content"><li><a href="/" alt="トップを開く">ホーム</a></li>
+<li>エラー</li>
+</ul>
+				</div>
+							<main>
+<section id="com_content_wrapper" class="w_fill"><div class="com_content w_content box_shadow"><div class="category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.0.15' type='text/css'><div class="sorry_contents">                <div class="sorry error">
+                    <div class="sorry_info">
+                        <h3 class="sorry__title"><span class="sorry__404">404</span>NOT FOUND</h3>
+                        <p>お探しのページは見つかりませんでした。<br/>サイトTOPページよりご覧ください。</p>
+                        <div class="sorry_link_wrap"><a href="/index.php" class="par-btn01 box_shadow left_arrow">TOPページに戻る</a></div>
+                    </div>
+                    <div class="sorry_mascot">
+                        <img src="/cdn/pc/images/sorry/img_apology_matsuri_pc.png">
+                    </div>     
+                </div></div></div></div></section>			</main>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">
+			<div id="c_footer_banner" class="w_fill">
+				<!-- ◀◀◀ フッターバナーを表示します(共通部分) -->
+								<div id="c_footer_banner_area" class="w_content">
+					<div id="c_footer_banner_box">
+						<div class="footer_banner_list js-footerbanner">
+							<div>						<a href="https://bp-shisetsu.co.jp/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/bnr_oosato.png" alt="ボートレース大郷"></a></div><div>						<a href="http://bp-ichihara.com/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/bnr_ichikawa.png" alt="ボートレース市川"></a></div><div>						<a href="/modules/news/?news_id=000072" target="_self"><img src="/uploads/cdn/banner/footer_banner/data/gamble_20220403.jpg" alt="ギャンブル依存症"></a></div><div>						<a href="https://gamble-shindan.com/?utm_source=sitelink&utm_medium=banner&utm_campaign=boatrace202203" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/selfcheck.png" alt="セルフチェック"></a></div><div>						<a href="https://www.youtube.com/channel/UCg9mlxiEev-8xIg0rDAwlKA/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/Vtuber.png" alt="Vtuber"></a></div><div>						<a href="https://www.e-printservice.net/shohin/syussouhyou_print" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/es_flow_yoko.jpg" alt="コンビニ出走表"></a></div><div>						<a href="https://www.nta.go.jp/publication/pamph/shotoku/kakuteishinkokukankei/koueikyougi/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/haraimodoshi_160_40.png" alt="公営競技の払戻金"></a></div><div>						<a href="http://www.wakeyclub.com/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/footerbana_03.jpg" alt="ファンクラブWakeyClub"></a></div><div>						<a href="https://twitter.com/tamagaw70816228" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/footerbana_13.jpg" alt="ツイッター"></a></div><div>						<a href="/modules/other/?page=index_links" target="_self"><img src="/uploads/cdn/banner/footer_banner/data/footerbana_05.jpg" alt="リンク集"></a></div><div>						<a href="https://www.youtube.com/channel/UC4lvZQUptR8m5VDSu49xCGQ" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/youtube.jpg" alt="YouTube"></a></div><div>						<a href="https://www.boatrace.jp/bosyu/?utm_source=link&utm_medium=tb05&utm_campaign=tbnew" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/bnr_net.png" alt="ネット投票会員"></a></div><div>						<a href="https://br-racers.jp" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/20240105_racemeikan.png" alt="2024年レーサー名鑑"></a></div><div>						<a href="https://boatcast.jp/?utm_source=tamagawa&utm_medium=HP%2FBB&utm_campaign=boatcast&utm_id=banner" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/2024boatcast.png" alt="BOATCAST"></a></div><div>						<a href="https://www.boatrace.jp/extent/common/en/" target="_blank"><img src="/uploads/cdn/banner/footer_banner/data/br_english.png" alt="ボートレース振興会英語サイト"></a></div>						</div>
+					</div>
+					<input type="button" class="c_btn_slider_arrow_l" />
+					<input type="button" class="c_btn_slider_arrow_r" />
+				</div>
+			</div>
+			<nav id="c_footer_menu" class="w_fill">
+				<nav id="c_footer_menu_main" class="w_content">
+					<div class="c_footer_menu_main_block"> 
+<h5>レース情報</h5> 
+<ul> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果<br/>・前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5>データファイル</h5> 
+<ul> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/racers/">インタビュー・<br/>東京支部選手一覧</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5>開催日程</h5> 
+<ul> 
+<li><a href="/modules/cal/">開催日程（本場）</a></li> 
+<li><a href="/modules/osato/">開催日程（BTS大郷）</a></li> 
+<li><a href="http://bp-ichihara.com/data.html" rel="noopener" target="_blank">開催日程（BTS市原）</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5>アクセス・施設ガイド</h5> 
+<ul> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設ガイド</a></li> 
+</ul> 
+<h5>インフォメーション</h5> 
+<ul> 
+<li><a href="/modules/news/">お知らせ</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="https://koremasasiki.jp/cgcm/pc/index.php" rel="noopener" target="_blank">是政式ポイント生活</a></li> 
+<li><a href="/modules/news/?page=index_dento">電話投票キャンペーン</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5>各種サービス</h5> 
+<ul> 
+<li><a href="/modules/service/">全国総合払戻サービス</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレスカード</a></li> 
+</ul> 
+</div><!-- ◀◀◀ フッターメニューを表示します(共通部分) -->
+				</nav>
+				<div id="c_footer_menu_other">
+					<div class="w_content">
+						<a class="c_footer_menu_other_link" href="/modules/other/">よくある質問</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/entry/contact/">お問い合わせ</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/entry/racevideo/">レース映像の使用について</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/entry/videoshoot/">YouTube等の動画撮影について</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_pinfo">プライバシーポリシー</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_kankyo">推奨環境</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_links">リンク集</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_oudan">選手応援用横断幕について</a>
+					</div>
+				</div>
+				<div id="c_footer_menu_general" class="w_content">
+					<a id="c_footer_menu_general_jotitle" href="/"><img src="/cdn/pc/images/common/logo_footer_white.png" alt="BOAT RACE 多摩川"></a><!--
+					--><a id="c_footer_menu_general_icon" class="icon_twitter" href="https://twitter.com/tamagaw70816228" rel="noopener" target="_blank">twitter</a><!--
+					--><a id="c_footer_menu_general_icon" class="icon_instagram" href="https://www.instagram.com/boatrace.tamagawa/" rel="noopener" target="_blank">instagram</a><!--
+					--><a id="c_footer_menu_general_icon" class="icon_youtube" href="https://www.youtube.com/channel/UC4lvZQUptR8m5VDSu49xCGQ?view_as=subscriber" rel="noopener" target="_blank">YouTube</a><!--
+					--><a id="c_footer_menu_general_icon" class="icon_line" href="https://page.line.me/457kmviy?openQrModal=true" rel="noopener" target="_blank">LINE</a><!--
+					--><a id="c_footer_menu_general_icon" class="icon_tiktok" href="https://www.tiktok.com/@br.tamagawa05" target="_blank">facebook</a>
+					<div id="c_footer_copy">
+						<address>© BOAT RACE TAMAGAWA All rights reserved.</address>
+					</div>
+				</div>
+			</nav>
+		</footer>
+		<script>
+			$('.js-footerbanner').slick({
+				swipe: false,
+				slidesToShow: 5,
+				slidesToScroll: 5,
+				prevArrow: '<button class="slick-prev slick-arrow"></button>',
+				nextArrow: '<button class="slick-next slick-arrow"></button>'
+			});
+		</script>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

@@ -1,0 +1,586 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no" />
+    <title>404エラー｜ボートレース児島オフィシャルウェブサイト</title>
+    <meta name="Keywords" content="児島競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレース児島,ボートレース,児島,ボートレース場,中国,岡山">
+    <meta name="Description" content="ボートレース児島の公式サイトです。レースライブをはじめとした映像配信やリアルタイムレース情報、最新トピックスなどボートレース児島を楽しめる情報が満載です。">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--WEBfont-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@100;300;400;500;700;900&family=Noto+Serif+JP:wght@200;300;400;500;600;700;900&family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <!--Adobe-font-->
+    <script>
+        (function (d) {
+            var config = {
+                kitId: 'mbq4iuj',
+                scriptTimeout: 3000,
+                async: true
+            },
+            h = d.documentElement, t = setTimeout(function () { h.className = h.className.replace(/bwf-loadingb/g, "") + " wf-inactive"; }, config.scriptTimeout), tk = d.createElement("script"), f = false, s = d.getElementsByTagName("script")[0], a; h.className += " wf-loading"; tk.src = 'https://use.typekit.net/' + config.kitId + '.js'; tk.async = true; tk.onload = tk.onreadystatechange = function () { a = this.readyState; if (f || a && a != "complete" && a != "loaded") return; f = true; clearTimeout(t); try { Typekit.load(config) } catch (e) { } }; s.parentNode.insertBefore(tk, s)
+        })(document);
+    </script>
+    <link rel="stylesheet" href="https://www.kojimaboat.jp/css/reset.css" />
+    <link rel="stylesheet" href="https://www.kojimaboat.jp/css/common.css" />
+    <link rel="stylesheet" href="https://www.kojimaboat.jp/css/contents.css" />
+    <link rel="stylesheet" href="https://www.kojimaboat.jp/css/error.css" />
+    <link rel="stylesheet" href="https://www.kojimaboat.jp/css/swiper.css" />
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/viewport.js"></script>
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/jquery-3.5.1.min.js"></script>
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/kaisai_system.js"></script>
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/jquery.marquee.js"></script>
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/swiper.js"></script>
+</head>
+<body>
+    <div id="wrapper">
+        <!-- MENU -->
+        <div id="menu_wrap" class="pc_only">
+    <div id="main_menu">
+        <ul class="accordion">
+            <li class="tab cat01">
+                <div class="category">
+                    <h4>01</h4>
+                    <h5>RACE GUIDE</h5>
+                    <div class="cha"></div>
+                </div>
+                <div class="content_menu">
+                    <ul>
+                        <li>
+                            <a href="/01cal/cal.htm">開催日程</a>
+                        </li>
+                        <li>
+                            <a href="/asp/htmlmade/Race/Tenbo/16/jumper.htm">レース展望・出場予定選手</a>
+                        </li>
+                        <li>
+                            <a href="/s_pdf/s_pdf.htm">出走表・予想紙PDF</a>
+                        </li>
+                        <li>
+                            <a href="/01motor/01motor.htm">モーター抽選結果</a>
+                        </li>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/rank/rank.htm">得点ランキング</a>
+                        </li>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/course/course.htm">進入コース別情報選手成績</a>
+                        </li>
+                        <li>
+                            <a href="/asp/kojima/replay/replay.php">レースリプレイ一覧</a>
+                        </li>
+                        <li>
+                            <a href="/asp/kojima/02kekka/kekka.php">レース結果一覧</a>
+                        </li>
+                        <li>
+                            <a href="/01shiomi/shiomi.htm">潮汐表</a>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </li>
+            <li class="tab cat02">
+                <div class="category">
+                    <h4>02</h4>
+                    <h5>DATA</h5>
+                    <div class="cha"></div>
+                </div>
+                <div class="content_menu">
+                    <ul>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/motor/motor02.htm">モーター＆ボートデータ</a>
+                        </li>
+                        <li>
+                            <a href="/02deme/deme.htm">出目・高配当ランキング</a>
+                        </li>
+                        <li>
+                            <a href="/01suimen/01suimen.htm">水面特性・進入コース別情報</a>
+                        </li>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/kikaku/kikaku.htm">企画レースデータ</a>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </li>
+            <li class="tab cat03">
+                <div class="category">
+                    <h4>03</h4>
+                    <h5>OKAYAMA RACERS</h5>
+                    <div class="cha"></div>
+                </div>
+                <div class="content_menu">
+                    <ul>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/meikan/meikan.htm">選手名鑑</a>
+                        </li>
+                        <li>
+                            <a href="/rookie.html">フレッシュルーキー・トップルーキー紹介</a>
+                        </li>
+                        <li>
+                            <a href="/asp/htmlmade/kojima/today_syussou/touban.htm">岡山支部・本日の出走予定</a>
+                        </li>
+                        <li>
+                            <a href="/asp/kojima/winner/win.php">岡山支部・優勝報告</a>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </li>
+            <li class="tab cat04">
+                <div class="category">
+                    <h4>04</h4>
+                    <h5>ACCESS</h5>
+                    <div class="cha"></div>
+                </div>
+                <div class="content_menu">
+                    <ul>
+                        <li>
+                            <a href="/access.html">交通アクセス</a>
+                        </li>
+                        <li>
+                            <a href="/facilities.html">施設ガイド</a>
+                        </li>
+                        <li>
+                            <a href="/seat.html">有料指定席</a>
+                        </li>
+                        <li>
+                            <a href="/gourmet.html">フードコート</a>
+                        </li>
+                        <li>
+                            <a href="/boatpier.html">外向発売所「児島ガァ～コピア」</a>
+                        </li>
+                        <li>
+                            <a href="/ticketshop.html">BTS松江・井原・岡山わけ</a>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </li>
+            <li class="tab cat05">
+                <div class="category">
+                    <h4>05</h4>
+                    <h5>INFO&amp;SERVICE</h5>
+                    <div class="cha"></div>
+                </div>
+                <div class="content_menu">
+                    <ul>
+                        <li>
+                            <a href="/00info/00info.htm">インフォメーション</a>
+                        </li>
+                        <li>
+                            <a href="/03event/event.htm">イベント・ファンサービス</a>
+                        </li>
+                        <li>
+                            <a href="/net_guide.html">ネット投票ガイド</a>
+                        </li>
+                        <li>
+                            <a href="/beginner_guide.html">初心者ガイド</a>
+                        </li>
+                        <li>
+                            <a href="/jump/telepo.html" target="_blank">児島テレポイント倶楽部</a>
+                        </li>
+                        <li>
+                            <a href="/cashless.html">キャッシュレスカード</a>
+                        </li>
+                        <li>
+                            <a href="/club.html">児島サポーターズ倶楽部</a>
+                        </li>
+                        <li>
+                            <a href="/movies.html">MOVIE集</a>
+                        </li>
+                        <li>
+                            <a href="/commentator.html">専属解説者紹介</a>
+                        </li>
+                        <div class="clear"></div>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <div id="sonota">
+        <ul>
+            <li>
+                <a href="/qna.html">よくある質問</a>
+            </li>
+            <li>
+                <a href="/sitemap.html">サイトマップ</a>
+            </li>
+            <li>
+                <a href="/policy.html">プライバシーポリシー</a>
+            </li>
+            <li>
+                <a href="/site.html">当サイトについて</a>
+            </li>
+            <li>
+                <a href="https://secure.boatrace-sp.com/contact_form/16/input" target="_blank">お問い合わせ</a>
+            </li>
+        </ul>
+    </div>
+    <div class="clear"></div>
+</div>
+<!-- MENU -->
+<div id="menu_wrap" class="sp_only">
+    <div id="main_menu" class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide" id="cat01">
+                <div class="category">
+                    <h4>01</h4>
+                    <h5>RACE GUIDE</h5>
+                    <div class="cha"></div>
+                </div>
+                <ul>
+                    <li>
+                        <a href="/01cal/cal.htm">開催日程</a>
+                    </li>
+                    <li>
+                        <a href="/asp/htmlmade/Race/Tenbo/16/jumper.htm">レース展望・出場予定選手</a>
+                    </li>
+                    <li>
+                        <a href="/s_pdf/s_pdf.htm">出走表・予想紙PDF</a>
+                    </li>
+                    <li>
+                        <a href="/01motor/01motor.htm">モーター抽選結果</a>
+                    </li>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/rank/rank.htm">得点ランキング</a>
+                    </li>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/course/course.htm">進入コース別情報選手成績</a>
+                    </li>
+                    <li>
+                        <a href="/asp/kojima/replay/replay.php">レースリプレイ一覧</a>
+                    </li>
+                    <li>
+                        <a href="/asp/kojima/02kekka/kekka.php">レース結果一覧</a>
+                    </li>
+                    <li>
+                        <a href="/01shiomi/shiomi.htm">潮汐表</a>
+                    </li>
+                    <div class="clear"></div>
+                </ul>
+            </div>
+            <div class="swiper-slide" id="cat02">
+                <div class="category">
+                    <h4>02</h4>
+                    <h5>DATA</h5>
+                    <div class="cha"></div>
+                </div>
+                <ul>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/motor/motor02.htm">モーター＆ボートデータ</a>
+                    </li>
+                    <li>
+                        <a href="/02deme/deme.htm">出目・高配当ランキング</a>
+                    </li>
+                    <li>
+                        <a href="/01suimen/01suimen.htm">水面特性・進入コース別情報</a>
+                    </li>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/kikaku/kikaku.htm">企画レースデータ</a>
+                    </li>
+                    <div class="clear"></div>
+                </ul>
+            </div>
+            <div class="swiper-slide" id="cat03">
+                <div class="category">
+                    <h4>03</h4>
+                    <h5>OKAYAMA RACERS</h5>
+                    <div class="cha"></div>
+                </div>
+                <ul>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/meikan/meikan.htm">選手名鑑</a>
+                    </li>
+                    <li>
+                        <a href="/rookie.html">フレッシュルーキー・トップルーキー紹介</a>
+                    </li>
+                    <li>
+                        <a href="/asp/htmlmade/kojima/today_syussou/touban.htm">岡山支部・本日の出走予定</a>
+                    </li>
+                    <li>
+                        <a href="/asp/kojima/winner/win.php">岡山支部・優勝報告</a>
+                    </li>
+                    <div class="clear"></div>
+                </ul>
+            </div>
+            <div class="swiper-slide" id="cat04">
+                <div class="category">
+                    <h4>04</h4>
+                    <h5>ACCESS</h5>
+                    <div class="cha"></div>
+                </div>
+                <ul>
+                    <li>
+                        <a href="/access.html">交通アクセス</a>
+                    </li>
+                    <li>
+                        <a href="/facilities.html">施設ガイド</a>
+                    </li>
+                    <li>
+                        <a href="/seat.html">有料指定席</a>
+                    </li>
+                    <li>
+                        <a href="/gourmet.html">フードコート</a>
+                    </li>
+                    <li>
+                        <a href="/boatpier.html">外向発売所「児島ガァ～コピア」</a>
+                    </li>
+                    <li>
+                        <a href="/ticketshop.html">BTS松江・井原・岡山わけ</a>
+                    </li>
+                    <div class="clear"></div>
+                </ul>
+            </div>
+            <div class="swiper-slide" id="cat05">
+                <div class="category">
+                    <h4>05</h4>
+                    <h5>INFO&amp;SERVICE</h5>
+                    <div class="cha"></div>
+                </div>
+                <ul>
+                    <li>
+                        <a href="/00info/00info.htm">インフォメーション</a>
+                    </li>
+                    <li>
+                        <a href="/03event/event.htm">イベント・ファンサービス</a>
+                    </li>
+                    <li>
+                        <a href="/net_guide.html">ネット投票ガイド</a>
+                    </li>
+                    <li>
+                        <a href="/beginner_guide.html">初心者ガイド</a>
+                    </li>
+                    <li>
+                        <a href="/jump/telepo.html" target="_blank">児島テレポイント倶楽部</a>
+                    </li>
+                    <li>
+                        <a href="/cashless.html">キャッシュレスカード</a>
+                    </li>
+                    <li>
+                        <a href="/club.html">児島サポーターズ倶楽部</a>
+                    </li>
+                    <li>
+                        <a href="/movies.html">MOVIE集</a>
+                    </li>
+                    <li>
+                        <a href="/commentator.html">専属解説者紹介</a>
+                    </li>
+                    <div class="clear"></div>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div id="sonota">
+        <ul>
+            <li>
+                <a href="/qna.html">よくある質問</a>
+            </li>
+            <li>
+                <a href="/sitemap.html">サイトマップ</a>
+            </li>
+            <li>
+                <a href="/policy.html">プライバシーポリシー</a>
+            </li>
+            <li>
+                <a href="/site.html">当サイトについて</a>
+            </li>
+            <li>
+                <a href="https://secure.boatrace-sp.com/contact_form/16/input" target="_blank">お問い合わせ</a>
+            </li>
+        </ul>
+        <div class="clear"></div>
+    </div>
+    <div class="foreign">
+        <ul>
+            <li>
+                <a href="/english.html" target="_blank">ENGLISH</a>
+            </li>
+            <li>
+                <a href="/cn_kan.html" target="_blank">CHANISE1</a>
+            </li>
+            <li>
+                <a href="/cn_han.html" target="_blank">CHANISE2</a>
+            </li>
+            <li>
+                <a href="/korean.html" target="_blank">KOREAN</a>
+            </li>
+            <div class="clear"></div>
+        </ul>
+    </div>
+    <div class="clear"></div>
+</div>
+
+<div id="header">
+    <div id="header_1">
+        <h1>
+            <a href="https://www.kojimaboat.jp/">ボートレース児島 16#</a>
+        </h1>
+        <div id="menu"></div>
+        <div id="todays2" class="pc_only">
+            <div class="date"></div>
+            <div class="time"></div>
+        </div>
+        <div class="sns">
+    <ul>
+        <li>
+            <a href="/jump/youtube.html" target="_blank">YOUTUBE</a>
+        </li>
+        <li>
+            <a href="/jump/facebook.html" target="_blank">facebook</a>
+        </li>
+        <li>
+            <a href="/jump/x.html" target="_blank">X</a>
+        </li>
+        <li>
+            <a href="/jump/instagram.html" target="_blank">INSTA</a>
+        </li>
+        <div class="clear"></div>
+    </ul>
+</div>
+        <div id="btn_vote" class="sp_only">
+            <a href="https://www.kojimaboat.jp/sp/jump/vote.html" target="_blank">ネット投票</a>
+        </div>
+        <div id="todays1">
+            <div class="state">開催中</div>
+            <div class="open">開門
+                <span>▶</span>9:45
+            </div>
+        </div>
+        <div id="todays1_2">
+            <div class="state">非開催</div>
+        </div>
+        <div id="todays1_3">
+            <div class="state">中止</div>
+        </div>
+        <div id="todays1_4">
+            <div class="state">中止順延</div>
+        </div>
+        <div class="foreign pc_only">
+    <ul>
+        <li>
+            <a href="/english.html" target="_blank">ENGLISH</a>
+        </li>
+        <li>
+            <a href="/cn_kan.html" target="_blank">CHANISE1</a>
+        </li>
+        <li>
+            <a href="/cn_han.html" target="_blank">CHANISE2</a>
+        </li>
+        <li>
+            <a href="/korean.html" target="_blank">KOREAN</a>
+        </li>
+        <div class="clear"></div>
+    </ul>
+</div>
+    </div>
+    <div id="header_2">
+        <div class="hikaisai_only next_race">
+            <dl>
+                <dt>NEXT RACE</dt>
+                <dd>
+                    <div class="count1">次節<br>まで</div>
+                    <div class="count2">1</div>
+                    <div class="count3">日</div>
+                </dd>
+            </dl>
+        </div>
+        <div id="race_tit">
+            <dl>
+                <dt class="grade_ip">一般
+                    <br class="sp_only">
+                    <span class="sp_only hikaisai_only">【次節】</span></dt>
+                <dd class="">
+                    <div><p>日本トーター杯</p></div>
+                    <span class="pc_only kaisai_only">|</span>
+                </dd>
+                <dt class="d_wh kaisai_only">
+                    <span class="pc_only kaisai_only">|</span>
+                    
+                    <span class="pc_only">|</span>
+                </dt>
+            </dl>
+            <dl class="schedule"><dt class="">12/10</dt><dd class="">木</dd><dt class="">11</dt><dd class="">金</dd><dt class="">12</dt><dd class=" sat">土</dd><dt class="">13</dt><dd class=" hol">日</dd><dt class="">14</dt><dd class="">月</dd><dt class="">15</dt><dd class="">火</dd></dl>
+                        <div class="clear"></div>
+        </div>
+        <div id="headline">
+            <ul id="marquee" class="marquee">
+                                                    <li><a href="https://www.kojimaboat.jp/00info/2026.htm#info2026_467" >１２月１０日（木）から開催の「日本トーター杯」初日から新燃料・新モーター・新ボートの使用、および...</a></li>
+                                    <li><a href="https://www.kojimaboat.jp/00info/2026.htm#info2026_475" >ついに、ボートレース児島にMoooviとGruunが2027年の秋にオープン！！</a></li>
+                                    <li><a href="https://www.kojimaboat.jp/00info/2026.htm#info2026_453" >無料駐車場の縮小について</a></li>
+                                    <li><a href="https://www.kojimaboat.jp/00info/2026.htm#info2026_449" >児島テレポイント倶楽部「12/18～BTS井原開設13周年記念競走」ポイントアップキャンペーン！</a></li>
+                            </ul>
+        </div>
+        <div class="clear"></div>
+    </div>
+    <!--#include virtual="/asp/kyogi/16/sp/sub_inf.htm"-->
+</div>
+
+		<div class="contents" id="error">
+            <div id="er404">
+                <div id="er404_btn"><a href="/">TOPパージへ</a></div>
+            </div>
+		</div>
+        <!---contents--->
+
+        <div class="clear"></div>
+        <div id="footer">©BOAT RACE KOJIMA All rights reserved.</div>
+    </div>
+    <!---#wrapper--->
+
+    <!---固定メニュー--->
+    <script>
+    const REDIRECT_LIST = {
+        'btn_cat01_1': '/01cal/cal.htm', //開催日程
+        'btn_cat01_2': '/asp/htmlmade/Race/Tenbo/16/jumper.htm', //レース展望
+        'btn_cat01_3': '/s_pdf/s_pdf.htm', //出走表・予想PDF
+        'btn_cat01_4': '/01motor/01motor.htm', //モーター抽選結果
+        'btn_cat01_5': '/asp/htmlmade/kojima/rank/rank.htm', //得点率ランキング
+        'btn_cat01_6': '/asp/htmlmade/kojima/course/course.htm', //進入コース別成績
+        'btn_cat01_7': '/asp/kojima/replay/replay.php', //レースリプレイ
+        'btn_cat01_8': '/asp/kojima/02kekka/kekka.php', //結果検索
+        'btn_cat01_9': '/01shiomi/shiomi.htm', //潮汐表
+
+        'btn_cat02_1': '/asp/htmlmade/kojima/motor/motor02.htm', //モーターデータ
+        'btn_cat02_2': '/02deme/deme.htm', //出目高配当
+        'btn_cat02_3': '/01suimen/01suimen.htm', //水面特性
+        'btn_cat02_4': '/asp/htmlmade/kojima/kikaku/kikaku.htm', //企画レースデータ
+
+        'btn_cat03_1': '/asp/htmlmade/kojima/meikan/meikan.htm', //選手名鑑
+        'btn_cat03_2': '/rookie.html', //ルーキー紹介
+        'btn_cat03_3': '/asp/htmlmade/kojima/today_syussou/touban.htm', //本日の出走予定
+        'btn_cat03_4': '/asp/kojima/winner/win.php', //優勝履歴
+
+        'btn_cat04_1': '/access.html', //アクセス
+        'btn_cat04_2': '/facilities.html', //施設ガイド
+        'btn_cat04_3': '/seat.html', //指定席ガイド
+        'btn_cat04_4': '/roku.html', //ROKU棟
+        'btn_cat04_5': '/boatpier.html', //外向発売所
+        'btn_cat04_6': '/ticketshop.html', //BTS紹介
+
+        'btn_cat05_1': '/00info/00info.htm', //インフォメーション
+        'btn_cat05_2': '/03event/event.htm', //イベント
+        'btn_cat05_3': '/net_guide.html', //投票ガイド
+        'btn_cat05_4': '/beginner_guide.html', //初心者ガイド
+        'btn_cat05_6': '/cashless.html', //キャッシュレスポイントカード
+        'btn_cat05_7': '/club.html', //ファンクラブ
+        'btn_cat05_8': '/movies.html', //ムービー集
+    };
+</script>
+<script src="/js/mymenu.js"></script>
+<div id="r_menu">
+    <ul id="float_menu" class="hikaisai">
+        <li id="btn_vote" class="pc_only">
+            <a href="/jump/vote.html" target="_blank">ネット投票</a>
+        </li>
+                    <li id="btn_cat01_7"><a href="/asp/kojima/replay/replay.php">　</a></li>
+            <li id="btn_cat01_8"><a href="/asp/kojima/02kekka/kekka.php">　</a></li>
+            <li id="btn_cat01_1"><a href="/01cal/cal.htm">　</a></li>
+            <li id="btn_cat05_2"><a href="/03event/event.htm">　</a></li>
+            </ul>
+    <div id="top">
+    </div>
+</div>
+
+    <script type="text/javascript" src="https://www.kojimaboat.jp/js/common.js"></script>
+</body>
+</html>

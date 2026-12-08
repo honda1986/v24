@@ -1,0 +1,375 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+				<!-- 20230925追加 -->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-P8KDMD7');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20230925追加 -->
+
+		<title>ボートレース三国 Official Site</title>
+		<!-- <meta name="viewport" content="width=device-width,initial-scale=1"> -->
+		<meta name="viewport" content="width=1600px">
+		<meta name="description" content="BOAT RACE 三国公式サイト。レース情報から最新のトピックスまでファン必見の情報が満載です。" />
+		<meta name="keywords" content="三国競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレース三国,ボートレース,三国,ボートレース場,福井" />
+
+		<meta name="author" content="BoatRace Mikuni" lang="ja" />
+		<meta name="copyright" content="© BOATRACE MIKUNI. All rights reserved." />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+		<link rel="shortcut icon" type="image/x-icon" href="/apple-touch-icon.png" />
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.0.20">
+		<link rel="stylesheet" href="/common_layout/css/font.css?ver=1.0.20">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.0.20">
+		<link rel="stylesheet" href="/resources/assets/css/common_parts.css?ver=1.0.20">
+		<link rel="stylesheet" href="/resources/assets/css/common10.css?ver=1.0.20">
+		<link rel="stylesheet" href="/resources/assets/css/main.min.css?ver=1.0.20">
+				
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common10.js?ver=1.0.1"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.0.1"></script>
+		
+	</head>
+
+	<body class="race-open body_">
+		<!-- 20230925追加 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src='https://www.googletagmanager.com/ns.html?id=GTM-P8KDMD7'height='0' width='0' style='display:none;visibility:hidden'></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20230925追加 -->
+
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="w_fill">
+			<div class="c_header_info_wrapper">
+				<div class="c_header_info w_content">
+					<div class="c_header_left_block state-open">
+						<!-- ★★★ ヘッダLogo ★★★ -->
+													<div class="c_header_jo_logo"><a class="header_jo_logo" href="/"><img src="/cdn/pc/images/common/img_logo_header.png" alt="BOATRACE 三国"></a>BOATRACE 三国</div>
+												<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+						<div class="c_header_dateinfo">
+							<div class="c_header_dateinfo_state">開催中!</div>
+							<div class="c_header_dateinfo_block"><div class="c_header_date"  ><span class="item_date">12/9</span><span class="item_weekday days-state-3">水</span></div><div class="c_header_kaimon"><span class="kaimon_ttl">開門時間</span><span class="kaimon_time">8:00</span></div></div>
+							<div class='c_header_start_tenji'>1R スタート展示<span class='start_time'>08:27</span></div>						</div>
+					</div>
+
+					<div class="c_header_right_block">
+					<!-- ★★★ 発売情報 ★★★ -->
+					
+<!-- ▼▼▼ 発売エリアレイアウト生成 ▼▼▼ -->
+<div class="c_header_hatsubai">
+    <div class="hatsubai_block jogai">
+        <div class="hatsubai_header">
+            <span class="item_title">場外発売</span>
+            <div class="item_kaimon">開門時間<span class="item_time">8:00</span></div>
+        </div>
+        <div class="hatsubai_data">
+            <ul class="hatsubai_data_list">
+                			<li>
+                <span class="item_jo">戸田</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-day'></i>
+				
+			</li>			<li>
+                <span class="item_jo">尼崎</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-day'></i>
+				<i class='mark is-lady'></i>
+			</li>            </ul>
+        </div>
+    </div>
+    <div class="hatsubai_block sotomuke">
+        <div class="hatsubai_header">
+            <span class="item_title">外向発売</span>
+            <div class="item_kaimon">開門時間<span class="item_time">8:00</span></div>
+        </div>
+        <div class="hatsubai_data">
+            <ul class="hatsubai_data_list">
+                			<li>
+                <span class="item_jo">蒲郡</span>
+                <span class="par-ico_grade col-G1">ＧⅠ</span>
+				<i class='mark is-nighter'></i>
+				
+			</li>			<li>
+                <span class="item_jo">鳴門</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-morning'></i>
+				
+			</li>			<li>
+                <span class="item_jo">戸田</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-day'></i>
+				
+			</li>			<li>
+                <span class="item_jo">多摩川</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-day'></i>
+				
+			</li>			<li>
+                <span class="item_jo">尼崎</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-day'></i>
+				<i class='mark is-lady'></i>
+			</li>			<li>
+                <span class="item_jo">丸亀</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-nighter'></i>
+				
+			</li>			<li>
+                <span class="item_jo">下関</span>
+                <span class="par-ico_grade col-IP">一般</span>
+				<i class='mark is-nighter'></i>
+				
+			</li>            </ul>
+        </div>
+    </div>
+</div>
+<!-- ▲▲▲ 発売エリアレイアウト生成 ▲▲▲ -->					</div>
+				</div>
+			</div>
+			<!-- ★★★ ヘッダーメニュー ★★★ -->
+			<div class="w_fill c_header_menu">
+				<div  class="w_content">
+					<div class="c_header_menu_wrapper">
+						<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">レース情報</span></div> 
+<div class="header_menu_list header_menu_raceinfo"> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/cal/">開催日程</a></li> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手データ</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_raceindex">レース一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・<br>前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_konsetsu">今節の進入コース別成績・<br>決まり手</a></li> 
+<li><a href="http://www.mikuniks-web.jp/races/" rel="noopener" target="_blank">三国専属記者の<br>直前予想</a></li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">データファイル</span></div> 
+<div class="header_menu_list header_menu_datafile"> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ・<br>高配当ランキング</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・<br>進入コース別情報</a></li> 
+<li><a href="/modules/datafile/?page=index_kikaku">企画レース</a></li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">選手情報</span></div> 
+<div class="header_menu_list header_menu_racers"> 
+<ul class="ctg_racers"> 
+<li><a href="/modules/racers/">福井支部選手一覧</a></li> 
+<li><a href="/modules/racers/?page=index_shibu_winner">福井支部選手優勝実績</a></li> 
+<li><a href="/modules/racers/?page=index_youngracer">ヤングレーサー</a></li> 
+<li><a href="/modules/racers/?page=index_syokin">賞金ランキング</a></li> 
+<li><a href="https://www.boatrace.jp/owpc/pc/data/racersearch/index" rel="noopener" target="_blank">選手検索</a></li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">アクセス・施設案内</span></div> 
+<div class="header_menu_list header_menu_access"> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">所在地・アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設案内</a></li> 
+<li><a href="/modules/access/?page=index_enjoy_boatrace">ボートレースの楽しみ方</a></li> 
+<li><a href="/modules/access/?page=index_dining">食堂紹介</a></li> 
+<li><a href="/modules/access/?page=index_mikuni_guide">ボートレース三国 周辺ガイド</a></li> 
+<li><a href="/modules/access/?page=index_kaniaruki">ちょこっと「かに歩き」</a></li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">各種サービス</span></div> 
+<div class="header_menu_list header_menu_service"> 
+<ul class="ctg_service"> 
+<li><a href="/modules/service/">三国ボートポイントカード</a></li> 
+<li><a href="https://www.mikuniks.co.jp/" rel="noopener" target="_blank">電話投票キャンペーン</a></li> 
+<li><a href="/modules/service/?page=index_telservice">テレフォンサービス</a></li> 
+<li><a href="/modules/entry/magazine/">メールマガジン</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="/modules/service/?page=index_faq">よくある質問</a></li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title link_menu"><a href="/modules/news/">インフォメーション</a></span></div> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+					</div>
+				</div>
+			</div>
+		</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+			<div class="maincontainer_wrapper">
+				<!-- ここからパンくず ▶▶▶ -->
+									<div class="breadcrumbs">
+						<ul class="w_content"><li><a href="/" alt="トップを開く">ホーム</a></li>
+<li>エラー</li>
+</ul>
+					</div>
+					<div class="c_second_page_title"><h1 class="second_page_title">エラー</h1></div>									<main>
+<section id="com_content_wrapper" class="w_content"><div class="com_content"><div class="category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.0.20' type='text/css'><div class="sorry_contents">                <div class="sorry error">
+                    <div class="sorry_info">
+                        <h3 class="sorry__title">404 Not Found</h3>
+                        <p>お探しのページが見つかりませんでした。<br/>URLが間違っているか、ページが存在しません。<br/>サイトトップページからお探しください。</p>
+                    </div>
+                    <div class="sorry_image"><img src="/cdn/pc/images/sorry/img_kanibou_sorry.png"></div>
+                    <div class="sorry_link_wrap"><a href="/index.php" class="par-btn01">TOPへ戻る</a></div>
+                </div></div></div></div></section>				</main>
+			</div>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">			
+			<div class="c_footer_menu w_fill">
+				<div class="w_content">
+					<div class="c_footer_menu_jotitle"><img src="/cdn/pc/images/common/img_logo_footer.png" alt="BOAT RACE 三国"></div>
+					<div class="c_footer_global_menu">
+						<nav class="c_footer_menu_main">
+							<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">レース情報</span></div> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/cal/">開催日程</a></li> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手データ</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_raceindex">レース一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_konsetsu">今節の進入コース別成績・決まり手</a></li> 
+<li><a href="http://www.mikuniks-web.jp/races/" rel="noopener" target="_blank">三国専属記者の直前予想</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">データファイル</span></div> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ・高配当ランキング</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/datafile/?page=index_kikaku">企画レース</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">選手情報</span></div> 
+<ul class="ctg_racers"> 
+<li><a href="/modules/racers/">福井支部選手一覧</a></li> 
+<li><a href="/modules/racers/?page=index_shibu_winner">福井支部選手優勝実績</a></li> 
+<li><a href="/modules/racers/?page=index_youngracer">ヤングレーサー</a></li> 
+<li><a href="/modules/racers/?page=index_syokin">賞金ランキング</a></li> 
+<li><a href="https://www.boatrace.jp/owpc/pc/data/racersearch/index" rel="noopener" target="_blank">選手検索</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">アクセス・施設案内</span></div> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">所在地・アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設案内</a></li> 
+<li><a href="/modules/access/?page=index_enjoy_boatrace">ボートレースの楽しみ方</a></li> 
+<li><a href="/modules/access/?page=index_dining">食堂紹介</a></li> 
+<li><a href="/modules/access/?page=index_mikuni_guide">ボートレース三国 周辺ガイド</a></li> 
+<li><a href="/modules/access/?page=index_kaniaruki">ちょこっと「かに歩き」</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">各種サービス</span></div> 
+<ul class="ctg_service"> 
+<li><a href="/modules/service/">三国ボートポイントカード</a></li> 
+<li><a href="https://www.mikuniks.co.jp/" rel="noopener" target="_blank">電話投票キャンペーン</a></li> 
+<li><a href="/modules/service/?page=index_telservice">テレフォンサービス</a></li> 
+<li><a href="/modules/entry/magazine/">メールマガジン</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="/modules/service/?page=index_faq">よくある質問</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title link_menu"><a href="/modules/news/">インフォメーション</a></span></div> 
+</div><!-- ◀◀◀ フッターメニューを表示します(共通部分) -->
+						</nav>
+					</div>
+				</div>
+			</div>
+			<div class="c_footer_contactinfo w_fill">
+				<div class="w_content c_footer_contactinfo_wrapper">
+					<div class="c_footer_fansupport">
+						<div class="fansupport_left">
+							<p class="fansupport_txt">ボートレース三国　ファンサポートデスク</p>
+							<div class="fansupport_contact">050-3499-0359</div>
+						</div>
+						<div class="fansupport_right">
+							<table class="fansupport_time_table">
+								<tr>
+									<th class="col1" rowspan="2">受付時間</th>
+									<td class="col2">モーニングレース開催日　<span class="txt_bold">午前8時から午後3時まで</span></td>
+								</tr>
+								<tr>
+									<td class="col2">デイレース開催日　<span class="txt_bold">午前10時から午後5時まで</span></td>
+								</tr>
+							</table>
+						</div>
+					</div>
+					<div class="c_footer_smartph">
+						<span class="c_footer_smartph_txt">ボートレース三国<br>スマートフォンサイト</span>
+						<span class="c_footer_smartph_qr"><img src="/cdn/pc/images/common/img_qrcode.png?ver=1.0.3" /></span>
+					</div>
+				</div>
+			</div>
+			<div class="c_footer_general w_fill">
+				<div class="w_content c_footer_general_wrapper">
+					<div class="c_footer_contact_btn"><a class="par-btn02" href="/modules/entry/contact/"><span>お問い合わせフォーム</span></a></div>
+					<div class="c_footer_menu_other">
+						<a class="c_footer_menu_other_link" href="/modules/other/">個人情報の取り扱いについて</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_sitemap">サイトマップ</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_kankyo">推奨環境</a>
+					</div>
+					<div class="c_footer_global_lang_menu">
+						<dl class="language_list">
+							<dt><img src="/cdn/pc/images/common/img_global.png" /></dt>
+							<dd><a href="/modules/lang/">En</a></dd>
+							<dd><a href="/modules/lang/?page=index_cchinese_sub">簡</a></dd>
+							<dd><a href="/modules/lang/?page=index_tchinese_sub">繁</a></dd>
+							<dd><a href="/modules/lang/?page=index_korean_sub">한</a></dd>
+						</dl><!-- /.language_list -->
+					</div>
+					<div class="c_footer_copy">
+						<!-- <address><span class="copy_mark">©︎</span> BOATRACE MIKUNI. All rights reserved.</address> -->
+						<address>©︎ BOATRACE MIKUNI. All rights reserved.</address>
+					</div>
+				</div>
+			</div>
+			<div class='footer_scroll_top'><a id='js-scroll-top' class='item-scroll-top' href='javascript:void(0);'>TOP</a></div>
+		</footer>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

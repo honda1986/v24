@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+				<!-- 20240315追加 -->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-TZB8XMRZ');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20240315追加 -->
+
+		<!-- 20240328追加 -->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-MC7LWN9R');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20240328追加 -->
+
+		<!-- 20260714追加 -->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-MRQXPG95');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20260714追加 -->
+
+		<title>ボートレース津オフィシャルサイト</title>
+		<!-- <meta name="viewport" content="width=device-width,initial-scale=1"> -->
+		<meta name="viewport" content="width=1600">
+		<meta name="keywords" content="ボートレース津,津競艇,BOAT RACE津,ボートレース,競艇, 津インクル,公営競技,津,三重,開催日程,レースライブ,実況中継,ライブ,リプレイ,前日予想,直前予想" />
+		<meta name="description" content="ボートレース津のオフィシャルウェブサイトです。レースライブ・リプレイ配信や、レース予想、最新のトピックス等、ファン必見の情報が満載です。" />
+
+		<meta name="author" content="BoatRace Tsu" lang="ja" />
+		<meta name="copyright" content="© BOATRACE TSU. All rights reserved." />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+		<!-- <link rel="shortcut icon" type="image/x-icon" href="/apple-touch-icon.png" /> -->
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.0.19">
+		<link rel="stylesheet" href="/common_layout/css/font.css?ver=1.0.19">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.0.19">
+		<link rel="stylesheet" href="/resources/assets/css/base.css?ver=1.0.19">
+		<link rel="stylesheet" href="/resources/assets/css/common_parts.css?ver=1.0.19">
+		<link rel="stylesheet" href="/resources/assets/css/common09.css?ver=1.0.19">
+		<link rel="stylesheet" href="/resources/assets/css/hambugermenu.css?ver=1.0.19">
+				
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common09.js?ver=1.0.5"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.0.5"></script>
+		
+	</head>
+
+	<body class="race-close">
+		<!-- 20240315追加 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZB8XMRZ"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20240315追加 -->
+
+		<!-- 20240328追加 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MC7LWN9R"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20240328追加 -->
+
+		<!-- 20260714追加 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MRQXPG95"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20260714追加 -->
+
+		
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="w_fill  second_page_header">
+			<div class="c_header_info_wrapper fixed_header">
+				<div class="c_header_info">
+					<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+					<div class="c_header_dateinfo">
+						<div class="c_header_dateinfo_state state-close">非開催</div>
+						<div class="c_header_dateinfo_block"><span class="item_date">12/9</span><span class="item_weekday font-days-state-3">水</span></div>
+					</div>
+					<div class="c_header_inner_block">
+						<div class="c_header_left_block">
+							<!-- ★★★ 開門／第1R展示 ★★★ -->
+							<div class="c_header_time_block">開門 <span class="font_rbt_bold">--:--</span><span class="c_header_time_slash">／</span>第<span class="font_rbt_bold">1R</span>展示 <span class="font_rbt_bold">--:--</span></div>
+							<!-- ★★★ 発売リンク ★★★ -->
+							<div class="c_header_hatsubai_block">
+								<a class="hatsubai_link jogai" href="/modules/cal/#honjo">場外発売</a>
+								<a class="hatsubai_link tsu_inkle" href="/modules/cal/#soto">津インクル</a>
+							</div>
+						</div>
+
+						<div class="c_header_right_block">
+							<!-- ★★★ ヘッダLogo ★★★ -->
+															<div class="c_header_jo_logo"><a class="header_jo_logo" href="/"><img src="/cdn/pc/images/common/img_logo.png" alt="BOATRACE 津"></a>BOATRACE 津</div>
+							
+							<!-- ★★★ ヘッダーメニュー(プルダウン) ★★★ -->
+							<div class="c_header_menu">
+								<div class="c_header_menu_wrapper">
+									<div class=" menu_raceinfo c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">レースガイド</span></div> 
+<div class="header_menu_list header_menu_raceinfo"> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/cal/">開催日程</a></li> 
+<li><a href="/modules/raceinfo/">レース結果 〜アーカイブ〜</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racejoho">レース展望・出場予定選手</a></li> 
+<li><a href="https://sirius.bmb.jp/bm/p/f/tf.php?id=bmnnrfdapd&task=regist" rel="noopener" target="_blank">メールマガジン</a></li> 
+</ul> 
+</div> 
+</div> 
+<div class=" menu_datafile c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">予想＆データ</span></div> 
+<div class="header_menu_list header_menu_datafile"> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイム</a></li> 
+<li><a href="/modules/datafile/?page=index_motorrank">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性＆コース別データ</a></li> 
+</ul> 
+</div> 
+</div> 
+<div class=" menu_racers c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title"><span class='text_small'>フレ！フレ！</span>三重支部</span></div> 
+<div class="header_menu_list header_menu_racers"> 
+<ul class="ctg_racers"> 
+<li><a href="/modules/racers/">三重支部レーサー</a></li> 
+<li><a href="/modules/racers/?page=index_topic">みえトピ！</a></li> 
+</ul> 
+</div> 
+</div> 
+<div class=" menu_service c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">サービスガイド</span></div> 
+<div class="header_menu_list header_menu_service"> 
+<ul class="ctg_service"> 
+<li><a href="/modules/news/?page=index_event">イベント＆ファンサービス</a></li> 
+<li><a href="/modules/service/">キャッシュレスカード</a></li> 
+<li><a href="http://tsu-pointclub.jp/" rel="noopener" target="_blank">津ポイント倶楽部</a></li> 
+<li><a href="/uploads/data/dento/dento2026/" rel="noopener" target="_blank">ネット投票キャンペーン</a></li> 
+<li><a href="/modules/service/?page=index_fanclub">ボートレース津ファンクラブ</a></li> 
+<li><a href="/modules/racers/?page=index_original_goods">オリジナルグッズ</a></li> 
+</ul> 
+</div> 
+</div> 
+<div class=" menu_access c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title"><span class='text_doubleline'>交通＆</span>施設ガイド</span></div> 
+<div class="header_menu_list header_menu_access"> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">交通アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">場内マップ</a></li> 
+<li><a href="/modules/access/?page=index_reserved_seat">指定席予約サイト</a></li> 
+<li><a href="/modules/access/?page=index_tsucky">ツッキーの！場内探訪</a></li> 
+<li><a href="/modules/access/?page=index_history">ボートレース津のあゆみ</a></li> 
+</ul> 
+</div> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+								</div>
+							</div>
+						</div>
+
+						<!-- ★★★ ヘッダーメニュー(ハンバーガー) ★★★ -->
+						<div class="c_header_hamburger_menu">
+							<div  class="js-display-hamburger header_hamburger_menu hamburger_menu"><span></span><span></span><span></span></div>
+						</div>
+					</div>
+				</div>
+
+				<!-- ★★★ ヘッダーメニュー(ハンバーガー) ★★★ -->
+				<!-- <div class="c_header_hamburger_menu">
+					<div  class="js-display-hamburger header_hamburger_menu hamburger_menu"><span></span><span></span><span></span></div>
+				</div> -->
+			</div>
+			<div class="c_second_page_title"><h1 class="second_page_title">エラー</h1><h2 class="second_page_title_en"></h2></div>			<nav id="js-hambuger-nav">
+				<div id="js-hambuger-nav-list">
+					<div class="hamburger_menu_display">
+						<div  class="js-display-hamburger header_hamburger_menu hamburger_menu_close"><span></span><span></span><span></span></div>
+						<div class="hanburger_menu_btns">
+							<ul class="hanburger_menu_btnlist">
+																	<li><span class="par-btn02 menu_btn_live disabled"><span>レース<br/>ライブ＆リプレイ</span></span></li>
+																<li><a class="par-btn02 menu_btn_result" href="/modules/raceinfo/?page=index_resultlist"><span>レース結果<br/><span class="size_m">〜アーカイブ〜</span></span></a></li>
+								<li><a class="par-btn02 menu_btn_guide" href="https://m-kyotei.actibookone.com/content/detail?param=eyJjb250ZW50TnVtIjo0NDgxMjl9&detailFlg=0&pNo=1" target="_blank"><span>徹底！攻略ガイド</span></a></li>
+								<li><a class="par-btn02 menu_btn_vote" href="https://ib.mbrace.or.jp/" target="_blank"><span>舟券投票</span></a></li>
+							</ul>
+						</div>
+						<div class="hanburger_menu_sns">
+							<div class="hanburger_menu_sns_list">
+								<a class="hanburger_menu_sns_icon icon_youtube" href="https://www.youtube.com/channel/UCEUXzh5FRxDneaLvv0YdEfQ?view_as=subscriber" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_youtube.png?ver=1.0.5" alt="YouTube" /></a><!--
+								--><a class="hanburger_menu_sns_icon icon_line" href="https://lin.ee/YNhFEmD" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_line.png?ver=1.0.5" alt="LINE" /></a><!--
+								--><a class="hanburger_menu_sns_icon icon_twitter" href="https://twitter.com/br_tsu_09" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_x.png?ver=1.0.5" alt="X(旧Twitter)" /></a><!--
+								--><a class="hanburger_menu_sns_icon icon_instagram" href="https://www.instagram.com/br_tsu09/" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_instagram.png?ver=1.0.5" alt="Instagram" /></a><!--
+								--><a class="hanburger_menu_sns_icon icon_facebook" href="https://www.facebook.com/boatrace.tsu.jp/" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_facebook.png?ver=1.0.5" alt="facebook" /></a>
+							</div>
+						</div>
+						<div class="hanburger_menu_main_block"><div class=" menu_raceinfo c_hamburger_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">レースガイド</span></div> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/cal/">開催日程</a></li> 
+<li><a href="/modules/raceinfo/">レース結果 〜アーカイブ〜</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racejoho">レース展望・出場予定選手</a></li> 
+<li><a href="https://sirius.bmb.jp/bm/p/f/tf.php?id=bmnnrfdapd&task=regist" rel="noopener" target="_blank">メールマガジン</a></li> 
+</ul> 
+</div> 
+<div class=" menu_datafile c_hamburger_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">予想＆データ</span></div> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイム</a></li> 
+<li><a href="/modules/datafile/?page=index_motorrank">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性＆コース別データ</a></li> 
+</ul> 
+</div> 
+<div class=" menu_racers c_hamburger_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title"><span class='text_small'>フレ！フレ！</span>三重支部</span></div> 
+<ul class="ctg_racers"> 
+<li><a href="/modules/racers/">三重支部レーサー</a></li> 
+<li><a href="/modules/racers/?page=index_topic">みえトピ！</a></li> 
+</ul> 
+</div> 
+<div class=" menu_service c_hamburger_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">サービスガイド</span></div> 
+<ul class="ctg_service"> 
+<li><a href="/modules/news/?page=index_event">イベント＆ファンサービス</a></li> 
+<li><a href="/modules/service/">キャッシュレスカード</a></li> 
+<li><a href="http://tsu-pointclub.jp/" rel="noopener" target="_blank">津ポイント倶楽部</a></li> 
+<li><a href="/uploads/data/dento/dento2026/" rel="noopener" target="_blank">ネット投票キャンペーン</a></li> 
+<li><a href="/modules/service/?page=index_fanclub">ボートレース津ファンクラブ</a></li> 
+<li><a href="/modules/racers/?page=index_original_goods">オリジナルグッズ</a></li> 
+</ul> 
+</div> 
+<div class=" menu_access c_hamburger_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_title">交通＆施設ガイド</span></div> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">交通アクセス</a></li> 
+<li><a href="/modules/access/?page=index_facility">場内マップ</a></li> 
+<li><a href="/modules/access/?page=index_reserved_seat">指定席予約サイト</a></li> 
+<li><a href="/modules/access/?page=index_tsucky">ツッキーの！場内探訪</a></li> 
+<li><a href="/modules/access/?page=index_history">ボートレース津のあゆみ</a></li> 
+</ul> 
+</div></div>
+						<div class="hanburger_menu_other">
+							<ul class="hanburger_menu_other_list">
+								<li class="other_menu_item"><a class="other_menu_link"  href="/modules/other/">個人情報の取り扱い</a></li><!--
+								--><li class="other_menu_item"><a class="other_menu_link"  href="/modules/other/?page=index_faq">よくある質問</a></li><!--
+								--><li class="other_menu_item"><a class="other_menu_link"  href="/modules/other/?page=index_faq#catg-02">ヘルプ</a></li><!--
+								--><li class="other_menu_item"><a class="other_menu_link"  href="/modules/entry/contact/">お問い合わせ</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</nav>
+			<div class="circle-bg"></div>
+
+		</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+			<main>
+<div class="com_content_wrapper"><div class="com_content category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.0.19' type='text/css'>                <div class="sorry notfound_error">
+                    <div class="sorry_info">
+                        <h3 class="sorry__title">404 Not Found</h3>
+                        <p>お探しのページは見つかりませんでした。<br/>サイトトップページよりご覧ください。</p>
+                    </div>
+                    <div class="sorry_image"><img src="/cdn/pc/images/sorry/img_sorry_boat.png"></div>
+                    <div class="sorry_link_wrap"><a href="/index.php" class="par-btn02 sorry_btn"><span><span class='font_rbt_bold'>TOP</span>へ戻る</span></a></div>
+                </div></div></div>			</main>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">	
+			<div class="c_footer_other_menu">
+				<ul class="other_menu_list">
+					<li class="other_menu_item"><a class="other_menu_link"  href="/modules/other/">個人情報の取り扱い</a></li><!--
+					--><li class="other_menu_item"><a class="other_menu_link"  href="/modules/other/?page=index_faq">よくある質問</a></li><!--
+					--><li class="other_menu_item"><a class="other_menu_link"  href="/modules/entry/contact/">お問い合わせ</a></li>
+				</ul>
+			</div>		
+			<div class="c_footer_general w_fill">
+				<div class="w_content c_footer_general_wrapper">
+					<div class="c_footer_menu_jotitle"><img src="/cdn/pc/images/common/img_logo_footer.png" alt="BOAT RACE 津"></div>
+					<div class="c_footer_sns_list">
+						<a class="c_footer_sns_icon icon_youtube" href="https://www.youtube.com/channel/UCEUXzh5FRxDneaLvv0YdEfQ?view_as=subscriber" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_youtube.png?ver=1.0.5" alt="YouTube" /></a><!--
+						--><a class="c_footer_sns_icon icon_line" href="https://lin.ee/YNhFEmD" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_line.png?ver=1.0.5" alt="LINE" /></a><!--
+						--><a class="c_footer_sns_icon icon_twitter" href="https://twitter.com/br_tsu_09" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_x.png?ver=1.0.5" alt="X(旧Twitter)" /></a><!--
+						--><a class="c_footer_sns_icon icon_instagram" href="https://www.instagram.com/br_tsu09/" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_instagram.png?ver=1.0.5" alt="Instagram" /></a><!--
+						--><a class="c_footer_sns_icon icon_facebook" href="https://www.facebook.com/boatrace.tsu.jp/" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/btn_sns_facebook.png?ver=1.0.5" alt="facebook" /></a>
+					</div>
+				</div>
+				<div class="c_footer_copyright">
+					<p>TEL. 059 - 224 - 5105</p>
+					<address>©BOAT RACE TSU All rights reserved.</address>
+				</div>
+			</div>
+		</footer>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

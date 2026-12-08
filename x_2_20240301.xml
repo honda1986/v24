@@ -1,0 +1,92 @@
+<table>
+  <record>
+    <teiban>1</teiban>
+    <name>近藤　　友宝</name>
+    <tiltc>-0.5</tiltc>
+    <taiju>53.8</taiju>
+    <ctaiju>0.0</ctaiju>
+    <ttime>6.96</ttime>
+    <str>7.14</str>
+    <cnr>6.24</cnr>
+    <rnd>38.99</rnd>
+    <ttm_rank>0</ttm_rank>
+    <str_rank>1</str_rank>
+    <cnr_rank>0</cnr_rank>
+    <rnd_rank>0</rnd_rank>
+  </record>
+  <record>
+    <teiban>2</teiban>
+    <name>竹之内　　極</name>
+    <tiltc>0.0</tiltc>
+    <taiju>55.1</taiju>
+    <ctaiju>0.0</ctaiju>
+    <ttime>6.91</ttime>
+    <str>7.34</str>
+    <cnr>5.80</cnr>
+    <rnd>38.47</rnd>
+    <ttm_rank>2</ttm_rank>
+    <str_rank>0</str_rank>
+    <cnr_rank>2</cnr_rank>
+    <rnd_rank>2</rnd_rank>
+  </record>
+  <record>
+    <teiban>3</teiban>
+    <name>酒井　　陽祐</name>
+    <tiltc>-0.5</tiltc>
+    <taiju>51.5</taiju>
+    <ctaiju>0.5</ctaiju>
+    <ttime>6.90</ttime>
+    <str>7.28</str>
+    <cnr>5.87</cnr>
+    <rnd>38.82</rnd>
+    <ttm_rank>1</ttm_rank>
+    <str_rank>0</str_rank>
+    <cnr_rank>0</cnr_rank>
+    <rnd_rank>0</rnd_rank>
+  </record>
+  <record>
+    <teiban>4</teiban>
+    <name>増田　　　進</name>
+    <tiltc>-0.5</tiltc>
+    <taiju>52.7</taiju>
+    <ctaiju>0.0</ctaiju>
+    <ttime>6.91</ttime>
+    <str>7.37</str>
+    <cnr>5.73</cnr>
+    <rnd>38.48</rnd>
+    <ttm_rank>2</ttm_rank>
+    <str_rank>0</str_rank>
+    <cnr_rank>1</cnr_rank>
+    <rnd_rank>0</rnd_rank>
+  </record>
+  <record>
+    <teiban>5</teiban>
+    <name>本吉　　正樹</name>
+    <tiltc>-0.5</tiltc>
+    <taiju>53.8</taiju>
+    <ctaiju>0.0</ctaiju>
+    <ttime>6.95</ttime>
+    <str>7.27</str>
+    <cnr>6.21</cnr>
+    <rnd>38.74</rnd>
+    <ttm_rank>0</ttm_rank>
+    <str_rank>0</str_rank>
+    <cnr_rank>0</cnr_rank>
+    <rnd_rank>0</rnd_rank>
+  </record>
+  <record>
+    <teiban>6</teiban>
+    <name>村松　　将平</name>
+    <tiltc>0.0</tiltc>
+    <taiju>52.0</taiju>
+    <ctaiju>0.0</ctaiju>
+    <ttime>6.91</ttime>
+    <str>7.14</str>
+    <cnr>5.99</cnr>
+    <rnd>37.52</rnd>
+    <ttm_rank>2</ttm_rank>
+    <str_rank>1</str_rank>
+    <cnr_rank>0</cnr_rank>
+    <rnd_rank>1</rnd_rank>
+  </record>
+</table>

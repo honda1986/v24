@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+				<!-- 20230111追加 -->
+		<!-- Google Tag Manager -->
+		<script>
+			(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-PT3X85W');
+		</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20230111追加 -->
+
+		<title>ボートレース下関 Official Site</title>
+		<!-- <meta name="viewport" content="width=device-width,initial-scale=1"> -->
+		<meta name="viewport" content="width=1600px">
+		<meta name="description" content="ボートレース下関のオフィシャルサイトです。開催レースライブ・リプレイを放送中。また、出走表、オッズ、結果等の競技情報も随時発信。施設・アクセスガイド、山口支部選手情報も掲載。" />
+		<meta name="keywords" content="ボートレース下関,下関競艇,ふく〜る下関,外向,下関,shimonosekiboat,race,競艇,公営競技,ボート,インターネット放送,実況中継,ライブ,リプレイ,開催日程,出走表,展望"" />
+
+		<meta name="author" content="BoatRace Shimonoseki" lang="ja" />
+		<meta name="copyright" content="©BOAT RACE SHIMONOSEKI All rights reserved." />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<!-- <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" /> -->
+		<link rel="shortcut icon" type="image/x-icon" href="/apple-touch-icon.png" />
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.2.14">
+		<link rel="stylesheet" href="/common_layout/css/font.css?ver=1.2.14">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.2.14">
+		<link rel="stylesheet" href="/resources/assets/css/common_parts.css?ver=1.2.14">
+		<link rel="stylesheet" href="/resources/assets/css/common19.css?ver=1.2.14">
+		<link rel="stylesheet" href="/resources/assets/css/main.min.css?ver=1.2.14">
+				  <link rel="stylesheet" href="/uploads/data/collaboration/20260325081223865/collabo_data/css/pc/style.css">		
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common19.js?ver=1.1.2"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.1.2"></script>
+				<script src="/uploads/data/collaboration/20260325081223865/collabo_data/js/pc/collabo.js"></script>
+	</head>
+
+	<body class="race-open body_">
+		<!-- 20230111追加 -->
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PT3X85W" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+		<!-- 20230111追加 -->
+
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="w_fill">
+			<div class="c_header_info w_content ">
+				<!-- ★★★ ヘッダLogo ★★★ -->
+									<div class="c_header_jo_logo"><a class="header_jo_logo" href="/"><img src="/cdn/pc/images/common/img_logo.png" alt="BOATRACE 下関"></a>BOATRACE 下関</div>
+								<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+				<div class="c_header_dateinfo">
+					<div class="c_header_dateinfo_state state-open">開催中</div>
+					<div class="c_header_dateinfo_block state-open"><div class="c_header_date"  ><span class="item_date">12/09</span><span class="item_weekday days-state-3">水</span></div><div class="c_header_kaimon"  >開門時間<span class="kaimon_time">14:00</span></div></div>
+				</div>
+				<!-- ★★★ 発売情報 ★★★ -->
+				
+<!-- ▼▼▼ 発売エリアレイアウト生成 ▼▼▼ -->
+<div class="c_header_hatsubai">
+	<div class="hatsubai_ttl_block">
+		<span class="hatsubai_ttl honjo">本場内</span>
+		<span class="hatsubai_ttl soto">外向オラレ</span>
+	</div>
+	<div class="hatsubai_block">
+		<div class="honjo_hatsubai">
+			<ul class="hatsubai_data_list">
+							<li>
+				<span class="par-ico_grade col-G1">ＧⅠ</span>
+				<span class="item_jo">蒲郡</span>
+				
+				<i class='mark is-nighter'></i>
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">尼崎</span>
+				<i class='mark is-lady'></i>
+				
+			</li>			</ul>
+		</div>
+		<div class="soto_hatsubai">
+			<ul class="hatsubai_data_list">
+							<li>
+				<span class="par-ico_grade col-G1">ＧⅠ</span>
+				<span class="item_jo">蒲郡</span>
+				
+				<i class='mark is-nighter'></i>
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">三国</span>
+				
+				<i class='mark is-morning'></i>
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">鳴門</span>
+				
+				<i class='mark is-morning'></i>
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">戸田</span>
+				
+				
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">多摩川</span>
+				
+				
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">常滑</span>
+				
+				
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">尼崎</span>
+				<i class='mark is-lady'></i>
+				
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">福岡</span>
+				
+				
+			</li>			<li>
+				<span class="par-ico_grade col-IP">一般</span>
+				<span class="item_jo">丸亀</span>
+				
+				<i class='mark is-nighter'></i>
+			</li>			</ul>
+		</div>
+	</div>
+</div>
+<!-- ▲▲▲ 発売エリアレイアウト生成 ▲▲▲ -->			</div>
+			<!-- ★★★ ヘッダーメニュー ★★★ -->
+			<div class="w_fill c_header_menu">
+				<div  class="w_content">
+					<div class="c_header_menu_wrapper">
+						<div class="c_header_menu_main_block"> 
+<span class="ctg_menu_title">レース情報</span> 
+<div class="header_menu_list header_menu_raceinfo"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">レース情報</div> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_raceindex">レース一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_konsetsu">今節の進入コース別成績・決まり手</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<span class="ctg_menu_title">データファイル</span> 
+<div class="header_menu_list header_menu_datafile"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">データファイル</div> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/datafile/?page=index_tide_table">潮見表</a></li> 
+<li><a href="/modules/datafile/?page=index_kouryaku_book">下関徹底攻略ブック</a></li> 
+<li><a href="/modules/datafile/?page=index_shimonoseki_video">下関水面攻略動画</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<span class="ctg_menu_title">山口支部選手情報</span> 
+<div class="header_menu_list header_menu_racers"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">山口支部選手情報</div> 
+<ul class="ctg_racers"> 
+<li><a href="https://yamaguchi-boatracers.jp/" rel="noopener" target="_blank">山口ボートレーサーズファイル</a></li> 
+<li><a href="/modules/racers/?page=index_pickupracerlist">ピックアップレーサー</a></li> 
+<li><a href="/modules/racers/?page=index_newcomer">新人レーサー紹介</a></li> 
+<li><a href="/modules/racers/">山口支部選手一覧(オフィシャル)</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<span class="ctg_menu_title">アクセス・施設ガイド</span> 
+<div class="header_menu_list header_menu_access"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">アクセス・<br/>施設ガイド</div> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_timetable">無料バス運行サービス</a></li> 
+<li><a href="/modules/access/?page=index_facility">ボートレース下関</a></li> 
+<li><a href="https://mooovi-shimonoseki.jp/" rel="noopener" target="_blank">Mooovi下関</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=payseat">ロイヤル席・個室ロイヤル席</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=fukuru">ふく～る下関</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=orale">オラレ下関</a></li> 
+<li><a href="http://bts-nagato.com/" rel="noopener" target="_blank">BTSながと</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<span class="ctg_menu_title">各種サービス</span> 
+<div class="header_menu_list header_menu_service"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">各種サービス</div> 
+<ul class="ctg_service"> 
+<li><a href="/modules/service/">お知らせ</a></li> 
+<li><a href="/modules/service/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="/modules/service/?page=index_youtube">公式YouTube配信番組表</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレス投票サービス</a></li> 
+<li><a href="/modules/entry/magazine/">出走表・予想メルマガ</a></li> 
+<li><a href="/modules/service/?page=index_enjoy">ボートレースの楽しみ方</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+					</div>
+					<div class="c_haeder_menu_btn"><a href="/modules/cal/" class="c_header_kaisai_btn">開催日程</a></div>
+				</div>
+			</div>
+
+					</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+			<div class="maincontainer_wrapper">
+				<!-- ここからパンくず ▶▶▶ -->
+									<div class="breadcrumbs">
+						<ul class="w_content"><li><a href="/" alt="トップを開く">ホーム</a></li>
+<li>エラー</li>
+</ul>
+					</div>
+									<main>
+<section id="com_content_wrapper" class="w_content"><div class="com_content w_content"><div class="c_second_page_title"><h1 class="second_page_title">エラー</h1></div><div class="com_content_inner"><div class="category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.2.14' type='text/css'><div class="sorry_contents">                <div class="sorry error">
+                    <div class="sorry_info">
+                        <h3 class="sorry__title">404 Not Found</h3>
+                        <p>お探しのページは見つかりませんでした。<br/>サイトトップページよりご覧ください。</p>
+                    </div>
+                    <div class="sorry_image"></div>
+                    <div class="sorry_link_wrap"><a href="/index.php" class="par-btn01 box_shadow left_arrow">TOPへ戻る</a></div>
+                </div></div></div></div></div></section>				</main>
+			</div>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">
+			<div class="footer_divider is_second_page_footer"></div>
+			<!-- ▼▼▼ TOPページの場合フッターバナーを表示します(共通部分) ▼▼▼ -->
+						<!-- ▲▲▲ TOPページの場合フッターバナーを表示します(共通部分) ▲▲▲ -->
+			
+			<div class="c_footer_menu w_fill">
+				<div class="c_footer_global_menu w_fill">
+					<nav class="w_content c_footer_menu_main  is_second_page_footer_menu">
+					<div class="c_footer_menu_main_block"> 
+<span class="ctg_menu_title">レース情報</span> 
+<ul class="ctg_raceinfo"> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_assen">出場予定選手一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><a href="/modules/raceinfo/?page=index_raceindex">レース一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_konsetsu">今節の進入コース別成績・決まり手</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<span class="ctg_menu_title">データファイル</span> 
+<ul class="ctg_datafile"> 
+<li><a href="/modules/datafile/">モーターデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/datafile/?page=index_tide_table">潮見表</a></li> 
+<li><a href="/modules/datafile/?page=index_kouryaku_book">下関徹底攻略ブック</a></li> 
+<li><a href="/modules/datafile/?page=index_shimonoseki_video">下関水面攻略動画</a></li> 
+</ul> 
+<span class="ctg_menu_title">山口支部選手情報</span> 
+<ul class="ctg_racers"> 
+<li><a href="https://yamaguchi-boatracers.jp/" rel="noopener" target="_blank">山口ボートレーサーズファイル</a></li> 
+<li><a href="/modules/racers/?page=index_pickupracerlist">ピックアップレーサー</a></li> 
+<li><a href="/modules/racers/?page=index_newcomer">新人レーサー紹介</a></li> 
+<li><a href="/modules/racers/">山口支部選手一覧(オフィシャル)</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<span class="ctg_menu_title">アクセス・施設ガイド</span> 
+<ul class="ctg_access"> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_timetable">無料バス運行サービス</a></li> 
+<li><a href="/modules/access/?page=index_facility">ボートレース下関</a></li> 
+<li><a href="https://mooovi-shimonoseki.jp/" rel="noopener" target="_blank">Mooovi下関</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=payseat">ロイヤル席・個室ロイヤル席</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=fukuru">ふく～る下関</a></li> 
+<li><a href="/modules/access/?page=index_facility&kind=orale">オラレ下関</a></li> 
+<li><a href="http://bts-nagato.com/" rel="noopener" target="_blank">BTSながと</a></li> 
+</ul> 
+<span class="ctg_menu_title">開催日程</span> 
+<ul class="ctg_cal"> 
+<li><a href="/modules/cal/">開催日程</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<span class="ctg_menu_title">各種サービス</span> 
+<ul class="ctg_service"> 
+<li><a href="/modules/service/">お知らせ</a></li> 
+<li><a href="/modules/service/?page=index_event">イベント・ファンサービス</a></li> 
+<li><a href="/modules/service/?page=index_youtube">公式YouTube配信番組表</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレス投票サービス</a></li> 
+<li><a href="/modules/entry/magazine/">出走表・予想メルマガ</a></li> 
+<li><a href="/modules/service/?page=index_enjoy">ボートレースの楽しみ方</a></li> 
+</ul> 
+</div><!-- ◀◀◀ フッターメニューを表示します(共通部分) -->
+					</nav>
+				</div>
+				<div class="c_footer_menu_other">
+					<div class="w_content">
+						<a class="c_footer_menu_other_link" href="/modules/other/">当サイトについて</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_kankyo">推奨環境</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_faq">よくある質問</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/entry/contact/">お問い合わせ</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_pinfo">個人情報の取り扱いについて</a><!--
+						--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_sitemap">サイトマップ</a>
+					</div>
+				</div>
+				<div class="w_content c_footer_menu_general">
+					<div class="c_footer_menu_jotitle"><img src="/cdn/pc/images/common/img_logo_footer.png" alt="BOAT RACE 下関"></div>
+					<div class="c_footer_global_lang_menu">
+						<dl class="language_list">
+							<dt><img src="/cdn/pc/images/common/img_global.png" /></dt>
+							<dd><a href="/modules/lang/">English</a></dd>
+							<dd><a href="/modules/lang/?page=index_korean_sub">한국어</a></dd>
+							<dd><a href="/modules/lang/?page=index_cchinese_sub">中文簡体字</a></dd>
+							<dd><a href="/modules/lang/?page=index_tchinese_sub">中文繁体字</a></dd>
+						</dl><!-- /.language_list -->
+					</div>
+					<div class="c_footer_copy">
+						<address>©︎ BOAT RACE SHIMONOSEKI</address>
+					</div>
+					<div class="c_footer_smartph">
+						<span class="c_footer_smartph_txt">スマートフォンサイト<br/>はこちら</span>
+						<span class="c_footer_smartph_qr"><img src="/cdn/pc/images/common/img_qrcode.png" /></span>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<div class='footer_scroll_top'><a id='js-scroll-top' class='item-scroll-top' href='javascript:void(0);'>TOP</a></div>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

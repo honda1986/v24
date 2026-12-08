@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="cache-control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+<title>ボートレースびわこ Official Site</title>
+    <meta name="viewport" content="width=1200" />
+    <meta name="description" content="BOAT RACE びわこ公式サイト。" />
+    <meta name="keywords" content="びわこ競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレースびわこ,ボートレース,びわこ,ボートレース場,琵琶湖" />
+    <meta name="author" content="BOAT RACE BIWAKO" lang="ja" />
+    <meta name="copyright" content="BOAT RACE BIWAKO" />
+    <meta name="robots" content="INDEX,FOLLOW" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <!-- Open Graph Protocol -->
+    <meta property="og:title" content="ボートレースびわこ Official Site" />
+    <meta property="og:description" content="BOAT RACE びわこ公式サイト。" />
+    <!--meta property="og:image" content="https://www.boatrace-biwako.jp/themes/biwako/images/fb_icon.jpg" /-->
+    <meta property="og:url" content="https://www.boatrace-biwako.jp" />
+    <!-- /Open Graph Protocol -->
+    <link rel="stylesheet" href="https://www.boatrace-biwako.jp/themes/biwako/css/reset.css?ver=1.1.5">
+    <link rel="stylesheet" href="https://www.boatrace-biwako.jp/themes/biwako/css/common.css?ver=1.1.5">
+    <link rel="stylesheet" href="https://www.boatrace-biwako.jp/themes/biwako/css/common11.css?ver=1.1.5">
+    <script src="https://www.boatrace-biwako.jp/themes/biwako/js/jquery-1.12.4.min.js"></script>
+    <script src="https://www.boatrace-biwako.jp/themes/biwako/js/common.js?ver=1.0.0"></script>
+    <script type="text/javascript" src="/themes/biwako/js/jquery.easing.min.js"></script>
+    <script>
+    $(function(){
+        var $setElm = $('.ticker ul li a');
+        var cutFigure = '70'; // カットする文字数
+        var afterTxt = ' …'; // 文字カット後に表示するテキスト
+
+        $setElm.each(function(){
+            var textLength = $(this).text().length;
+            var textTrim = $(this).text().substr(0,(cutFigure))
+
+            if(cutFigure < textLength) {
+                $(this).html(textTrim + afterTxt).css({visibility:'visible'});
+            } else if(cutFigure >= textLength) {
+                $(this).css({visibility:'visible'});
+            }
+        });
+
+        $(window).load(function(){
+            var $setElm = $('.ticker');
+            var effectSpeed = 1000;
+            var switchDelay = 6000;
+            var easing = 'easeOutBack';
+
+            $setElm.each(function(){
+                var effectFilter = $(this).attr('rel'); // 'fade' or 'roll' or 'slide'
+
+                var $targetObj = $(this);
+                var $targetUl = $targetObj.children('ul');
+                var $targetLi = $targetObj.find('li');
+                var $setList = $targetObj.find('li:first');
+
+                var ulWidth = $targetUl.width();
+                var listHeight = $targetLi.height();
+                $targetObj.css({height:(listHeight)});
+                $targetLi.css({top:'0',left:'0',position:'absolute'});
+
+                if(effectFilter == 'fade') {
+                    $setList.css({display:'block',opacity:'0',zIndex:'98'}).stop().animate({opacity:'1'},effectSpeed,easing).addClass('showlist');
+                    setInterval(function(){
+                        var $activeShow = $targetObj.find('.showlist');
+                        $activeShow.animate({opacity:'0'},effectSpeed,easing,function(){
+                            $(this).next().css({display:'block',opacity:'0',zIndex:'99'}).animate({opacity:'1'},effectSpeed,easing).addClass('showlist').end().appendTo($targetUl).css({display:'none',zIndex:'98'}).removeClass('showlist');
+                        });
+                    },switchDelay);
+                } else if(effectFilter == 'roll') {
+                    $setList.css({top:'3em',display:'block',opacity:'0',zIndex:'98'}).stop().animate({top:'0',opacity:'1'},effectSpeed,easing).addClass('showlist');
+                    setInterval(function(){
+                        var $activeShow = $targetObj.find('.showlist');
+                        $activeShow.animate({top:'-3em',opacity:'0'},effectSpeed,easing).next().css({top:'3em',display:'block',opacity:'0',zIndex:'99'}).animate({top:'0',opacity:'1'},effectSpeed,easing).addClass('showlist').end().appendTo($targetUl).css({zIndex:'98'}).removeClass('showlist');
+                    },switchDelay);
+                } else if(effectFilter == 'slide') {
+                    $setList.css({left:(ulWidth),display:'block',opacity:'0',zIndex:'98'}).stop().animate({left:'0',opacity:'1'},effectSpeed,easing).addClass('showlist');
+                    if($(".ticker li").length>1){
+                        setInterval(function(){
+                            var $activeShow = $targetObj.find('.showlist');
+                            $activeShow.animate({left:(-(ulWidth)),opacity:'0'},effectSpeed,easing).next().css({left:(ulWidth),display:'block',opacity:'0',zIndex:'99'}).animate({left:'0',opacity:'1'},effectSpeed,easing).addClass('showlist').end().appendTo($targetUl).css({zIndex:'98'}).removeClass('showlist');
+                        },switchDelay);
+                    }
+                }
+            });
+        });
+    });
+    </script>
+    
+
+    <!-- 20220125 -->
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M5H4WHZ');</script>
+    <!-- End Google Tag Manager -->
+    <!-- 20220125 -->
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-84781097-11"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-84781097-11');
+    </script>
+  </head>
+
+<body id="top" class="is-lower hikaisai hikaisai_today ">
+<!-- 20220125 -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M5H4WHZ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- 20220125 -->
+    
+<div id="header">
+    <div id="headline">
+        <div id="header_info_contents">
+            <a id="biwakohomelink" href="/">BOAT RACE びわこ</a>
+            <div id="today_info">
+                <div class="box_announce"><span class="item-text">非開催</span>                </div>
+                <div class="today_date">
+                    <div class="box_day">12/09</div>
+                    <div class="box_week">水曜日　</div>
+                    <div class="item-time">
+                        - - : - -開門                    </div>
+                </div>
+                
+            </div>
+            
+			    <div id="hatsubaiarea">
+					<div class="hatsubai_block jogai">
+						<div class="hatsubai_header">
+							<span class="title">場外発売</span>
+							<div class="item_kaimon">開門時間<span class="time">- - : - -</span></div>
+						</div>
+						<ul class="hatsubai_data_list">
+								<span class='nodata' style='padding-left:5px;'>本日の発売はありません</span>
+						</ul>
+					</div>
+    
+					<div class="hatsubai_block sotomuke">
+						<div class="hatsubai_header">
+							<span class="title">外向発売</span><div class="item_kaimon">開門時間<span class="time">8:00</span></div>
+						</div>
+						<ul class="hatsubai_data_list">
+								<li><span class='item_jo'>蒲郡</span><span class="icon_grade_hatsubai G1">ＧⅠ</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-night.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>三国</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-morning.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>鳴門</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-morning.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>戸田</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-day.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>多摩川</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-day.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>常滑</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-day.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>尼崎</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-day.png"></span><span class='mark heart_mark'><img src="/themes/biwako/images/common/ico-heart.png"></span></li><li><span class='item_jo'>福岡</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-day.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>丸亀</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-night.png"></span><span>&nbsp;&nbsp;</span></li><li><span class='item_jo'>下関</span><span class="icon_grade_hatsubai IP">一般</span><span class='mark'><img src="/themes/biwako/images/common/ico-time-night.png"></span><span>&nbsp;&nbsp;</span></li>
+						</ul>
+					</div>
+                </div>
+	        </div>
+    	<div id="header_contents">
+            <div id="headermenu">
+                <div id="mainmenuarea">
+                                        <ul id="mainmenu">
+                        <li class="cat racedata">
+                            <h4>レースデータ</h4>
+                            <ul class="sub">
+                            <li><a href="/modules/datafile/">シリーズインデックス</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_deme">出目データ</a></li><!--
+                                --><li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li><!--
+                                --><li><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_suimen">水面特性</a></li><!--
+                                --><li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・前検タイムランキング</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_motorrank">モーターランキング</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_datacourse">進入コース別データ</a></li><!--
+                                --><li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li><!--
+                                --><li><a href="/modules/datafile/?page=index_resultlist">今節の結果</a></li><!--
+                                --><!--li><a href="/modules/datafile/?page=index_biwakodata">ゴゴイチびわこデータ</a></li>--><!--
+                                --><li><a href="/modules/raceinfo/?page=index_konsetsu">今節の進入コース別成績・決まり手</a></li><!--
+                                --><li><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li><!--
+                                --><li></li>
+                                <!-- <li><a href="/modules/datafile/?page=index_master">びわこ舟券マスターへの道</a></li>-->
+                                
+                            </ul>
+                        </li>
+                        <li class="cat cal">
+                            <h4>開催日程</h4>
+                            <ul class="sub">
+                            <li><a href="/modules/kaisai/">開催日程</a></li><!--
+                                --><li><a href="/uploads/pdf/cal/calendar_year.pdf?p=005438" target="_blank">開催日程（年間）</a></li>                            
+                            </ul>
+                        </li>
+                        <li class="cat access">
+                            <h4>施設・周辺情報</h4>
+                            <ul class="sub">
+                                <li><a href="/modules/access/">交通ガイド</a></li><!--
+                                --><li><a href="/modules/access/?page=index_facility">施設ガイド</a></li><!--
+                                --><li><a href="/modules/access/?page=index_lakelbiwako">レイクルびわこ</a></li><!--
+                                --><li><a href="/modules/biwako/?page=index_boatrace">ボートレースびわこを知る</a></li><!--
+                                --><li><a href="/modules/biwako/?page=index_intr">オーミー！フォーユー！</a></li><!--
+                                --><li><a href="/uploads/pdf/access/web_poster.pdf" target="_blank">滋賀遊びますガイド</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="cat miryoku">
+                            <a href="https://www.pref.shiga.lg.jp/miryoku/biwako/" target="_blank">
+                            <h4>湖国の魅力</h4>
+                            </a>
+                        </li>
+
+                        <li class="cat event">
+                            <a href="/modules/news/?kind=2">
+                            <h4>イベント・ファンサービス</h4>
+                            </a>
+                        </li>
+                        <li class="cat service">
+                            <h4>各種サービス</h4>
+                            <ul class="sub">
+                                <li><a href="/modules/service/?page=index_tokusetsu">特設バックナンバー</a></li><!--
+                                --><li class="end"><a href="/modules/service/?page=index_movie">動画集</a></li><!--
+                                --><li class="end"><a href="https://ohmi.boatrace-biwako.jp/cgcm/pc/index.php" target="_blank">淡海ポイント倶楽部</a></li><!--
+                                --><li class="end"><a href="/modules/service/?page=index_sp">スマートフォンサイト紹介</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="com-box" style="position: relative;">
+        <div id="header_info">
+            <h3>INFO &gt;&gt; </h3>
+            <!--ul><li>これはテストです。</li></ul-->
+            <div class="ticker" rel="slide">
+                <ul>
+                <li><a href="/modules/news/?kind=1&storyid=2429"><font color="#00FFFF">BRびわこキャッシュレスサービス「ビナタッチ」におけるポイントキャッシュバックの終了日について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2419"><font color="#00FFFF">淡海ポイント終了のお知らせ</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2405"><font color="#00FFFF">オリジナルカレンダーの記載誤りについて（お詫びと訂正）</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2391"><font color="#00FFFF">キャッシュレス景品交換サービスの開始について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2372"><font color="#00FFFF">温水パイプ装着のお知らせ</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2302"><font color="#00FFFF">ボートレースびわこ　キャッシュレスカード愛称の決定について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2296"><font color="#00FFFF">【令和8年10月1日以降】横断幕掲出終了のお知らせ</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2287"><font color="#00FFFF">  びわこ本場出走表が新しくなります！</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2235"><font color="#00FFFF">新ボート・モーターの導入および凍結防止温水パイプの継続使用について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2230"><font color="#00FFFF">開門時刻の運用変更について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2226"><font color="#00FFFF">ポイント制度の運用変更について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2119"><font color="#04FFFF"> 専用カウリングの廃止について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2052"><font color="#04FFFF">【注意喚起】ボートレースびわこのなりすましサイトについて</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2042"><font color="#04FFFF">バーチャルスリットの導入について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2021"><font color="#04FFFF">企画レース「ゴゴイチびわこ」の休止について</font></a></li>
+<li><a href="/modules/news/?kind=1&storyid=2013"><font color="#04FFFF">新ガソリン（E30ガソリン）のテスト導入について</font></a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="sns_icon">
+            <ul>
+                <li><a href="https://lin.ee/XtQXIOA" target="_blank"><img src="/themes/biwako/images/common/ico-header-li.png"></a></li>
+                <li class="icon_twitter"><a href="https://twitter.com/br_biwako" target="_blank"><img src="/themes/biwako/images/common/ico-header-tw.png"></a></li>
+                <li><a href="https://www.instagram.com/boatrace_biwako/" target="_blank"><img src="/themes/biwako/images/common/ico-header-ig.png"></a></li>
+                <li><a href="https://www.youtube.com/channel/UCLbcsJqsT5Qa1axpYcOBpmg" target="_blank"><img src="/themes/biwako/images/common/ico-header-yt.png"></a></li>
+            </ul>
+        </div>
+        <div id="lang_menu" class="close">
+            <div id="lang_menu_box">
+                <ul>
+                    <li><a href="/modules/lang/?page=index_english" lang="en"><span>EN</span>English</a></li>
+                    <li><a href="/modules/lang/?page=index_cchinese" lang="zh-cn"><span>简</span>简体字</a></li>
+                    <li><a href="/modules/lang/?page=index_tchinese" lang="zh-tw"><span>繁</span>繁體字</a></li>
+                    <li><a href="/modules/lang/?page=index_korean" lang="ko"><span>한</span>한국어</a></li>
+                </ul>
+            </div>
+            <div id="lang_menu_tab"></div>
+        </div>
+    </div>
+</div>
+<div class="com-box">
+    <div id="pagetitle"><h2>エラー</h2></div>
+    <div id="pankuzulist"><ul><li><a href="/" alt="トップを開く">TOP</a></li>
+<li>エラー</li>
+</ul></div>
+</div>
+
+<main>
+
+                <!-- <div class="notfound_main"><span>404 NOT FOUND !!!</span><p>お探しのページがみつかりませんでした。<br />サイトTOPページよりご覧ください。</p><a href="/">サイトTOPページヘ</a></div> -->
+      <link rel="stylesheet" href="/function/css/sorry.css">
+<div class="com-box">
+	<div class="com-content">
+        <div class="sorry_main">
+	        <div class="sorry_text_block">
+	        <div class="icon">404 NOT FOUND</div>
+	          <p class="text">お探しのページは見つかりませんでした。<br>サイトTOPページよりご覧ください。</p>
+	        </div>
+	        <div class="img"><img src="/function/images/img-error-bina.png" border="0"></div>
+            <div>
+          		<a class="com-button01" href="/index.php">サイトTOPページへ</a>
+            </div>
+        </div>
+	</div>
+</div>    </main>
+
+
+<div id="footer">
+	<div id="footer_waveline">
+    	<div class="linkbox">
+            <span class="expo_logo"></span>
+            <a id="footer_qr" href="/modules/service/?page=index_sp">スマホQRコード</a><!--
+            --><span id="footer_icon1"></span><!--
+            --><span id="footer_icon2"></span>
+        <!--<a id="footer_fb" href="https://www.facebook.com/boatrace.biwako.jp" target="_blank">facebook</a>-->
+        </div>
+    </div>
+	<div id="footer_linkline">
+    	<ul>
+        	<li><a href="/modules/other/">よくある質問</a></li>
+        	<li><a href="/modules/other/?page=index_ad">ウェブ広告の募集</a></li>
+        	<li><a href="/modules/entry/contact/">お問い合わせ</a></li>
+        	<li><a href="/modules/other/?page=index_link">リンク</a></li>
+        	<li><a href="/modules/other/?page=index_pinfo">プライバシーポリシー</a></li>
+        	<!-- <li><a href="/modules/other/?page=index_fb">Facebookページ利用要領</a></li> -->
+        	<li><a href="/modules/other/?page=index_guideline">ソーシャルメディア利用ガイドライン</a></li>
+        </ul>
+    	<address>&copy;Shiga Prefectural Government. All Rights Reserved.</address>
+    </div>
+</div>
+
+<div id="mtpt_frame">
+	<div id="mtpt_box">
+       <a id="mtpt" onclick="$('body, html').animate({scrollTop:0},250);">ページトップへ</a>
+    </div>
+</div>
+
+
+
+
+  </body>
+</html>

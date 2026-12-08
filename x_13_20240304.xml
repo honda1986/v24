@@ -1,0 +1,506 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+		
+
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-TLSX9N8T');</script>
+		<!-- End Google Tag Manager -->
+		
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-KPQPBC3');</script>
+		<!-- End Google Tag Manager -->
+		
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-5C5CQ3ZV');</script>
+		<!-- End Google Tag Manager -->
+		
+		<!-- Google Tag Manager -->
+		<meta http-equiv="Content-Security-Policy:  script-src https://www.googletagmanager.com https://tagassistant.google.com;
+img-src https://www.googletagmanager.com https://ssl.google-analytics.com;
+frame-src https://www.googletagmanager.com https://tagassistant.google.com;
+connect-src https://*.google-analytics.com https://www.google-analytics.com;">
+<!-- End Google Tag Manager -->
+
+		<title>ボートレース尼崎 Official Site</title>
+		<!-- <meta name="viewport" content="width=device-width,initial-scale=1"> -->
+		<meta name="viewport" content="width=1600px">
+		<meta name="description" content="BOAT RACE 尼崎公式サイト。レース情報から最新のトピックスまでファン必見の情報が満載です。" />
+		<meta name="keywords" content="尼崎競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレース尼崎,ボートレース,尼崎,ボートレース場,兵庫" />
+
+		<meta name="author" content="BoatRace amagasaki" lang="ja" />
+		<meta name="copyright" content="© BOATRACE AMAGASAKI. All rights reserved." />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+		<link rel="shortcut icon" type="image/x-icon" href="/apple-touch-icon.png" />
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.0.4">
+		<link rel="stylesheet" href="/common_layout/css/font.css?ver=1.0.4">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.0.4">
+		<link rel="stylesheet" href="/resources/assets/css/common_parts.css?ver=1.0.4">
+		<link rel="stylesheet" href="/resources/assets/css/common13.css?ver=1.0.4">
+		<link rel="stylesheet" href="/resources/assets/css/main.min.css?ver=1.0.4">
+				
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common13.js?ver=1.0.2"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.0.2"></script>
+		
+	</head>
+	
+
+	<body class="race-open body_">
+
+		
+
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPQPBC3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TLSX9N8T" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5C5CQ3ZV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="w_fill">
+			<div class="c_header_info_wrapper">
+				<div class="c_header_info w_content">
+					<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+					<div class='c_header_dateinfo'>
+						<img class='c_header_ribbon' src='/cdn/pc/images/common/ribbon_kaisai.png' alt='開催'>						<div class="c_header_date"  >12/09（水）<span class="kaimon_ttl">開門時刻</span><span class="kaimon_time">10:00</span></div>					</div>
+					<div class="c_header_left_block state-open">
+						<!-- ★★★ ヘッダLogo ★★★ -->
+													<div class="c_header_jo_logo"><a class="header_jo_logo" href="/"><img src="/cdn/pc/images/common/logo.svg" alt="BOATRACE 尼崎"></a>BOATRACE 尼崎</div>
+												<div class='header_lang_menu c_footer_global_lang_menu'>
+								<ul class='global_lang_menu'>
+									<li class='item_lang_menu'>
+										<span class='global_lang_menu_ttl'>
+											<img src="/cdn/pc/images/common/ico_globe.svg?ver='.IMG_VER'" alt="地球儀の画像" />
+												<span class='global_lang_menu_title'>Language</span>
+										</span>
+									</li>
+									<li class='item_lang_menu'><a href="/modules/lang/">En</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_cchinese_sub">簡</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_tchinese_sub">繁</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_korean_sub">한</a></li>
+								</ul>
+						</div>
+		<div class="header_sns_content">
+		<a href="https://www.facebook.com/boatraceamagasaki" target="_blank">
+			<img src="/cdn/pc/images/top/ico-header-fb.png"  alt="Facebook" />
+		</a>
+		<a  href="https://twitter.com/AMABOATRACE" target="_blank">
+			<img src="/cdn/pc/images/top/ico-header-x.png" alt="X" />
+		</a>
+		<a href="https://www.instagram.com/ama_boatrace/" target="_blank">
+			<img src="/cdn/pc/images/top/ico-header-insta.png" alt="Instagram" />
+		</a>
+		<a  href="https://www.youtube.com/channel/UC-vpH4QQKPwsqsbESOfNgZQ" target="_blank">
+			<img src="/cdn/pc/images/top/ico-header-youtube.png" alt="YouTube" />
+		</a>
+	</div>
+					</div>
+
+					<div class="c_header_right_block">
+					<!-- ★★★ 発売情報 ★★★ -->
+					
+<!-- ▼▼▼ 発売エリアレイアウト生成 ▼▼▼ -->
+<div class="c_header_hatsubai">
+    <div class="hatsubai_block jogai">
+        <div class="hatsubai_header">
+            <span class="item_title hatsubai_jogai_area">場外発売</span>
+            <div class="item_kaimon">
+				<span>開門時刻</span>
+				<span class="item_time">10:00</span>
+			</div>
+        </div>
+        <div class="hatsubai_data">
+            <ul class="hatsubai_data_list">
+                			<li>
+				<div class="jo_grade_area">
+					<span class="item_jo">戸田</span>
+					<span class="par-ico_grade col-IP">一般</span>
+				</div>
+				<i class='mark is-day'></i>
+				
+			</li>			<li>
+				<div class="jo_grade_area">
+					<span class="item_jo">多摩川</span>
+					<span class="par-ico_grade col-IP">一般</span>
+				</div>
+				<i class='mark is-day'></i>
+				
+			</li>			<li>
+				<div class="jo_grade_area">
+					<span class="item_jo">常滑</span>
+					<span class="par-ico_grade col-IP">一般</span>
+				</div>
+				<i class='mark is-day'></i>
+				
+			</li>            </ul>
+        </div>
+    </div>
+    <div class="hatsubai_block sotomuke">
+        <div class="hatsubai_header">
+			<div class="hatsubai_sotomuke_area">
+				<span class="item_title">外向発売</span>
+				<span class="item_title_small">（センプルピア）</span>
+			</div>
+            <div class="item_kaimon">開門時刻<span class="item_time">14:00</span></div>
+        </div>
+        <div class="hatsubai_data">
+            <ul class="hatsubai_data_list">
+                <li class="__nodata">本日の外向発売はありません</li>            </ul>
+        </div>
+    </div>
+</div>
+<!-- ▲▲▲ 発売エリアレイアウト生成 ▲▲▲ -->					</div>
+				</div>
+			</div>
+			<!-- ★★★ ヘッダーメニュー ★★★ -->
+			<div class="c_header_menu">
+				<div class="c_header_menu_wrapper w_content">
+					<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_race.svg" alt="レース情報"><div class="ctg_menu_title"><span class="ctg_menu_main_title">レース情報</span><span class="ctg_menu_sub_title">RACE</span></div></div> 
+<div class="header_menu_list header_menu_raceinfo"> 
+<ul class="ctg_raceinfo js-ctg_tabs"> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/"><span class="ctg_link_text">シリーズインデックス</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_tenbo"><span class="ctg_link_text">レース展望</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_resultlist"><span class="ctg_link_text">レース結果</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/datafile/"><span class="ctg_link_text">モーターランキング</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/datafile/?page=index_boat"><span class="ctg_link_text">ボートデータ</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/datafile/?page=index_deme"><span class="ctg_link_text">出目データ</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_pdf"><span class="ctg_link_text">出走表・前日予想PDF</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_timerank"><span class="ctg_link_text">モーター抽選結果・<br>前検タイムランキング</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_tokutenrank"><span class="ctg_link_text">得点率ランキング</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/raceinfo/?page=index_racecourse"><span class="ctg_link_text">進入コース別選手成績</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/datafile/?page=index_suimen"><span class="ctg_link_text">水面特性・進入コース別情報</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/datafile/?page=index_syokin"><span class="ctg_link_text">賞金ランキング</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="https://www.boatrace.jp/owpc/pc/data/racersearch/index" rel="noopener" target="_blank"><span class="ctg_link_text">選手検索</span>
+										</a>
+									</li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<a href="/modules/cal/" class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_schedule.svg" alt="開催日程"><div class="ctg_menu_title link_menu"><span class="ctg_menu_main_title">開催日程</span><span class="ctg_menu_sub_title">SCHEDULE</span></div></a> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_access.svg" alt="アクセス＆施設ガイド"><div class="ctg_menu_title"><span class="ctg_menu_main_title">アクセス＆施設ガイド</span><span class="ctg_menu_sub_title">ACCESS</span></div></div> 
+<div class="header_menu_list header_menu_access"> 
+<ul class="ctg_access js-ctg_tabs"> 
+<li class="js-tab">	
+										<a href="/modules/access/"><span class="ctg_link_text">所在地・アクセス方法</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/access/?page=index_timetable"><span class="ctg_link_text">ファン送迎バス時刻表</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/access/?page=index_facility"><span class="ctg_link_text">施設案内</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/access/?page=index_payseat"><span class="ctg_link_text">有料席について</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/access/?page=index_gourmet"><span class="ctg_link_text">グルメ案内</span>
+										</a>
+									</li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_player_info.svg" alt="兵庫支部選手情報"><div class="ctg_menu_title"><span class="ctg_menu_main_title">兵庫支部選手情報</span><span class="ctg_menu_sub_title">PLAYER INFO</span></div></div> 
+<div class="header_menu_list header_menu_racers"> 
+<ul class="ctg_racers js-ctg_tabs"> 
+<li class="js-tab">	
+										<a href="/modules/racers/"><span class="ctg_link_text">兵庫支部選手一覧</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/racers/?page=index_shibu_winner"><span class="ctg_link_text">兵庫支部選手優勝実績</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/racers/?page=index_racer_list"><span class="ctg_link_text">兵庫支部選手プロフィール一覧</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/racers/?page=index_boat_times"><span class="ctg_link_text">AMA BOAT TIMES</span>
+										</a>
+									</li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<div class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_information.svg" alt="各種サービス"><div class="ctg_menu_title"><span class="ctg_menu_main_title">各種サービス</span><span class="ctg_menu_sub_title">SERVICE</span></div></div> 
+<div class="header_menu_list service_width header_menu_service"> 
+<ul class="ctg_service js-ctg_tabs"> 
+<li class="js-tab">	
+										<a href="/modules/service/"><span class="ctg_link_text">ネット投票キャンペーン</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/service/?page=index_cashless"><span class="ctg_link_text">キャッシュレスカード</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/service/?page=index_mooovi"><span class="ctg_link_text">Moooviあまがさき</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/service/?page=index_official_sns"><span class="ctg_link_text">ボートレース尼崎公式SNS</span>
+										</a>
+									</li> 
+<li class="js-tab">	
+										<a href="/modules/service/?page=index_mascot"><span class="ctg_link_text">場内販売グッズ及び<br>マスコットキャラクター<br>紹介コーナー</span>
+										</a>
+									</li> 
+</ul> 
+<div class="header_menu_list_boat"></div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<a href="/modules/event/" class="ctg_menu_title_wrapper"><img class="ctg_menu_img" src="/cdn/pc/images/common/ico_event_service.svg" alt="イベント・ファンサービス"><div class="ctg_menu_title link_menu event_font_size"><span class="ctg_menu_main_title">イベント・ファンサービス</span><span class="ctg_menu_sub_title">EVENTS</span></div></a> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+				</div>
+			</div>
+		</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+			<div class="maincontainer_wrapper">
+				<!-- ここからパンくず ▶▶▶ -->
+									<div class="breadcrumbs">
+						<ul class="w_content"><li><a href="/" alt="トップを開く">トップ</a></li>
+<li>エラー</li>
+</ul>
+					</div>
+					<div class="c_second_page_title">
+							<img class="c_second_page_titler_svg" src="/cdn/pc/images/common/ico_h1_decoration.svg">
+							<h1 class="second_page_title">エラー</h1>
+							</div>									<main>
+<section id="com_content_wrapper" class="w_content"><div class="com_content"><div class="category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.0.4' type='text/css'><div class="sorry_contents">                <div class="sorry error">
+                    <div class="sorry_info">
+                        <p>お探しのページが見つかりませんでした。<br/>URLが間違っているか、ページが存在しません。<br/>サイトトップページからお探しください。</p>
+                    </div>
+                    <div class="sorry_image"><img src="/cdn/pc/images/sorry/img_sorry.png"></div>
+                    <div class="sorry_link_wrap"><a href="/index.php" class="par-btn01">TOPへ戻る</a></div>
+                </div></div></div></div></section>				</main>
+			</div>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">			
+			<div class="c_footer_menu w_fill">
+				<!-- フッターバナーエリア！ -->
+				<section class="w_fill top_footer_banner_content">
+					<div class="top_footer_wave_img"></div>
+					<div class="top_footer_banner_wrapper">
+						
+					            <div class="top_footer_banner_inner_content">
+                <ul class="top_footerbnr_list"><li class='top_footerbnr'><a href='https://gamble-shindan.com/?utm_source=sitelink&utm_medium=banner&utm_campaign=boatrace202203/' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/selfcheck.png?ver=20260427174906' alt='セルフチェック'></a></li><li class='top_footerbnr'><a href='https://www.boatrace.jp/bosyu/?utm_source=link&utm_medium=tb13&utm_campaign=tbnew' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/2019teleboat.jpg?ver=20260427174906' alt='テレボート'></a></li><li class='top_footerbnr'><a href='https://sup.jlc.ne.jp/index.php' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/sapri.jpg?ver=20260427174906' alt='レジャチャンサプリ'></a></li><li class='top_footerbnr'><a href='https://www.boatrace.jp/yamato/pc/extra/bosyu/index.html' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/bosyu.jpg?ver=20260427174906' alt='レーサー募集'></a></li><li class='top_footerbnr'><a href='https://www.facebook.com/boatracePR' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/boatrace-kouhou.gif?ver=20260427174906' alt='ボートレース広報'></a></li><li class='top_footerbnr'><a href='http://www.boatrace-pr.jp/' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/shinkoukai.jpg?ver=20260427174906' alt='振興会'></a></li><li class='top_footerbnr'><a href='https://www.boatrace.jp/extent/common/csr/index.html' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/shakaikoken.jpg?ver=20260427174906' alt='社会貢献スポーツ BOATRACE'></a></li><li class='top_footerbnr'><a href='http://www.nippon-foundation.or.jp/' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/nihonzaidan.png?ver=20260427174906' alt='日本財団'></a></li><li class='top_footerbnr'><a href='/modules/news/?page=index_info_detail&page_id=info&news_id=000485' target='_self'><img src='/uploads/cdn/banner/footer_banner/data/img_footer_oshirase1.jpg?ver=20260427174906' alt='お客さま相談窓口'></a></li><li class='top_footerbnr'><a href='https://www.bs-tvtokyo.co.jp/boatracespirits/' target='_blank'><img src='/uploads/cdn/banner/footer_banner/data/boatracespirits.jpg?ver=20260427174906' alt='全力YELLボートレーススピッツ'></a></li></ul>
+            </div>
+					</div>
+				</section>
+				<div class="w_content footer_content">
+					<div class="c_footer_menu_jotitle"><img src="/cdn/pc/images/common/logo_w.svg" alt="BOAT RACE 尼崎">
+						<div class="c_footer_contactinfo_wrapper">
+							<div class="c_footer_fansupport">
+								<div class="fansupport_left">
+									<p class="fansupport_txt">HPに関するお問い合わせ</p>
+									<div class="fansupport_contact">050-3499-0361</div>
+								</div>
+							</div>
+							<a href="/sp" target="_blank">
+								<div class="c_footer_smartph">
+									<span class="c_footer_smartph_txt">ボートレース尼崎<br>スマートフォンサイト</span>
+									<img class="ico_circle_arrow" src="/cdn/pc/images/common/ico_circle_arrow_g.svg" alt="緑の矢印">
+								</div>
+							</a>
+							<div class='c_footer_global_lang_menu'>
+								<ul class='global_lang_menu'>
+									<li class='item_lang_menu'>
+										<span class='global_lang_menu_ttl'>
+											<img src="/cdn/pc/images/common/ico_globe.svg?ver='.IMG_VER'" alt="地球儀の画像" />
+												<span class='global_lang_menu_title'>Language</span>
+										</span>
+									</li>
+									<li class='item_lang_menu'><a href="/modules/lang/">En</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_cchinese_sub">簡</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_tchinese_sub">繁</a></li>
+									<li class='item_lang_menu'><a href="/modules/lang/?page=index_korean_sub">한</a></li>
+								</ul>
+							</div>	
+						</div>
+					</div>
+					<div class="c_footer_global_menu">
+						<nav class="c_footer_menu_main">
+							<div class="ctg_menu_title_raceinfo"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"></span><span class="ctg_menu_title">レース情報</span></div> 
+<ul class="ctg_raceinfo"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_tenbo">レース展望</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_resultlist">レース結果</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/datafile/">モーターランキング</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_pdf">出走表・前日予想PDF</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・<br>前検タイムランキング</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/datafile/?page=index_syokin">賞金ランキング</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="https://www.boatrace.jp/owpc/pc/data/racersearch/index" rel="noopener" target="_blank">選手検索</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subinfo_area"> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">開催日程</span></div> 
+<ul class="ctg_wrapper ctg_c"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/cal/">開催日程</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">アクセス＆施設ガイド</span></div> 
+<ul class="ctg_wrapper ctg_access"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/access/">所在地・アクセス方法</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/access/?page=index_timetable">ファン送迎バス時刻表</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/access/?page=index_facility">施設案内</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/access/?page=index_payseat">有料席について</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/access/?page=index_gourmet">グルメ案内</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">兵庫支部選手情報</span></div> 
+<ul class="ctg_wrapper ctg_racers"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/racers/">兵庫支部選手一覧</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/racers/?page=index_shibu_winner">兵庫支部選手優勝実績</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/racers/?page=index_racer_list">兵庫支部選手プロフィール一覧</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/racers/?page=index_boat_times">AMA BOAT TIMES</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">各種サービス</span></div> 
+<ul class="ctg_wrapper ctg_service"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/service/">ネット投票キャンペーン</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/service/?page=index_cashless">キャッシュレスカード</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/service/?page=index_mooovi">Moooviあまがさき</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/service/?page=index_official_sns">ボートレース尼崎公式SNS</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/service/?page=index_mascot">場内販売グッズ及びマスコット<br>キャラクター紹介コーナー</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">初心者の方へ</span></div> 
+<ul class="ctg_wrapper ctg_beginner"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/beginner/">ボートレースの基礎知識</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/beginner/?page=index_industry">ボートレース業界の仕組み</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/beginner/?page=index_netvote">インターネット投票の楽しみ方</a></li> 
+</ul> 
+</div> 
+<div class="ctg_menu_title_subitem"> 
+<div class="ctg_menu_title_wrapper"><span class="ctg_menu_border"><span class="ctg_menu_title">インフォメーション</span></div> 
+<ul class="ctg_wrapper ctg_e"> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/event/?page=index_boatrace_park">ボートレースパーク化の取り組み</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/news/">インフォメーション</a></li> 
+<li><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_arrow_w.svg" alt="白い矢印"><a href="/modules/event/">イベント・ファンサービス</a></li> 
+</ul> 
+</div> 
+</div><!-- ◀◀◀ フッターメニューを表示します(共通部分) -->
+						</nav>
+					</div>
+					<div class='footer_scroll_top'>
+						<a id='js-scroll-top' class='item-scroll-top' href='javascript:void(0);'>
+						</a>
+				</div>
+				</div>
+			</div>
+			<div class="c_footer_general w_fill">
+				<div class="w_content c_footer_general_wrapper">
+					<div class="c_footer_menu_other">
+						<a class="c_footer_menu_other_link" href="/modules/other/"><img class="c_footer_menu_other_link_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>リンク</span></a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_faq"><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>よくある質問</span></a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_pinfo"><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>個人情報の取り扱いについて</span></a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/entry/contact/"><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>お問い合わせ</span></a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_sitemap"><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>サイトマップ</span></a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_kankyo"><img class="ctg_menu_white_img" src="/cdn/pc/images/common/ico_footerlink_arrow.svg" alt="黒い矢印"><span>推奨環境</span></a>
+
+					</div>
+					<div class="c_footer_copy">
+						<!-- <address><span class="copy_mark">©︎</span> BOATRACE MIKUNI. All rights reserved.</address> -->
+						<address>©BOATRACE AMAGASAKI All rights reserved.</address>
+					</div>
+				</div>
+			</div>
+			<!-- <div class='footer_scroll_top'><a id='js-scroll-top' class='item-scroll-top' href='javascript:void(0);'>TOP</a></div> -->
+		</footer>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8" />
+		
+		<!-- 20260702追加 GTM スタート-->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-TTF3F22F');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20260702追加 GTM エンド -->
+
+		<!-- 20220124追加 GTM スタート-->
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-5BWZB7W');</script>
+		<!-- End Google Tag Manager -->
+		<!-- 20220124追加 GTM エンド -->
+
+		<!-- 20200402追加 ytag スタート -->
+		<script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+		<script>
+			window.yjDataLayer = window.yjDataLayer || [];
+			function ytag() { yjDataLayer.push(arguments); }
+			ytag({"type":"ycl_cookie"});
+			</script>
+			<!-- Global site tag (gtag.js) - Google Ads: 803366698 -->
+			<script async src="https://www.googletagmanager.com/gtag/js?id=AW-803366698"></script>
+			<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+
+			gtag('config', 'AW-803366698');
+		</script>
+		<!-- 20200402追加　ytag エンド -->
+
+		<title>ボートレース芦屋 Official Site</title>
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<meta name="description" content="BOAT RACE 芦屋公式サイト。レース情報から最新のトピックスまでファン必見の情報が満載です。" />
+		<meta name="keywords" content="芦屋競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレースあしや,ボートレース,芦屋,ボートレース場,福岡県" />
+
+		<meta name="author" content="ボートレース芦屋" lang="ja" />
+		<meta name="copyright" content="BOAT RACE ASHIYA" />
+		<meta name="robots" content="INDEX,FOLLOW" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="format-detection" content="telephone=no" />
+
+		<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    	<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		
+		<link rel="stylesheet" href="/common_layout/css/color.css?ver=1.0.6">
+		<link rel="stylesheet" href="/common_layout/css/font.css?ver=1.0.6">
+		<link rel="stylesheet" href="/resources/assets/css/reset.css?ver=1.0.6">
+		<link rel="stylesheet" href="/resources/assets/css/common21.css?ver=1.0.6">
+		<link rel="stylesheet" href="/resources/assets/css/main.min.css?ver=1.0.6">
+
+		<script src="/resources/assets/js/jquery-3.6.0.min.js"></script>
+		<script src="/resources/assets/js/common21.js?ver=1.0.0"></script>
+		<script src="/resources/assets/js/slick.js?ver=1.0.0"></script>
+
+		<!-- Global site tag (gtag.js) - Google Analytics スタート -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=UA-84781097-16"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'UA-84781097-16');
+		</script>
+		<!-- Global site tag (gtag.js) - Google Analytics エンド -->
+
+	</head>
+
+	<body class="race-close">
+
+		<!-- 20260702追加 GTM (noscript) スタート-->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TTF3F22F"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- 20260702追加 GTM (noscript) エンド -->
+
+		<!-- 20220124追加 GTM (noscript) スタート-->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BWZB7W"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- 20220124追加 GTM (noscript) エンド -->
+
+		<!-- ▼▼▼ コンテンツのヘッダー(共通部分) ▼▼▼ -->
+		<header class="c_header w_fill">
+			<div class="c_header_info w_content">
+				<div class="c_header_wrapper">
+					<div class="c_header_left_block">
+						<div class="c_header_logo_block">
+							<!-- ★★★ Logo タイトル ★★★ -->
+							<a class="c_header_jo_logo" href="/"><img src="/cdn/pc/images/common/logo_boatrace1_1.svg" alt="BOAT RACE 芦屋"></a>
+							<!-- ★★★ あし夢キャラクター（季節毎で切り替わる） ★★★ -->
+							<div class="c_header_ashimu season_winter"><span class="character1_winter"></span></div>
+						</div>
+						<!-- ★★★ 今日の日付と開催状況 ★★★ -->
+						<div class="c_header_dateinfo">
+							<div class="c_header_dateinfo_state state-notheld"><img src="/cdn/pc/images/common/text_notheld.png" alt="本日非開催" /></div>
+							<div class="c_header_dateinfo_separator"><span class="separator"></span><span class="separator"></span><span class="separator"></span></div>
+							<div class="c_header_dateinfo_date"><span class="item_date">12/9</span><span class="item_weekday">（wed）</span></div>
+							<div class="c_header_dateinfo_kaimon"><span class="kaimon_txt">開門時間</span><span class="kaimon_time">— —</span></div>
+						</div>
+					</div>
+					<div class="c_header_right_block">
+						<div class="c_header_right_wrapper">
+							<!-- ★★★ c_header_r_block1 Language＆SNSエリア ★★★ -->
+							<div class="c_header_r_block1">
+								<div class="header_language">
+									<dl class="language_list">
+										<dt>Language</dt>
+										<dd><a href="/modules/lang/"><img src="/cdn/pc/images/common/icon_language1_1.png" alt="En"></a></dd>
+										<dd><a href="/modules/lang/?page=index_cchinese_sub"><img src="/cdn/pc/images/common/icon_language1_2.png" alt="簡"></a></dd>
+										<dd><a href="/modules/lang/?page=index_tchinese_sub"><img src="/cdn/pc/images/common/icon_language1_3.png" alt="繁"></a></dd>
+										<dd><a href="/modules/lang/?page=index_korean_sub"><img src="/cdn/pc/images/common/icon_language1_4.png" alt="한"></a></dd>
+									</dl><!-- /.language_list -->
+								</div>
+								<div class="header_sns">
+									<dl class="sns_list">
+										<dt>SNS</dt>
+										<dd><a  href="https://www.facebook.com/boatrace.asiya.jp" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/icon_sns1_1.png" alt="Facebook"></a></dd>
+										<dd><a  href="https://twitter.com/BoatraceAshiya" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/icon_sns1_2.png?v=1.1" alt="X"></a></dd>
+										<dd><a  href="https://page.line.me/ashiya-boatrace" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/icon_sns1_3.png" alt="LINE"></a></dd>
+										<dd><a  href="https://www.instagram.com/boatrace_ashiya/" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/icon_sns1_4.png" alt="Instagram"></a></dd>
+										<dd><a  href="https://www.youtube.com/channel/UCeyQwUd3H1p-e4R50yJ6K7Q" rel="noopener" target="_blank"><img src="/cdn/pc/images/common/icon_sns1_5.png" alt="YouTube"></a></dd>
+									</dl>
+								</div>
+							</div>
+							<!-- ★★★ c_header_r_block2 発売情報 ★★★ -->
+							<div class="c_header_r_block2">
+								
+<!-- ▼▼▼ 発売エリアレイアウト生成 ▼▼▼ -->
+<ul class="header_icon_notes_list">
+	<li><i class="mark is-morning"></i>モーニング</li>
+	<li><i class="mark is-summertime"></i>サマータイム</li>
+	<li><i class="mark is-nighter"></i>ナイター</li>
+	<li><i class="mark is-lady"></i>女子戦</li>
+</ul>
+<div class="header_hatsubai_block">
+	<div class="hatsubai_block jogai">
+		<div class="hatsubai_header">
+			<h6 class="item_date">12/9の場外発売</h6>
+			<div class="item_kaimon">開門時間<span class="item_time">— —</span></div>
+		</div>
+		<div class="hatsubai_data">
+			<ul class="hatsubai_data_list">
+				<li class="__nodata">本日の場外発売はありません</li>			</ul>
+		</div>
+	</div>
+	<div class="hatsubai_block sotomuke">
+		<div class="hatsubai_header">
+			<h6 class="item_date">12/9の外向発売</h6>
+			<div class="item_kaimon">開門時間<span class="item_time">7:00</span></div>
+		</div>
+		<div class="hatsubai_data">
+			<ul class="hatsubai_data_list">
+						<li>
+				<span class="item_jo">蒲郡</span>
+				<span class="par-ico_grade col-G1"><span class="small_font_9px">ＧⅠ</span></span>
+				<i class='mark is-nighter'></i>
+				
+			</li>			<li>
+				<span class="item_jo">三国</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				<i class='mark is-morning'></i>
+				
+			</li>			<li>
+				<span class="item_jo">鳴門</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				<i class='mark is-morning'></i>
+				
+			</li>			<li>
+				<span class="item_jo">戸田</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				
+				
+			</li>			<li>
+				<span class="item_jo">多摩川</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				
+				
+			</li>			<li>
+				<span class="item_jo">常滑</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				
+				
+			</li>			<li>
+				<span class="item_jo">尼崎</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				
+				<i class='mark is-lady'></i>
+			</li>			<li>
+				<span class="item_jo">福岡</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				
+				
+			</li>			<li>
+				<span class="item_jo">丸亀</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				<i class='mark is-nighter'></i>
+				
+			</li>			<li>
+				<span class="item_jo">下関</span>
+				<span class="par-ico_grade col-IP"><span class="small_font_9px">一般</span></span>
+				<i class='mark is-nighter'></i>
+				
+			</li>			</ul>
+		</div>
+	</div>
+</div>
+<!-- ▲▲▲ 発売エリアレイアウト生成 ▲▲▲ -->							</div>
+						</div>
+						<div class="c_header_right_bg"></div>
+					</div>
+				</div>
+			</div>
+			<!-- ★★★ ヘッダーメニュー ★★★ -->
+			<div id="c_header_menu" class="w_fill">
+				<nav class="w_content">
+					<div class="c_header_menu_main_block"> 
+<h5 class="menu_category">レース情報</h5> 
+<div class="header_menu_list header_menu_raceinfo"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">レース情報</div> 
+<ul> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・<br/>前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racers_comment">選手コメント</a></li> 
+<li><a href="/modules/raceinfo/?page=index_sunrise">企画番組</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5 class="menu_category">データファイル</h5> 
+<div class="header_menu_list header_menu_datafile"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">データファイル</div> 
+<ul> 
+<li><a href="/modules/datafile/">モーター台帳</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/racers/">スター候補選手</a></li> 
+<li><a href="/modules/racers/?page=index_newcomer">新人選手紹介</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5 class="menu_category"><a href="/modules/cal/">開催日程</a></h5> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5 class="menu_category">アクセス・施設案内</h5> 
+<div class="header_menu_list header_menu_access"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">アクセス・<br/>施設案内</div> 
+<ul> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_timetable">無料タクシー・無料バス時刻表</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設案内</a></li> 
+<li><a href="/modules/access/?page=index_ashimu">外向発売所「アシ夢テラス」</a></li> 
+<li><a href="/modules/access/?page=index_cafe">ASHIMU CAFE</a></li> 
+<li><a href="/modules/access/?page=index_katsuyama">BTS勝山</a></li> 
+<li><a href="/modules/access/?page=index_takajyo">BTS高城</a></li> 
+<li><a href="/modules/access/?page=index_kinpou">BTS金峰</a></li> 
+<li><a href="/modules/access/?page=index_hyuga">BTS日向</a></li> 
+<li><a href="/modules/access/?page=index_tenmonkan">BTS天文館</a></li> 
+<li><a href="/modules/access/?page=index_kama">BTS嘉麻</a></li> 
+<li><a href="/modules/access/?page=index_miyazaki">BTS宮崎</a></li> 
+<li><a href="/modules/access/?page=index_nichinan">BTSオラレ日南</a></li> 
+<li><a href="/modules/access/?page=index_kajiki">BTS加治木</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5 class="menu_category">新着情報・イベント情報</h5> 
+<div class="header_menu_list header_menu_news"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">新着情報・<br/>イベント情報</div> 
+<ul> 
+<li><a href="/modules/news/">新着情報</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント情報（本場）</a></li> 
+<li><a href="/modules/news/?page=index_bts">BTS情報</a></li> 
+<li><a href="/modules/news/?page=index_dento">電話投票キャンペーン</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> 
+<div class="c_header_menu_main_block"> 
+<h5 class="menu_category">各種サービス</h5> 
+<div class="header_menu_list header_menu_service"> 
+<div class="menu_list_wrapper"> 
+<div class="menu_category_header">各種サービス</div> 
+<ul> 
+<li><a href="https://ashi-mem.jp/" rel="noopener" target="_blank">芦屋サンライズメンバーズ</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレス会員｢アシ夢カード｣</a></li> 
+<li><a href="/modules/service/?page=index_magazine">メールマガジン</a></li> 
+<li><a href="/modules/service/?page=index_telservice">TEL情報</a></li> 
+</ul> 
+</div> 
+</div> 
+</div> <!-- ◀◀◀ ヘッダーメニューを表示します(共通部分) -->
+				</nav>
+			</div>
+
+					</header>
+		<!-- ▲▲▲ コンテンツのヘッダー(共通部分) ▲▲▲ -->
+
+
+		<!-- ▼▼▼ メインコンテンツ ▼▼▼ -->
+		<div id="maincontainer" class="w_fill second_page_container">
+							<!-- ここはセカンドページタイトル ▶▶▶ -->
+				<div class="c_second_page_title"><h1 class="second_page_title">エラー</h1></div>
+				<!-- ここからパンくず ▶▶▶ -->
+				<div class="breadcrumbs">
+					<ul class="w_content"><li><a href="/" alt="トップを開く">トップ</a></li>
+<li>エラー</li>
+</ul>
+				</div>
+							<main>
+<section id="com_content_wrapper" class="w_fill"><div class="com_content w_content"><div class="category_error"><link rel='stylesheet' href='/resources/assets/css/sorry.css?ver=1.0.6' type='text/css'><div class="sorry_contents">                <div class="sorry">
+                    <div class="sorry_info">
+                        <h3 class="sorry__title">404 NOT FOUND</h3>
+                        <p>お探しのページは見つかりませんでした。<br/>サイトTOPページよりご覧ください。</p>
+                    </div>
+                    <div class="sorry_ashimu">
+                        <img src="/cdn/pc/images/sorry/img_character1_5_20220721.png">
+                    </div>
+                    <div class="sorry_link_wrap"><a href="/index.php" class="par-btn01 right_arrow">TOPページへ</a></div>  
+                </div></div></div></div></section>			</main>
+		</div>
+		<!-- ▲▲▲ メインコンテンツ ▲▲▲ -->
+
+		<!-- ▼▼▼ コンテンツのフッター(共通部分) ▼▼▼ -->
+		<footer class="w_fill">
+			<nav id="c_footer_menu" class="w_fill">
+				<div class="w_content footer1">
+					<div class="footer1_left">
+						<p class="footer_logo"><img src="/cdn/pc/images/common/logo_boatrace2_1.svg" width="227" alt=""></p>
+						<p class="footer_address">福岡県遠賀郡芦屋町大字芦屋3540番地<br>093-223-0581(代)</p>
+					</div>
+					<nav id="c_footer_menu_main" class="footer1_right">
+						<div class="c_footer_menu_main_block"> 
+<h5 class="menu_category">レース情報</h5> 
+<ul> 
+<li><a href="/modules/raceinfo/">シリーズインデックス</a></li> 
+<li><a href="/modules/raceinfo/?page=index_resultlist">レース結果一覧</a></li> 
+<li><a href="/modules/raceinfo/?page=index_pdf">出走表PDF</a></li> 
+<li><a href="/modules/raceinfo/?page=index_timerank">モーター抽選結果・<br/>前検タイムランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racecourse">進入コース別選手成績</a></li> 
+<li><a href="/modules/raceinfo/?page=index_tokutenrank">得点率ランキング</a></li> 
+<li><a href="/modules/raceinfo/?page=index_racers_comment">選手コメント</a></li> 
+<li><a href="/modules/raceinfo/?page=index_sunrise">企画番組</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5 class="menu_category">データファイル</h5> 
+<ul> 
+<li><a href="/modules/datafile/">モーター台帳</a></li> 
+<li><a href="/modules/datafile/?page=index_boat">ボートデータ</a></li> 
+<li><a href="/modules/datafile/?page=index_deme">出目データ</a></li> 
+<li><a href="/modules/datafile/?page=index_suimen">水面特性・進入コース別情報</a></li> 
+<li><a href="/modules/racers/">スター候補選手</a></li> 
+<li><a href="/modules/racers/?page=index_newcomer">新人選手紹介</a></li> 
+</ul> 
+<h5 class="menu_category"><a href="/modules/cal/">開催日程</a></h5> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5 class="menu_category">アクセス・施設案内</h5> 
+<ul> 
+<li><a href="/modules/access/">アクセス</a></li> 
+<li><a href="/modules/access/?page=index_timetable">無料タクシー・無料バス時刻表</a></li> 
+<li><a href="/modules/access/?page=index_facility">施設案内</a></li> 
+<li><a href="/modules/access/?page=index_ashimu">外向発売所「アシ夢テラス」</a></li> 
+<li><a href="/modules/access/?page=index_cafe">ASHIMU CAFE</a></li> 
+<li><a href="/modules/access/?page=index_katsuyama">BTS勝山</a></li> 
+<li><a href="/modules/access/?page=index_takajyo">BTS高城</a></li> 
+<li><a href="/modules/access/?page=index_kinpou">BTS金峰</a></li> 
+<li><a href="/modules/access/?page=index_hyuga">BTS日向</a></li> 
+<li><a href="/modules/access/?page=index_tenmonkan">BTS天文館</a></li> 
+<li><a href="/modules/access/?page=index_kama">BTS嘉麻</a></li> 
+<li><a href="/modules/access/?page=index_miyazaki">BTS宮崎</a></li> 
+<li><a href="/modules/access/?page=index_nichinan">BTSオラレ日南</a></li> 
+<li><a href="/modules/access/?page=index_kajiki">BTS加治木</a></li> 
+</ul> 
+</div> 
+<div class="c_footer_menu_main_block"> 
+<h5 class="menu_category">新着情報・イベント情報</h5> 
+<ul> 
+<li><a href="/modules/news/">新着情報</a></li> 
+<li><a href="/modules/news/?page=index_event">イベント情報（本場）</a></li> 
+<li><a href="/modules/news/?page=index_bts">BTS情報</a></li> 
+<li><a href="/modules/news/?page=index_dento">電話投票キャンペーン</a></li> 
+</ul> 
+<h5 class="menu_category">各種サービス</h5> 
+<ul> 
+<li><a href="https://ashi-mem.jp/" rel="noopener" target="_blank">芦屋サンライズメンバーズ</a></li> 
+<li><a href="/modules/service/?page=index_cashless">キャッシュレス会員｢アシ夢カード｣</a></li> 
+<li><a href="/modules/service/?page=index_magazine">メールマガジン</a></li> 
+<li><a href="/modules/service/?page=index_telservice">TEL情報</a></li> 
+</ul> 
+</div><!-- ◀◀◀ フッターメニューを表示します(共通部分) -->
+					</nav>
+				</div>
+				<div class="footer2">
+					<div class="w_content">
+						<div id="c_footer_menu_other">
+							<a class="c_footer_menu_other_link" href="/modules/entry/contact/">ご意見・ご要望</a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/">よくあるご質問</a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_kankyo">推奨環境</a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_link">リンク集</a><!--
+							--><a class="c_footer_menu_other_link" href="/modules/other/?page=index_pinfo">個人情報の取り扱いについて</a>
+						</div>
+						<div id="c_footer_copy">
+							<span>Copyrights (C) 2022 BoatRace Ashiya All Rights Reserved.</span>
+						</div>
+					</div>
+				</div>
+			</nav>
+		</footer>
+		<div class='footer_scroll_top'><a id='js-scroll-top' class='item-scroll-top' href='javascript:void(0);'></a></div>
+		<!-- ▲▲▲ コンテンツのフッター(共通部分) ▲▲▲ -->
+	</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>ボートレースからつ Official Site</title>
+    <meta name="viewport" content="width=1920">
+    <meta name="description" content="BOAT RACE からつ公式サイト。レース情報から最新のトピックスまでファン必見の情報が満載です。" />
+    <meta name="keywords" content="からつ競艇,競艇,kyotei,kyoutei,競艇場,boatrace,boat,ボートレースからつ,ボートレース,唐津,ボートレース場,佐賀" />
+    <meta name="author" content="ボートレースからつ" lang="ja" />
+    <meta name="copyright" content="BOAT RACE KARATSU" />
+    <meta name="robots" content="INDEX,FOLLOW" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
+    <link rel="stylesheet" href="https://www.boatrace-karatsu.jp/themes/karatsu/css/reset.css?ver=1.57">
+    <link rel="stylesheet" href="https://www.boatrace-karatsu.jp/themes/karatsu/css/common23.css?ver=1.57">
+    <script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/lib/jquery-2.2.4.min.js"></script>
+    <script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/lib/jquery.easing.1.3.js"></script>
+    <script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/lib/jquery.easing.1.3.js"></script>
+
+
+    <script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/viewport.js"></script>
+
+    <!-- 20220125 -->
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-W5CD54Z');</script>
+    <!-- End Google Tag Manager -->
+    <!-- 20220125 -->
+
+    <!-- 20260827 -->
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NPW44LDD');</script>
+    <!-- End Google Tag Manager -->
+    <!-- 20260827 -->
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-84781097-13"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'UA-84781097-13');
+    </script>
+              
+      </head>
+  <body class="state_close">
+    <!-- 20220125 -->
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5CD54Z"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- 20220125 -->
+
+    <!-- 20260827 -->
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPW44LDD"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- 20260827 -->
+     
+    <header>
+                      <div class="com-header">
+        <div class="com-header__block1">
+          <h1 class="com-header__logo"><a href="/" aria-label="BOATRACEからつホームページ"><img src="https://www.boatrace-karatsu.jp/themes/karatsu/images/common/logo.png" alt="BOATRACE からつ 23#"></a></h1>
+          <div class="com-header__dateinfo"><div class="header_date"><span class="item_date">12<span class="txt_slash">/</span>09</span><span class="item_weekday" data-weekNo="3">（水）</span></div><div class="header_hatsubai"><a class="item_hatsubai_link" href="/modules/cal/">場外発売一覧</a></div></div>          <div class="com-header__state" state="close"><span class="item_kaisai_status">非開催</span></div>          <nav id="gnav" class="header_nav">
+            <div class="nav_wrapper">
+              <ul class="nav_list">
+                <li class="nav-category raceinfo"><span class="nav-category__title"><span class="item_title">レース情報</span></span>
+<div class="nav-category_outer"><div class="nav-category_inner -col1"><ul class="category_list"><li page="seriese"><a href="/modules/raceinfo/" title="シリーズインデックス" ><span>シリーズインデックス</span></a></li>
+<li page="resultlist"><a href="/modules/raceinfo/?page=index_resultlist" title="レース結果" ><span>レース結果</span></a></li>
+<li page="pdf"><a href="/modules/raceinfo/?page=index_pdf" title="出走表・前日予想PDF" ><span>出走表・前日予想PDF</span></a></li>
+<li page="timerank"><a href="/modules/raceinfo/?page=index_timerank" title="モーター抽選結果・前検タイムランキング" ><span>モーター抽選結果・<br>前検タイムランキング</span></a></li>
+<li page="zensou"><a href="/modules/raceinfo/?page=index_zensou" title="全国最近5節成績" ><span>全国最近5節成績</span></a></li>
+<li page="racecourse"><a href="/modules/raceinfo/?page=index_racecourse" title="進入コース別選手成績" ><span>進入コース別選手成績</span></a></li>
+<li page="konsetsu"><a href="/modules/raceinfo/?page=index_konsetsu" title="今節の進入コース別成績・決まり手" ><span>今節の進入コース別<br>成績・決まり手</span></a></li>
+<li page="tokutenrank"><a href="/modules/raceinfo/?page=index_tokutenrank" title="得点率ランキング" ><span>得点率ランキング</span></a></li>
+<li page="tenbo"><a href="/modules/raceinfo/?page=index_tenbo" title="レース展望" ><span>レース展望</span></a></li>
+<li page="racers_comment"><a href="/modules/raceinfo/?page=index_racers_comment" title="全選手コメント" ><span>全選手コメント</span></a></li>
+<li page="marutoku"><a href="/modules/raceinfo/?page=index_marutoku" title="今節出場選手の舟券攻略ヒント" ><span>今節出場選手の<br>舟券攻略ヒント</span></a></li>
+</ul></div></div></li><li class="nav-category datafile"><span class="nav-category__title"><span class="item_title">データ<br>ファイル</span></span>
+<div class="nav-category_outer"><div class="nav-category_inner -col1"><ul class="category_list"><li page="motordata"><a href="/modules/datafile/" title="モーターデータ" ><span>モーターデータ</span></a></li>
+<li page="boat"><a href="/modules/datafile/?page=index_boat" title="ボートデータ" ><span>ボートデータ</span></a></li>
+<li page="deme"><a href="/modules/datafile/?page=index_deme" title="出目データ" ><span>出目データ</span></a></li>
+<li page="suimen"><a href="/modules/datafile/?page=index_suimen" title="水面特性・進入コース別情報" ><span>水面特性・<br>進入コース別情報</span></a></li>
+<li page="kikaku"><a href="/modules/datafile/?page=index_kikaku" title="企画レース" ><span>企画レース</span></a></li>
+<li page="ichioshi"><a href="/modules/datafile/?page=index_ichioshi" title="なべのメモリー" ><span>なべのメモリー</span></a></li>
+<li page="kobeya"><a href="/modules/news/?storyid=258" title="なべの小部屋" ><span>なべの小部屋</span></a></li>
+<li page="shibu"><a href="/modules/racers/" title="佐賀支部選手一覧" ><span>佐賀支部選手一覧</span></a></li>
+<li page="winners_record"><a href="/modules/datafile/?page=index_winners_record" title="記念競走優勝選手一覧" ><span>記念競走優勝選手一覧</span></a></li>
+</ul></div></div></li><li class="nav-category cal"><a class="nav-category__title"  href="/modules/cal/" title="開催日程を開く"><span class="item_title">開催日程</span></a>
+</li><li class="nav-category news"><span class="nav-category__title"><span class="item_title">お知らせ・<br>イベント情報</span></span>
+<div class="nav-category_outer"><div class="nav-category_inner -col1"><ul class="category_list"><li page="info"><a href="/modules/news/" title="お知らせ" ><span>お知らせ</span></a></li>
+<li page="event"><a href="/modules/news/?page=index_event" title="イベント情報" ><span>イベント情報</span></a></li>
+<li page="netvote"><a href="/modules/news/?page=index_netvote" title="ネット投票キャンペーン" ><span>ネット投票<br>キャンペーン</span></a></li>
+</ul></div></div></li><li class="nav-category access"><span class="nav-category__title"><span class="item_title">アクセス・<br>施設案内</span></span>
+<div class="nav-category_outer"><div class="nav-category_inner -col1"><ul class="category_list"><li page="facility"><a href="/modules/access/?page=index_facility" title="施設案内ボートレースからつ（本場）" ><span>施設案内<br>ボートレースからつ（本場）</span></a></li>
+<li page="karatsu"><a href="/modules/access/" title="交通アクセス本場・外向発売所" ><span>交通アクセス<br>本場・外向発売所</span></a></li>
+<li page="timetable"><a href="/modules/access/?page=index_timetable" title="無料バス運行サービス" ><span>無料バス運行サービス</span></a></li>
+<li page="dreampit"><a href="/modules/access/?page=index_dream_pit" title="施設案内外向発売所 ドリームピット" ><span>施設案内<br>外向発売所 ドリームピット</span></a></li>
+<li page="minit"><a href="/modules/access/?page=index_bts_minit" title="施設案内BTS唐津ミニット" ><span>施設案内<br>BTS唐津ミニット</span></a></li>
+<li page="yobuko"><a href="/modules/access/?page=index_bts_yobuko" title="施設案内BTSオラレ呼子" ><span>施設案内<br>BTSオラレ呼子</span></a></li>
+<li page="karaful"><a href="https://karatsu-karaful.jp/" target="_blank" title="1Fコミュニティエリア（外部リンク）" ><span>1Fコミュニティエリア<br>（外部リンク）</span></a></li>
+<li page="mooovi"><a href="https://mooovi-karatsu.jp/" target="_blank" title="Mooovi（外部リンク）" ><span>Mooovi<br>（外部リンク）</span></a></li>
+</ul></div></div></li><li class="nav-category service"><span class="nav-category__title"><span class="item_title">各種<br>サービス</span></span>
+<div class="nav-category_outer"><div class="nav-category_inner -col1"><ul class="category_list"><li page="cm"><a href="/modules/service/" title="CM・映像集" ><span>CM・映像集</span></a></li>
+<li page="monthly"><a href="/modules/service/?page=index_monthly" title="マンスリーレースガイド" ><span>マンスリーレースガイド</span></a></li>
+<li page="telservice"><a href="/modules/service/?page=index_telservice" title="電話情報" ><span>電話情報</span></a></li>
+<li page="point"><a href="https://karapo.jp/" target="_blank" title="からポクラブ（外部リンク）" ><span>からポクラブ<br>（外部リンク）</span></a></li>
+<li page="karamo"><a href="http://www.infoworld.co.jp/karatsu_cl/" target="_blank" title="キャッシュレスKARAMOカード（外部リンク）" ><span>キャッシュレス<br>KARAMOカード<br>（外部リンク）</span></a></li>
+<li page="faq"><a href="/modules/other/?page=index_faq" title="よくある質問" ><span>よくある質問</span></a></li>
+</ul></div></div></li>              </ul>
+            </div>
+          </nav>
+        </div>
+        <div class="com-header__block2">
+          <div class="com-header_msg_content">
+            <h4 class="com-header_msg_title">NEWS</h4>
+            <div id="js-headermarquee" class="com-header_msg_marquee">
+              <p><a href="https://karapo.jp"  target="_blank" style="color:#2c4455;">12/20～12/25 からポ第1レース2倍、優勝戦5倍</a></p>
+            </div>
+          </div>
+          <div class="com-header_sns">
+            <h4 class="header_sns_title">SNS</h4>
+            <ul class="header_sns_list">
+              <li class="item_sns"><a href="https://page.line.me/boatracekaratsu" target="_blank" aria-label="LINE"><img src="https://www.boatrace-karatsu.jp/themes/karatsu/images/common/line.svg" alt="LINE"></a></li>
+              <li class="item_sns"><a href="https://www.instagram.com/boatracekaratsu/" target="_blank" aria-label="Instagram"><img src="https://www.boatrace-karatsu.jp/themes/karatsu/images/common/instagram.svg" alt="Instagram"></a></li>
+              <li class="item_sns"><a href="https://twitter.com/boatrace_karaat" target="_blank" aria-label="X"><img src="https://www.boatrace-karatsu.jp/themes/karatsu/images/common/x.svg" alt="X"></a></li>
+              <li class="item_sns"><a href="https://www.youtube.com/user/boatracekaratsu/" target="_blank" aria-label="YouTube"><img src="https://www.boatrace-karatsu.jp/themes/karatsu/images/common/youtube.svg" alt="YouTube"></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <div class="breadcrumbs">
+      <div class="breadcrumbs_inner">
+         <ul class="breadcrumbs_list"><li><a href="/" alt="トップを開く">TOP</a></li>
+<li>エラー</li>
+</ul>
+      </div>
+    </div>
+    <div class="main_wrapper">
+      <main id="main" class="main second" data-fsize="middle">
+        <div class="second_outer">
+          <div class="page_head_outer">
+            <div class="page_head_table">
+                          <h2 class="page_head_inner_title error"><i class="page_icon"></i><span class="page_ttl">エラー</span></h2>
+                        </div>
+          </div>
+          <div class="section_inner">
+                        <link rel='stylesheet' href='/function/css/sorry.css?ver=1' type='text/css'>
+<div class="contents__inner">        <div class="sorry error">
+            <div class="sorry_info">
+            	<h3 class="sorry__title">404 NOT FOUND</h3>
+                <p>お探しのページは見つかりませんでした。<br>サイトTOPページよりご覧ください。</p>
+            </div>
+            <div class="sorry_mascot">
+                <img src="/function/images/sorry_mascot.png">
+            </div>
+            <div class="sorry_link_wrap"><a href="/" class="com-button01">トップページへ</a></div>
+        </div></div>                     </div>
+        </div>
+      </main>
+    </div>
+
+
+    <footer class="com-footer">
+      <div class="com-footer_block1">
+        <!-- <div class="footer-btnTop">
+          <div class="footer-btnTop-wrap">
+            <a href="#top" class="pageTop1 js__scroll"><span>top</span></a>
+          </div>
+        </div> -->
+        <nav class="footer_gmenu_list">
+          <!-- カラム１ -->
+          <div class="footer_gmenu_col column1">
+            <h3>レース情報</h3>
+            <ul class="gmenu_list">
+              <li><a href="/modules/raceinfo/" aria-label="シリーズインデックス">シリーズインデックス</a></li>
+              <li><a href="/modules/raceinfo/?page=index_resultlist" aria-label="レース結果">レース結果</a></li>
+              <li><a href="/modules/raceinfo/?page=index_pdf" aria-label="出走表・前日予想PDF">出走表・前日予想PDF</a></li>
+              <li><a href="/modules/raceinfo/?page=index_timerank" aria-label="モーター抽選結果・前検タイムランキング">モーター抽選結果・前検タイムランキング</a></li>
+              <li><a href="/modules/raceinfo/?page=index_zensou" aria-label="全国最近5節成績">全国最近5節成績</a></li>
+              <li><a href="/modules/raceinfo/?page=index_racecourse" aria-label="進入コース別選手成績">進入コース別選手成績</a></li>
+              <li><a href="/modules/raceinfo/?page=index_konsetsu" aria-label="今節の進入コース別成績・決まり手">今節の進入コース別成績・決まり手</a></li>
+              <li><a href="/modules/raceinfo/?page=index_tokutenrank" aria-label="得点率ランキング">得点率ランキング</a></li>
+              <li><a href="/modules/raceinfo/?page=index_tenbo" aria-label="レース展望">レース展望</a></li>
+              <li><a href="/modules/raceinfo/?page=index_racers_comment" aria-label="全選手コメント">全選手コメント</a></li>
+              <li><a href="/modules/raceinfo/?page=index_marutoku" aria-label="今節出場選手の舟券攻略ヒント">今節出場選手の舟券攻略ヒント</a></li>
+            </ul>
+          </div>
+
+          <!-- カラム２ -->
+          <div class="footer_gmenu_col column2">
+            <h3>データファイル</h3>
+            <ul class="gmenu_list">
+              <li><a href="/modules/datafile/" aria-label="モーターデータ">モーターデータ</a></li>
+              <li><a href="/modules/datafile/?page=index_boat" aria-label="ボートデータ">ボートデータ</a></li>
+              <li><a href="/modules/datafile/?page=index_deme" aria-label="出目データ">出目データ</a></li>
+              <li><a href="/modules/datafile/?page=index_suimen" aria-label="水面特性・進入コース別情報">水面特性・進入コース別情報</a></li>
+              <li><a href="/modules/datafile/?page=index_kikaku" aria-label="企画レース">企画レース</a></li>
+              <li><a href="/modules/datafile/?page=index_ichioshi" aria-label="なべのメモリー">なべのメモリー</a></li>
+              <li><a href="/modules/news/?storyid=258" aria-label="なべの小部屋">なべの小部屋</a></li>
+              <li><a href="/modules/racers/" aria-label="佐賀支部選手一覧">佐賀支部選手一覧</a></li>
+              <li><a href="/modules/datafile/?page=index_winners_record" aria-label="記念競走優勝選手一覧">記念競走優勝選手一覧</a></li>
+            </ul>
+
+            <h3>お知らせ・イベント情報</h3>
+            <ul class="gmenu_list">
+              <li><a href="/modules/news/" aria-label="お知らせ">お知らせ</a></li>
+              <li><a href="/modules/news/?page=index_event" aria-label="イベント情報">イベント情報</a></li>
+              <li><a href="/modules/news/?page=index_netvote" aria-label="ネット投票キャンペーン">ネット投票キャンペーン</a></li>
+            </ul>
+          </div>
+
+          <!-- カラム３ -->
+          <div class="footer_gmenu_col column3">
+            <h3>アクセス・施設案内</h3>
+            <ul class="gmenu_list">
+              <li><a href="/modules/access/?page=index_facility" aria-label="施設案内 ボートレースからつ（本場）">施設案内<br>ボートレースからつ（本場）</a></li>
+              <li><a href="/modules/access/" aria-label="交通アクセス 本場・外向発売所">交通アクセス<br>本場・外向発売所</a></li>
+              <li><a href="/modules/access/?page=index_timetable" aria-label="無料バス運行サービス">無料バス運行サービス</a></li>
+              <li><a href="/modules/access/?page=index_dream_pit" aria-label="施設案内 外向発売所ドリームピット">施設案内<br>外向発売所ドリームピット</a></li>
+              <li><a href="/modules/access/?page=index_bts_minit" aria-label="施設案内 BTS唐津ミニット">施設案内<br>BTS唐津ミニット</a></li>
+              <li><a href="/modules/access/?page=index_bts_yobuko" aria-label="施設案内 BTSオラレ呼子">施設案内<br>BTSオラレ呼子</a></li>
+              <li><a href="https://karatsu-karaful.jp/" aria-label="1Fコミュニティエリア" target="_blank">1Fコミュニティエリア<br>（外部リンク）</a></li>
+              <li><a href="https://mooovi-karatsu.jp/" aria-label="Mooovi（外部リンク）" target="_blank">Mooovi（外部リンク）</a></li>
+            </ul>
+
+            <h3>各種サービス</h3>
+            <ul class="gmenu_list">
+              <li><a href="/modules/service/" aria-label="CM・映像集">CM・映像集</a></li>
+              <li><a href="/modules/service/?page=index_monthly" aria-label="マンスリーレースガイド">マンスリーレースガイド</a></li>
+              <li><a href="/modules/service/?page=index_telservice" aria-label="電話情報">電話情報</a></li>
+              <li><a href="https://karapo.jp/" aria-label="からポクラブ（外部リンク）" target="_blank">からポクラブ（外部リンク）</a></li>
+              <li><a href="http://www.infoworld.co.jp/karatsu_cl/" aria-label="キャッシュレスKARAMOカード（外部リンク）" target="_blank">キャッシュレスKARAMOカード<br>（外部リンク）</a></li>
+            </ul>
+          </div>
+
+          <!-- カラム４ -->
+          <div class="footer_gmenu_col column4">
+            <a class="footer_gmenu_btn" href="/modules/cal/" aria-label="開催日程">開催日程</a>
+            <!-- その他メニュー -->
+            <ul class="footer_other_menu">
+              <li><a href="/modules/other/" aria-label="リンクコーナー">リンクコーナー</a></li>
+              <li><a href="/modules/other/?page=index_pinfo" aria-label="プライバシーポリシー">プライバシーポリシー</a></li>
+              <li><a href="/modules/other/?page=index_kankyo" aria-label="推奨環境">推奨環境</a></li>
+              <li><a href="/modules/other/?page=index_contact" aria-label="ご意見・お問い合わせ">ご意見・お問い合わせ</a></li>
+              <li><a href="/modules/other/?page=index_faq" aria-label="よくある質問">よくある質問</a></li>
+            </ul>
+            <!-- 外国語リンク -->
+            <ul class="footer_language_list">
+              <li><a href="/modules/lang/?page=index_en">En</a></li>
+              <li><a href="/modules/lang/?page=index_zh_cn">簡</a></li>
+              <li><a href="/modules/lang/?page=index_zh_tw">繁</a></li>
+              <li><a href="/modules/lang/?page=index_kr">한</a></li>
+            </ul>
+            <!-- 文字サイズ変更ボタン -->
+            <dl id="js-size" class="footer_font_size">
+              <dt>文字サイズ</dt>
+              <dd data-switch="s" role="button">小</dd>
+              <dd data-switch="m" role="button">中</dd>
+              <dd data-switch="l" role="button">大</dd>
+            </dl>
+          </div>
+        </nav>
+      </div>
+      <div class="com-footer_block2">
+        <div class="footer_copyright">
+          <span>Copyright© 2018 BOATRACE KARATSU. All Rights Reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+
+
+<!-- <script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/main.js"></script> -->
+<script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/lib/jquery.cookie.js"></script>
+<script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/lib/jquery.marquee.min.js"></script>
+<script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/common23.js"></script>
+<script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/pctosmart.js"></script>
+<script src="https://www.boatrace-karatsu.jp/themes/karatsu/js/slick.min.js"></script>
+  </body>
+</html>

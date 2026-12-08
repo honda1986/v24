@@ -1,0 +1,483 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+
+<!-- 20230818-->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NCD5FR5Q');</script>
+<!-- End Google Tag Manager -->
+<!-- 20230818-->
+
+
+<!-- 20220405 サイトジェネラルタグ -->
+<script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+<script>
+window.yjDataLayer = window.yjDataLayer || [];
+function ytag() { yjDataLayer.push(arguments); }
+ytag({"type":"ycl_cookie"});
+</script>
+<!-- 20220405 サイトジェネラルタグ -->
+
+
+
+<!-- 20220124 -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHHNQDH');</script>
+<!-- End Google Tag Manager -->
+<!-- 20220124 -->
+
+<!-- 20190915 -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-84781097-3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-84781097-3');//20190915
+  gtag('config', 'AW-613445659'); //20200727
+</script>
+<!-- 20190915 -->
+
+<!-- 2023/04/24 -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-514144706"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-514144706');
+</script>
+
+<!-- 2023/04/24 -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>ボートレース福岡 Official Site</title>
+<meta name="description" content="BOAT RACE 福岡公式サイト。レース情報から最新のトピックスまでファン必見の情報が満載です。" />
+<meta name="keywords" content="福岡競艇,競艇,kyotei,kyoutei,競艇場,モーター,ボート,boatrace,boat,ボートレース福岡,ボートレース,福岡,ボートレース場" />
+<meta name="author" content="boatrace-fukuoka.com" lang="ja" />
+<meta name="copyright" content="BOAT RACE FUKUOKA" />
+<meta name="robots" content="INDEX,FOLLOW" />
+
+<meta property="og:title" content="ボートレース福岡 Official Site" />
+<meta property="og:type" content="website" />
+<!-- meta property="og:url" content="ページのURL" /-->
+<!-- meta property="og:image" content="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/fukuoka_thumb.png" / -->
+
+
+<!--[if lt IE 9]>
+<script src="https://www.boatrace-fukuoka.com/themes/fukuoka/js/html5.js"></script>
+<![endif]-->
+<!-- 共通CSS -->
+<link rel="stylesheet" type="text/css" href="https://www.boatrace-fukuoka.com/themes/fukuoka/css/reset.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://www.boatrace-fukuoka.com/themes/fukuoka/css/common.css?v=1.4" media="all" />
+<link rel="stylesheet" type="text/css" href="https://www.boatrace-fukuoka.com/themes/fukuoka/css/common22.css" media="all" />
+<!-- /共通CSS -->
+
+<meta name="rating" content="general" />
+<meta name="generator" content="XOOPS Cube" />
+<link rel="shortcut icon" href="https://www.boatrace-fukuoka.com/themes/fukuoka/images/favicon.ico" />
+
+
+<style>
+</style>
+<!-- 共通JS -->
+<script type="text/javascript" src="https://www.boatrace-fukuoka.com/themes/fukuoka/js/jquery-1.11.2.min.js"></script>
+<script type="text/javascript" src="https://www.boatrace-fukuoka.com/themes/fukuoka/js/common.js"></script>
+<!-- /共通JS -->
+<script type="text/javascript"></script><script type="text/javascript" src="https://www.boatrace-fukuoka.com/include/xoops.js"></script><script type="text/javascript"></script>
+
+<!-- ▼ For ReadSpeaker ▼ -->
+<link rel="stylesheet" type="text/css" href="https://www.boatrace-fukuoka.com/themes/fukuoka/ReadSpeaker2.5/ReadSpeaker.Styles-Button.css" media="all" />
+<link rel="stylesheet" type="text/css" href="https://www.boatrace-fukuoka.com/themes/fukuoka/ReadSpeaker2.5/ReadSpeaker.Styles-Basic.css" media="all" />
+<style>
+	#readspeaker_button1{margin-left:12px;}
+	#readspeaker_button1.rsexpanded a.rsbtn_play{display:none;}
+</style>
+<script src="https://www.boatrace-fukuoka.com/themes/fukuoka/ReadSpeaker2.5/ReadSpeaker.js?pids=embhl" type="text/javascript"></script>
+<!-- ▲ For ReadSpeaker ▲ -->
+
+
+
+</head>
+<body class="mid kaisai kaisai_today">
+
+<!-- 20230818 -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NCD5FR5Q"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- 20230818 -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHHNQDH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    
+<div id="readall" class="structure">
+
+		<header class="header">
+        <!-- 20251021 ADD メインコンテンツへ移動するスキップリンクを追加をした。 -->
+        <p class="skip-nav" style="width: 132px"><a class="skip-link" href="#maincontents">本文へ移動</a></p>
+		<div class="header_inner">
+<!--
+                    	<div class="kaisai" alt="本日開催中" title="本日開催中">
+                <img class="kaisai_img1" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_today.png" width="146" height="110" />
+                <img class="kaisai_img2" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_date.png" width="97" height="128" />
+            -->
+                    	<div class="kaisai" alt="本日開催中" title="本日開催中">
+                <img class="kaisai_img1" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_today.png" width="146" height="110" alt="本日開催中" />
+                <img class="kaisai_img2" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_date.png" width="97" height="128" alt="日付表示用ペラ坊画像" />
+            
+
+                <div class="date" alt="12月9日 水曜日" title="12月9日 水曜日">
+                    <span class="rs_skip month">12</span>
+                    <span class="rs_skip day">09</span>
+                    <span class="rs_skip week">水曜日</span>
+                </div>
+            </div>
+            <div class="header_hatsubai">
+            	<div class="honjo">
+                	<img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_time01.png" width="123" height="59" alt="本場開門時間" title="本場開門時間"><!--
+                 --><span class="kaimon">10:00</span><!--
+                 --><div class="header_hatsubai__timearea group-honjo">
+                        <ul>
+                            <li class="item-list01">
+                                <dl>
+                                    <dt>本場</dt>
+                                    <dd>福岡Ｊ・アンクラス杯</dd>
+                                </dl>
+                            </li>
+                            <li class="item-list02">
+                                <dl>
+                                    <dt>場外</dt>
+                                    <dd>常滑&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;三国&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;尼崎&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;</dd>
+                                </dl>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            	<div class="pbfukuoka">
+                	<img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/h_time02.png" width="123" height="57" alt="ペラボート福岡開場時間" title="ペラボート福岡開場時間"><!--
+                    --><span class="kaimon">1階7:30<br>2階10:00</span><!--
+                 --><div class="header_hatsubai__timearea group-pb">
+                        <ul>
+                            <li>
+                                <dl>
+                                    <dt>外向発売</dt>
+                                    <dd>蒲郡&nbsp;<span class="icon_grade_hatsubai grade_G1">ＧⅠ</span>&nbsp;<span class="ico_night"></span>&nbsp;&nbsp;戸田&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;多摩川&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;常滑&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;三国&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;尼崎&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;鳴門&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;福岡&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_day"></span>&nbsp;&nbsp;丸亀&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_night"></span>&nbsp;&nbsp;下関&nbsp;<span class="icon_grade_hatsubai grade_IP">一般</span>&nbsp;<span class="ico_night"></span>&nbsp;&nbsp;</dd>
+                                </dl>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="optionpanel_base rs_skip">
+            <div class="optionpanel_floater">
+            <div class="optionpanel">
+            	<div class="optionpanel_inner">
+		            <div class="txt_size_panel">
+                    文字サイズ
+                <!-- 20251010 CHG キーボード操作時にフォーカスは動くように修正+altの追加をした。 -->
+                <!-- <a class="btn_txt_size small" onclick="" alt="小" title="小"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size01_on.png" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size01.png" /></a>
+                <a class="btn_txt_size mid" onclick="" alt="中" title="中"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size02_on.png" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size02.png" /></a>
+                <a class="btn_txt_size large" onclick="" alt="大" title="大"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size03_on.png" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size03.png" /></a> -->
+                <a class="btn_txt_size small" href="javascript:void(0);"  title="小"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size01_on.png" alt="文字サイズ小アイコン選択中" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size01.png" alt="文字サイズ小アイコン未選択" /></a>
+                <a class="btn_txt_size mid" href="javascript:void(0);"  title="中"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size02_on.png" alt="文字サイズ中アイコン選択中" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size02.png" alt="文字サイズ中アイコン未選択" /></a>
+                <a class="btn_txt_size large" href="javascript:void(0);"  title="大"><img class="on" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size03_on.png" alt="文字サイズ大アイコン選択中" /><img class="off" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/size03.png" alt="文字サイズ大アイコン未選択" /></a>
+                    </div>
+                    <div class="language">
+                        <a href="/modules/lang/?page=index_en_top">English</a>
+                        <a href="/modules/lang/?page=index_cs_top">简体中文</a>
+                        <a href="/modules/lang/?page=index_ct_top">繁體中文</a>
+                        <a href="/modules/lang/?page=index_kr_top">한국어</a>
+                    </div>
+                    <script>
+                        $(function(){
+                            $(document).on("click",".btn_txt_size",function(){
+                                $("body").removeClass("small");
+                                $("body").removeClass("mid");
+                                $("body").removeClass("large");
+                                switch(true){
+                                    case $(this).hasClass("small"): $("body").addClass("small"); break;
+                                    case $(this).hasClass("mid")  : $("body").addClass("mid");   break;
+                                    case $(this).hasClass("large"): $("body").addClass("large"); break;
+                                }
+                            });
+
+                            $(document).on("click",".header_inner .optionpanel .togglebtn",function(){
+                                $(".header_inner .optionpanel").toggleClass("on");
+								$(".header_inner .optionpanel").removeClass("starton");//top 開始時にオプションパネルを開く時のチェック
+                            });
+                        });
+                    </script>
+        			<div class="readspeaker_info">
+                    	<span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/icn_sound.png" width="16" height="10" alt="音声読み上げアイコン">音声読み上げ</span><a href="/modules/other/?page=index_readspeaker">ご利用方法とご注意</a>
+                    </div>
+                                        <div id="readspeaker_button1" class="rs_skip rsbtn rs_preserve">
+                    <a rel="nofollow" class="rsbtn_play" accesskey="L" title="音声で読み上げる" href="https://app-as.readspeaker.com/cgi-bin/rsent?customerid=8728&amp;lang=ja_jp&amp;readid=readall&amp;url=">
+                    <span class="rsbtn_left rsimg rspart"><span class="rsbtn_text"><span>読み上げる</span></span></span>
+                    <span class="rsbtn_right rsimg rsplay rspart"></span>
+                    </a>
+                    </div>
+            	</div>
+            <a class="togglebtn" href="javascript:void(0);"></a>
+            </div>
+            </div>
+            </div>
+		</div>
+	</header>
+			<nav class="gnav rs_skip">
+		<div class="gnav_inner">
+        <a class="gnav_totop" href="/" alt="トップを開く" title="トップを開く"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/logo.png" width="230" height="35" alt="ボートレース福岡ロゴ画像"></a>
+        <!-- 20251104 ADD 福岡アクセシビリティ対応 ナビゲーション各aタグのalt属性を削除し、imgタグにalt属性を追加 -->
+        <!-- 20260227 CHG グローバルメニューの追加・修正 -->
+            <ul class="gnavlist " alt="グローバルナビゲーション" title="グローバルナビゲーション">
+            	<li class="gnav gnav_1"><a class="cat" href="/#kaisai_cal" title="開催日程を開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav01.png" width="111" height="37" alt="開催日程メニュー"></span></a><ul class="sub">
+                	<li><a href="/#kaisai_cal" title="開催日程を開く">開催日程</a></li>
+                	<li><a href="/modules/datafile/" title="シリーズインデックスを開く">シリーズインデックス</a></li>
+                	<li><a href="https://www.boatrace.jp/owpc/pc/race/resultlist?jcd=22&hd=20261209" target="_blank" title="レース結果を開く">レース結果</a></li>
+                </ul></li><!--
+                --><li class="gnav gnav_3"><a class="cat" href="/modules/fukuokainfo/?page=index_jodata" title="ボートレース福岡情報を開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav03.png?ver=20260330" width="142" height="37" alt="ボートレース福岡情報メニュー"></span></a><ul class="sub">
+                	<li><a href="https://sp.macour.jp/s/kyotei-info/fukuoka/br22book2026/br22book2026.pdf" target="_blank" title="福岡水面攻略を開く">福岡水面攻略</a></li>
+                	<li><a href="/modules/fukuokainfo/?page=index_jodata" title="ボートレース場データ集を開く">ボートレース場データ集</a></li>
+                	<li><a href="/modules/datafile/?page=index_mrankdtl" title="モーター成績を開く">モーター成績</a></li>
+                	<li><a href="/modules/datafile/?page=index_boat" title="ボート成績を開く">ボート成績</a></li>
+                	<li><a href="/modules/datafile/?page=index_tanpyou" title="選手短評を開く">選手短評</a></li>
+                </ul></li><!--
+                --><li class="gnav gnav_4"><a class="cat" href="/modules/access/" title="施設案内を開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav04.png" width="110" height="37" alt="施設案内アクセスメニュー"></span></a><ul class="sub">
+                    <li><a href="/modules/access/" title="施設案内を開く">施設案内</a></li>
+                    <li><a href="/modules/access/?page=index_shiteiseki" title="指定席を開く">指定席（前売）</a></li>
+                	<li><a href="/modules/access/?page=index_royal" title="ロイヤル席紹介を開く">ロイヤル席</a></li>
+                    <li><a href="/modules/access/?page=index_roku" title="ROKU紹介を開く">特別観覧施設 ROKU</a></li>
+                    <li><a href="https://www.peraboat-fukuoka.com/" title="ペラボート福岡を開く" target="_blank">ペラボート福岡</a></li>
+                	<li><a href="/modules/access/?page=index_traffic" title="交通アクセスを開く">交通アクセス</a></li>
+                </ul></li><!--
+            	--><li class="gnav gnav_2"><a class="cat" href="/modules/news/?page=index_event" title="イベント情報を開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav02.png" width="132" height="37" alt="イベント情報メニュー"></span></a></li><!--
+                --><li class="gnav gnav_5"><a class="cat" href="/modules/fukuokainfo/" title="福岡支部選手情報を開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav05.png?ver=20260330" width="122" height="37" alt="福岡支部選手情報メニュー"></span></a></li><!--
+            	--><li class="gnav gnav_6"><a class="cat" href="/modules/service/" title="サービスを開く"><span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/nav06.png" width="110" height="37" alt="サービスメニュー"></span></a><ul class="sub">
+                	<li><a href="/modules/access/?page=index_shiteiseki">指定席（前売）</a></li>
+                    <li><a href="/modules/service/" title="キャッシュレスのご案内を開く">キャッシュレスのご案内</a></li>
+                    <li><a href="https://shinbun.e-printservice.net/shohin/syussouhyou_print?fbclid=IwAR0E9Hq5xvQJa5Depfff9xSUrJ5s9KtW_PUxSZ0N-NURHPecUdvn8I3Qt7c" target="_blank" title="出走表コンビニサービス">出走表コンビニサービス</a></li>
+                	<li><a href="/modules/fukuokainfo/?page=index_telfax" title="電話・情報サービス案内を開く">電話情報サービス案内</a></li>
+                </ul></li>
+            </ul>
+		</div>
+	</nav>
+	
+
+        <div class="contents">
+
+        
+    <div class="subtitlearea">
+    	<div class="pankuzuline"><ul class="pankuzu rs_skip"><li class="pankuzu_li"><a href="/" alt="トップを開く">トップ</a></li>
+<li class="pankuzu_li"><span class="separator" aria-hidden="true">&gt;</span>エラー</li>
+</ul></div>
+        <!-- 20251021 CHG スキップリンク用idを追加をした。 -->
+        <div id="maincontents" class="subtitleline">
+        	<p class="pid"><span class="text" >エラー</span></p>    		            <!-- 20251003 altを追加 --> 
+            <img class="subtitleicon" src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/ttl_perabo.png" alt="ページタイトル用ペラ坊画像" width="167" height="131">
+                    </div>
+    </div>
+
+
+
+            <!--div class="notfound_main"><span>404 NOT FOUND !!!</span><p>お探しのページがみつかりませんでした。<br />サイトTOPページよりご覧ください。</p><a href="/">サイトTOPページヘ</a></div>-->
+        <link rel="stylesheet" href="/function/css/sorry.css">
+<div class="sorry page404">
+	<div class="sub_basebox">
+		<div class="sub_inner sorry error">
+			<div class="sorry__sub_outer">
+                <div class="sorry__sub_inner">
+					<div class="heading01">
+						<h2>404 NOT FOUND</h2>
+					</div>
+					<div>
+						<p>お探しのページは見つかりませんでした。<br />サイトTOPページよりご覧ください。</p>
+						<p><a href="/">トップページ</a></p>
+					</div>
+                </div>
+            </div>
+		</div>
+	</div>
+</div>    
+        
+
+        </div>
+    
+
+    	<footer class="footer">
+    	<div class="footer_nav_block">
+	    	<div class="footer_nav">
+	        	<section>
+	            	<h5><a href="/#kaisai_cal">開催日程</a></h5>
+	            	<ul>
+	                	<li><a href="/#kaisai_cal">開催日程</a></li>
+	                	<li><a href="/modules/datafile/">シリーズインデックス</a></li>
+	                	<li><a href="https://www.boatrace.jp/owpc/pc/race/resultlist?jcd=22&hd=20261209" target="_blank" title="レース結果を開く">レース結果</a></li>
+	                </ul>
+	            </section><!--
+	        	--><section>
+	            	<h5><a href="/modules/datafile/">ボートレース福岡情報</a></h5>
+	                <ul>
+                        <li><a href="https://sp.macour.jp/s/kyotei-info/fukuoka/br22book2026/br22book2026.pdf" target="_blank">福岡水面攻略</a></li>
+	                	<li><a href="/modules/fukuokainfo/?page=index_jodata">ボートレース場データ集</a></li>
+	                	<li><a href="/modules/datafile/?page=index_mrankdtl">モーター成績</a></li>
+	                	<li><a href="/modules/datafile/?page=index_boat">ボート成績</a></li>
+	                	<li><a href="/modules/datafile/?page=index_tanpyou">選手短評</a></li>
+	                </ul>
+	            </section><!--
+	        	--><section>
+	            	<h5><a href="/modules/access/">施設案内・アクセス</a></h5>
+	                <ul>
+	                	<li><a href="/modules/access/">施設案内</a></li>
+	                	<li><a href="/modules/access/?page=index_shiteiseki">指定席（前売）</a></li>
+	                	<li><a href="/modules/access/?page=index_royal">ロイヤル席</a></li>
+	                	<li><a href="/modules/access/?page=index_roku">特別観覧施設 ROKU</a></li>
+	                	<li><a href="https://www.peraboat-fukuoka.com/" target="_blank">ペラボート福岡</a></li>
+	                	<li><a href="/modules/access/?page=index_traffic">交通アクセス</a></li>
+	                </ul>
+	            </section><!--
+	        	--><section>
+	            	<h5><a href="/modules/news/?page=index_event">イベント情報</a></h5>
+                    <h5><a href="/modules/fukuokainfo/">福岡支部選手情報</a></h5>
+	            </section><!--
+	        	--><section>
+	            	<h5><a href="/modules/service/">サービス</a></h5>
+	                <ul>
+                        <li><a href="/modules/access/?page=index_shiteiseki">指定席（前売）</a></li>
+	                	<li><a href="/modules/service/">キャッシュレスのご案内</a></li>
+                        <li><a href="https://shinbun.e-printservice.net/shohin/syussouhyou_print?fbclid=IwAR0E9Hq5xvQJa5Depfff9xSUrJ5s9KtW_PUxSZ0N-NURHPecUdvn8I3Qt7c" target="_blank" title="出走表コンビニサービス">出走表コンビニサービス</a></li>
+                        <li><a href="/modules/fukuokainfo/?page=index_telfax">電話情報サービス案内</a></li>
+	                </ul>
+	            </section>
+                <!-- 20251104 ADD 福岡アクセシビリティ対応 ボートレースオフィシャルサイト・スマートフォンサイトの各aタグのalt属性を削除し、imgタグにalt属性を追加 -->
+	            <a class="br_official" href="https://www.boatrace.jp" target="_blank" title="ボートレースオフィシャルサイトを開く"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/bnr_br.gif" width="218" height="50" alt="ボートレースオフィシャルサイトバナー"></a>
+				<a class="br_fukuokasp" href="/sp/" title="ボートレース福岡スマートフォンサイトを開く"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/bnr_fukuoka_sp.gif" width="218" height="50" alt="ボートレース福岡スマートフォンサイトバナー"></a>
+                <a class="faq-bnr" href="/modules/other/?page=index_faq" title="よくある質問ページを開く"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/faq.gif" width="218" height="50" alt="よくある質問バナー"></a>
+            </div>
+
+		        <div class="footer_info_block" style="height: 85px;">
+			        <div class="footer_info" style="height: 85px;">
+			        	<div class="fukuoka_info">
+			            	<span><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/f_logo.png" width="131" height="29" alt="BOAT RACE 福岡" title="BOAT RACE 福岡"></span>
+			                <address>〒810-0071<br>福岡県福岡市中央区那の津1-7-5</address>
+			                <span>
+                                <img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/f_tel.png" width="187" height="19" style="margin-top:7px;" alt="TEL 092-771-6061" title="TEL 092-771-6061"><br>
+                                <!--<span style="padding-top: 5px;line-height: 1.4;">※ボートレース福岡（本場）の営業時間（レース開催日・場外発売日）以外は、<br>　電話受付時間の対象外となります。</span>-->
+                                <span style="padding-top: 5px;line-height: 1.4;">福岡非営業日※の土日祝日は、受付を行っておりません。<br>※ボートレース福岡のレース開催日及び場外発売日を除いた日</span>
+                            </span>
+			            </div>
+			            <div class="footer_info_link">
+			            	<ul>
+			                	<!--li><a href="/modules/entry/contact/">ご意見・ご要望</a></li-->
+			                	<li><a href="/modules/other/?page=index_readspeaker">音声読み上げについて</a></li>
+                                <!-- 20251105 ADD  「アクセシビリティについて」リンクを追加しました。-->
+			                	<li><a href="/modules/other/?page=index_accessibility">アクセシビリティについて</a></li>
+                                <!-- 20251105 ADD END -->
+			                	<li><a href="/modules/other/?page=index_faq">よくある質問</a></li>
+			                	<li><a href="/modules/other/?page=index_privacy">個人情報の取り扱いについて</a></li>
+			                	<li><a href="/modules/other/?page=index_env">推奨環境</a></li>
+			                	<li><a href="/modules/other/?page=index_links">リンク</a></li>
+			                </ul>
+			            </div>
+			            <div class="footer_info_c" alt="copyright">&copy;SINCE 2006 BOAT RACE FUKUOKA ALL RIGHTS RESERVED</div>
+			        </div>
+		        </div>
+	        </div>
+        	<div class="scroll_item">
+                <!-- 20251010 CHG キーボード操作時にフォーカスは動くように修正した。 -->
+                <!-- <p id="scrolltotop" style="bottom: 265px;"><span><a onclick="scrolltotop();"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/pagetop.png" width="137" height="68" alt="ページの先頭へ戻る" title="ページの先頭へ戻る"></a></span></p> -->
+	        	<p id="scrolltotop" style="bottom: 265px;"><span><a href="javascript:void(0);"><img src="https://www.boatrace-fukuoka.com/themes/fukuoka/images/common/pagetop.png" width="137" height="68" alt="ページの先頭へ戻る" title="ページの先頭へ戻る"></a></span></p>
+			</div>
+		</div>
+    </footer>
+    </div>
+
+
+
+
+
+
+
+<!-- 2020/11/04追加 -->
+<!-- Twitter universal website tag code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='//static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+// Insert Twitter Pixel ID and Standard Event data below
+twq('init','o4tim');
+twq('track','PageView');
+</script>
+<!-- End Twitter universal website tag code -->
+
+<!-- 20220405 TVBridgeリターゲティングタグ -->
+<!-- TVBridge -->
+<script type="text/javascript">
+(function(s,m,n,t,a,g,h,d,l,r){d=(s[a]||(s[a]={}))[g]||(s[a][g]={});if(d[h])return;d[h]=function(){(d[h+"_queue"]||(d[h+"_queue"]=[])).push(arguments)};l=m.createElement(n);l.charset="utf-8";l.async=true;l.src=t;r=m.getElementsByTagName(n)[0];r.parentNode.insertBefore(l,r)})(window,document,"script","https://cd.ladsp.com/script/pb_pixel2.js","Smn","AdTag","pixel");
+Smn.AdTag.pixel({
+"smnAdvertiserId":"00015264"
+});
+</script>
+<!-- 20220405 TVBridgeリターゲティングタグ -->
+
+
+<!-- 20220405 Yahoo!検索リターゲティングタグ -->
+<script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+<script>
+window.yjDataLayer = window.yjDataLayer || [];
+function ytag() { yjDataLayer.push(arguments); }
+ytag({
+  "type":"yss_retargeting",
+  "config": {
+    "yahoo_ss_retargeting_id": "1001192595",
+    "yahoo_sstag_custom_params": {
+    }
+  }
+});
+</script>
+<!-- 20220405 Yahoo!検索リターゲティングタグ -->
+
+<!-- 20220405 YDAリターゲティングタグ -->
+<script async src="https://s.yimg.jp/images/listing/tool/cv/ytag.js"></script>
+<script>
+window.yjDataLayer = window.yjDataLayer || [];
+function ytag() { yjDataLayer.push(arguments); }
+ytag({
+  "type":"yjad_retargeting",
+  "config":{
+    "yahoo_retargeting_id": "SP1OBKN7GT",
+    "yahoo_retargeting_label": "",
+    "yahoo_retargeting_page_type": "",
+    "yahoo_retargeting_items":[
+      {item_id: '', category_id: '', price: '', quantity: ''}
+    ]
+  }
+});
+</script>
+<!-- 20220405 YDAリターゲティングタグ -->
+<!-- 20220425 Universeリターゲティングタグ -->
+<script>
+  (function(w,d,j){var t='microAdUniverseTracker';w[t]=w[t]||{};w[t].track=w[t].track||function(){
+  (w[t].queue=w[t].queue||[]).push(arguments)};var s=d.createElement('script');s.async=true;s.src=j;
+  var fs=d.getElementsByTagName('script')[0];fs.parentNode.insertBefore(s,fs)})
+  (window,document,'https://cdn.microad.jp/js/track.js');
+  microAdUniverseTracker.track({
+    "service_id": 2659
+  });
+</script>
+<!-- 20220425 Universeリターゲティングタグ -->
+
+</body>
+</html>
