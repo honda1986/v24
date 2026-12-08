@@ -104,6 +104,14 @@ def _run(v24_repo, v22_dir, python, log, log_dir, started, git, push):
     for key, val in (("user.name", "boat-pc"), ("user.email", "boat-pc@local")):
         if not git(d, "config", "--get", key)[0]:
             git(d, "config", key, val)
+    # v24 と同じく、強制終了で残った古い .git/index.lock は消してから進む（runner.clear_stale_lock）
+    lk = os.path.join(d, ".git", "index.lock")
+    if os.path.exists(lk) and time.time() - os.path.getmtime(lk) > 20 * 60:
+        try:
+            os.remove(lk)
+            log("  ★v23 の古い .git/index.lock を消しました")
+        except OSError as e:
+            log(f"  ★v23 の古い .git/index.lock を消せません: {e}")
     ok, out = git(d, "fetch", "-q", "origin", "main")
     if ok:
         git(d, "reset", "-q", "--hard", "origin/main")       # このフォルダは v23 のためだけ。毎回リモートに合わせる

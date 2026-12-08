@@ -77,6 +77,28 @@ GIT_ENV = {
     "SSH_ASKPASS": "",
 }
 GIT_TIMEOUT = 180                   # 念のための上限。ここまでで必ず戻る
+# ★git の作業中の印（.git/index.lock）が強制終了で残ると、fetch だけ通って reset・add・commit が
+#   黙って失敗し続ける（2026-11-29 01:23 から 12/9 まで10日間、PC から v24 に何も送れなかった）。
+#   タスクは長くても10分で切られるので、これより古い印は git が使っているものではない。消してから進む
+STALE_LOCK_MIN = 20
+
+
+def clear_stale_lock(repo, log=print, minutes=STALE_LOCK_MIN):
+    """repo/.git/index.lock が minutes 分より古ければ消す。消したら True"""
+    p = os.path.join(repo, ".git", "index.lock")
+    try:
+        age = (time.time() - os.path.getmtime(p)) / 60
+    except OSError:
+        return False
+    if age < minutes:
+        return False
+    try:
+        os.remove(p)
+    except OSError as e:
+        log(f"  ★{age:.0f}分前から残っている .git/index.lock を消せません: {e}")
+        return False
+    log(f"  ★{age:.0f}分前から残っていた .git/index.lock を消しました（強制終了の残り）")
+    return True
 
 
 def git(repo, *args, check=False, timeout=GIT_TIMEOUT):
@@ -218,6 +240,7 @@ def onto_remote(repo, log=print):
     fetch できなければ何もしない（ネットが無いときに手元を壊さないため）。
     データ以外に手を加えたファイルがあるときも、置き直さない（消さないため）。
     """
+    clear_stale_lock(repo, log)
     dirty = dirty_outside_data(repo)
     if dirty:
         log("  ★データ以外に手を加えたファイルがあります: "
@@ -235,7 +258,9 @@ def onto_remote(repo, log=print):
         snapshot(repo, tmp)
         git(repo, "rebase", "--quit")          # 途中の rebase を解除
         git(repo, "checkout", "-q", "-B", br)
-        git(repo, "reset", "-q", "--hard", f"origin/{br}")
+        ok, out = git(repo, "reset", "-q", "--hard", f"origin/{br}")
+        if not ok:          # ★黙って進むと、古い手元のまま回り続ける
+            log(f"  ★リモートに置き直せず: {out.strip()[:200]}")
         integrate(tmp, repo, log)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -257,7 +282,10 @@ def save(repo, message, log=print, push=True):
     if ok:
         log("  変更なし")
         return "変更なし"
-    git(repo, "commit", "-q", "-m", message)
+    ok, out = git(repo, "commit", "-q", "-m", message)
+    if not ok:
+        log(f"  ★commit できず: {out.strip()[:200]}")
+        return "commit できず"
     if not push:
         log("  commit だけしました（push しない指定）")
         return "commit"
