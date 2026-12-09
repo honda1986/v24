@@ -437,13 +437,19 @@ class Task:
         if age is not None and age <= 2:
             return
         mark = os.path.join(self.repo, "logs", "kfile_try.json")
-        last = (load_json(mark, {}) or {}).get("t", 0)
-        if time.time() - last < 30 * 60:
+        prev = load_json(mark, {}) or {}
+        # ★置き場が 403 で断っているあいだは6時間に1回にする（断られている所を30分おきに叩かない）
+        wait = 6 * 3600 if prev.get("refused") else 30 * 60
+        if time.time() - prev.get("t", 0) < wait:
             return
         save_json(mark, {"t": time.time()})
         self.log(f"--- モーター純度が {age}日前なので、Kファイルを取りに行きます ---")
         kfile, _ = self.pull_v22()
-        if self.fetch_kfile(timeout=360):
+        added = self.fetch_kfile(timeout=360)
+        rep = load_json(os.path.join(self.repo, "state", "kfile_pc.json"), {}) or {}
+        refused = not added and any("HTTP 403" in x for x in rep.get("kfile_out") or [])
+        save_json(mark, {"t": time.time(), "refused": refused})
+        if added:
             self.run_py("motor.py", "--kfile", kfile, "--days", "400",
                         "--out", "motor/latest.json", check=False)
 
