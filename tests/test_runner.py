@@ -379,6 +379,13 @@ class TestTaskArgs(unittest.TestCase):
             self.calls.append(list(args))
             return True
 
+        # ★本物の repo（"."）の state/ と logs/ に書かないよう、Kファイルを取るところは止める
+        def fetch_kfile(self, **kw):
+            return 0
+
+        def recover_kfile(self):
+            return None
+
     def test_yosouはbudget150(self):
         t = self.Fake()
         msg = t.yosou()

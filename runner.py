@@ -433,6 +433,8 @@ class Task:
         """★モーター純度が古い（yosou.py は3日より古いと予想を止める）あいだは、予想の回でも
         30分に1回 Kファイルを取りに行き、足せたらモーター純度を作り直す（2026-12-09）。
         朝の motor・prefetch だけだと、取れなかった日は次の回（最大6時間後）まで予想が止まるため"""
+        if self.dry:                        # 試し運転では取りに行かない（state にも書かない）
+            return
         age = self.motor_age()
         if age is not None and age <= 2:
             return
