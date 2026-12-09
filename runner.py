@@ -33,6 +33,7 @@ Python に移したもの。中身は save() と同じ順番・同じ考え方�
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -419,7 +420,35 @@ class Task:
         return True
 
     # yosou.yml: python yosou.py --budget 150
+    def motor_age(self):
+        """motor/latest.json の日付が何日前か。読めなければ None"""
+        j = load_json(os.path.join(self.repo, "motor", "latest.json"), {}) or {}
+        try:
+            d = datetime.strptime(str(j.get("date")), "%Y%m%d").date()
+        except ValueError:
+            return None
+        return (now_jst().date() - d).days
+
+    def recover_kfile(self):
+        """★モーター純度が古い（yosou.py は3日より古いと予想を止める）あいだは、予想の回でも
+        30分に1回 Kファイルを取りに行き、足せたらモーター純度を作り直す（2026-12-09）。
+        朝の motor・prefetch だけだと、取れなかった日は次の回（最大6時間後）まで予想が止まるため"""
+        age = self.motor_age()
+        if age is not None and age <= 2:
+            return
+        mark = os.path.join(self.repo, "logs", "kfile_try.json")
+        last = (load_json(mark, {}) or {}).get("t", 0)
+        if time.time() - last < 30 * 60:
+            return
+        save_json(mark, {"t": time.time()})
+        self.log(f"--- モーター純度が {age}日前なので、Kファイルを取りに行きます ---")
+        kfile, _ = self.pull_v22()
+        if self.fetch_kfile(timeout=360):
+            self.run_py("motor.py", "--kfile", kfile, "--days", "400",
+                        "--out", "motor/latest.json", check=False)
+
     def yosou(self):
+        self.recover_kfile()
         args = ["yosou.py", "--budget", "150"]
         if self.dry:
             args.append("--dry")
@@ -436,7 +465,7 @@ class Task:
         return (os.path.join(self.v22 or "../v22", "kfile"),
                 os.path.join(self.v22 or "../v22", "raw"))
 
-    def fetch_kfile(self, days=30):
+    def fetch_kfile(self, days=30, timeout=900):
         """Kファイル（競走成績）を PC で取って v22 に push する（2026-12-09〜）。足した日数を返す
 
         ★公式の Kファイル置き場（www1.mbrace.or.jp）が GitHub Actions を 403 で断るようになり、
@@ -446,8 +475,17 @@ class Task:
           v22 に push すれば、GitHub の予備運転も v23 も今までどおり v22 の Kファイルを読める。
         """
         v22 = self.v22
+        rep = {"t": now_jst().isoformat(timespec="seconds")}
+        out_path = os.path.join(self.repo, "state", "kfile_pc.json")
+
+        def report(**kv):
+            """PC のログは GitHub に上がらないので、結果を state に残す（次の push で上がる）。
+            ★公開されるので、kfile.py の出力は日付・件数・HTTP の番号の行だけ"""
+            rep.update(kv)
+            save_json(out_path, rep)
         if not v22 or not os.path.isfile(os.path.join(v22, "kfile.py")):
             self.log("  ★v22 の kfile.py が見当たらないので、Kファイルを取れません")
+            report(result="kfile.py が無い", v22=bool(v22 and os.path.isdir(v22)))
             return 0
         clear_stale_lock(v22, self.log)
 
@@ -460,15 +498,22 @@ class Task:
                 return False, ""
             return p.returncode == 0, (p.stdout or "") + (p.stderr or "")
         # LZH の展開に lhafile が要る（Windows 用の wheel がある）。無ければ1回だけ入れる
-        if not run(["-c", "import lhafile"], 60)[0]:
+        if run(["-c", "import lhafile"], 60)[0]:
+            rep["lhafile"] = "ok"
+        else:
             ok, out = run(["-m", "pip", "install", "-q", "lhafile"], 300)
             self.log("  lhafile を入れました" if ok else f"  ★lhafile を入れられず: {out.strip()[-200:]}")
+            rep["lhafile"] = "入れた" if ok else "入れられず"
         before = set(os.listdir(os.path.join(v22, "kfile"))) if os.path.isdir(os.path.join(v22, "kfile")) else set()
-        ok, out = run(["kfile.py", "--days", str(days), "--workers", "3", "--gap", "1.0"], 900)
+        ok, out = run(["kfile.py", "--days", str(days), "--workers", "3", "--gap", "1.0"], timeout)
         for line in out.splitlines()[-6:]:
             self.log("  | " + line)
+        rep["kfile_ok"] = ok
+        rep["kfile_out"] = [x.strip()[:80] for x in out.splitlines()
+                            if re.match(r"\s*(対象|完了|失敗|\d{8}\s+HTTP|\d{8}\s+\S+Error)", x)][-12:]
         after = set(os.listdir(os.path.join(v22, "kfile"))) if os.path.isdir(os.path.join(v22, "kfile")) else set()
         added = sorted(after - before)
+        report(added=len(added), first=added[0][:8] if added else None, last=added[-1][:8] if added else None)
         if not added:
             return 0
         self.log(f"  Kファイルを {len(added)}日ぶん足しました（{added[0][:8]}〜{added[-1][:8]}）")
@@ -479,14 +524,17 @@ class Task:
         ok, out = git(v22, "commit", "-q", "-m", f"kfile: {now_jst():%Y-%m-%d} (PC)")
         if not ok:
             self.log(f"  ★v22 に commit できず: {out.strip()[:200]}")
+            report(push="commit できず")
             return len(added)
         for _ in range(3):
             if git(v22, "pull", "-q", "--rebase", "--autostash")[0]:
                 ok, out = git(v22, "push", "-q", "origin", "HEAD:main")
                 if ok:
                     self.log("  v22 に Kファイルを push しました")
+                    report(push="push")
                     return len(added)
                 self.log(f"  ★v22 に push できず（手元では使えます）: {out.strip()[:200]}")
+                report(push="403" if "403" in out else ("denied" if "denied" in out.lower() else "push できず"))
             else:
                 git(v22, "rebase", "--abort")
             time.sleep(5)
