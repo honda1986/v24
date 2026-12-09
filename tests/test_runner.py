@@ -574,6 +574,28 @@ class TestFetchKfile(unittest.TestCase):
         t.recover_kfile()                     # 30分は2回目に行かない
         self.assertEqual(len(calls), 1)
 
+    def test_403で断られているあいだは6時間あける(self):
+        from datetime import timedelta
+        os.makedirs(os.path.join(self.tmp, "motor"), exist_ok=True)
+        old = (runner.now_jst() - timedelta(days=20)).strftime("%Y%m%d")
+        with open(os.path.join(self.tmp, "motor", "latest.json"), "w") as f:
+            json.dump({"date": old, "values": {}}, f)
+        os.makedirs(os.path.join(self.tmp, "state"), exist_ok=True)
+        with open(os.path.join(self.tmp, "state", "kfile_pc.json"), "w") as f:
+            json.dump({"added": 0, "kfile_out": ["20261207  HTTP 403"]}, f)
+        t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
+        calls = []
+        t.fetch_kfile = lambda **kw: calls.append(kw) or 0
+        t.pull_v22 = lambda: ("k", "r")
+        t.recover_kfile()
+        mark = os.path.join(self.tmp, "logs", "kfile_try.json")
+        with open(mark) as f:
+            self.assertTrue(json.load(f)["refused"])
+        with open(mark, "w") as f:                       # 40分前に試したことにする
+            json.dump({"t": time.time() - 40 * 60, "refused": True}, f)
+        t.recover_kfile()
+        self.assertEqual(len(calls), 1)                  # 6時間たつまで行かない
+
     def test_v22_が無ければ取らない(self):
         t = runner.Task(self.tmp, python=sys.executable, v22=os.path.join(self.tmp, "none"), log=self.lines.append)
         self.assertEqual(t.fetch_kfile(), 0)
