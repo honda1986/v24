@@ -553,6 +553,27 @@ class TestFetchKfile(unittest.TestCase):
         t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
         self.assertEqual(t.fetch_kfile(), 0)
 
+    def test_結果を_state_に残す(self):
+        t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
+        t.fetch_kfile()
+        with open(os.path.join(self.tmp, "state", "kfile_pc.json")) as f:
+            rep = json.load(f)
+        self.assertEqual((rep["added"], rep["first"], rep["push"], rep["lhafile"]), (1, "20261208", "push", "ok"))
+
+    def test_モーター純度が古いと予想の回でも取りに行く(self):
+        from datetime import timedelta
+        os.makedirs(os.path.join(self.tmp, "motor"), exist_ok=True)
+        old = (runner.now_jst() - timedelta(days=20)).strftime("%Y%m%d")
+        with open(os.path.join(self.tmp, "motor", "latest.json"), "w") as f:
+            json.dump({"date": old, "values": {}}, f)
+        t = runner.Task(self.tmp, python=sys.executable, v22=self.v22, log=self.lines.append)
+        calls = []
+        t.fetch_kfile = lambda **kw: calls.append(kw) or 0
+        t.pull_v22 = lambda: ("k", "r")
+        t.recover_kfile()
+        t.recover_kfile()                     # 30分は2回目に行かない
+        self.assertEqual(len(calls), 1)
+
     def test_v22_が無ければ取らない(self):
         t = runner.Task(self.tmp, python=sys.executable, v22=os.path.join(self.tmp, "none"), log=self.lines.append)
         self.assertEqual(t.fetch_kfile(), 0)
