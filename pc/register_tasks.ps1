@@ -1,4 +1,4 @@
-﻿# register_tasks.ps1 -- タスクスケジューラに3つ登録する
+﻿# register_tasks.ps1 -- タスクスケジューラに4つ登録する
 #
 #   PowerShell を「管理者として実行」して:
 #     cd C:\boat\v24\pc
@@ -70,10 +70,15 @@ $yosou.Repetition = (New-ScheduledTaskTrigger -Once -At 7:57am `
     -RepetitionDuration (New-TimeSpan -Hours 16)).Repetition
 New-BoatTask -Name "boat_yosou" -Arg "yosou" -LimitMinutes 10 -Triggers $yosou
 
+# 07:50 締切直前の判定を影でやって記録する（late.py。測るだけで通知も投票もしない。band_howto.md §38）
+#   1回起きたら夜まで回り続け、その日のレースが終わると自分で止まる
+New-BoatTask -Name "boat_late" -Arg "late" -LimitMinutes 1020 `
+    -Triggers (New-ScheduledTaskTrigger -Daily -At 7:50am)
+
 # ★登録し終わったら、自分で数えて確かめる。
 #   人間が確認コマンドを打つのを当てにしない（打たなかったので2日気づけなかった）
 Write-Host ""
-$want = @("boat_motor", "boat_prefetch", "boat_yosou")
+$want = @("boat_motor", "boat_prefetch", "boat_yosou", "boat_late")
 $have = @(Get-ScheduledTask -TaskName $want -ErrorAction SilentlyContinue |
           Select-Object -ExpandProperty TaskName)
 $miss = @($want | Where-Object { $_ -notin $have })
@@ -81,7 +86,7 @@ if ($miss.Count -gt 0) {
     Write-Host "★登録できていないタスクがあります: $($miss -join ', ')" -ForegroundColor Red
     throw "タスクが $($miss.Count) 個足りません"
 }
-Write-Host "3つとも登録できています: $($have -join ', ')" -ForegroundColor Green
+Write-Host "4つとも登録できています: $($have -join ', ')" -ForegroundColor Green
 
 Write-Host ""
 Write-Host "確認:  Get-ScheduledTask boat_* | Format-Table TaskName, State"
