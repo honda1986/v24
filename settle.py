@@ -112,6 +112,51 @@ def kmap(kdir, date):
     return out or None
 
 
+def parse_pay(html):
+    """公式の「払戻金一覧」1ページ → {(jcd, rno): (組, 払戻)}。v23 の fetch_all_results と同じ読み方
+    （v23 はこのページで結果を入れていて、数か月動いている）。
+    各行に raceresult?rno=&jcd= のリンクと ¥金額 があり、その直前のセルの3桁が組番"""
+    import re
+    from bs4 import BeautifulSoup
+    out = {}
+    soup = BeautifulSoup(html, "html.parser")
+    for a in soup.find_all("a", href=re.compile(r"raceresult\?rno=")):
+        t = a.get_text(strip=True)
+        if not t.startswith("¥"):
+            continue
+        m = re.search(r"rno=(\d+)&(?:amp;)?jcd=(\d+)", a["href"])
+        if not m:
+            continue
+        td = a.find_parent("td")
+        prev = td.find_previous_sibling("td") if td else None
+        z = re.fullmatch(r"([1-6])([1-6])([1-6])", prev.get_text(strip=True)) if prev else None
+        if not z:
+            continue
+        try:
+            pay = float(t.lstrip("¥").replace(",", ""))
+        except ValueError:
+            continue
+        out[(int(m.group(2)), int(m.group(1)))] = (f"{z.group(1)}-{z.group(2)}-{z.group(3)}", pay)
+    return out
+
+
+def official_kmap(date):
+    """Kファイルが無い日の代わり。公式の「払戻金一覧」から (jcd,rno) -> (組, 払戻)。取れなければ None。
+
+    ★2026-12-09〜: 公式の Kファイル置き場が自動の取得を 403 で断るようになり（GitHub も PC も）、
+      11/18 から結果が入っていなかった。払戻金一覧のページは PC から今までどおり見られる。
+    """
+    try:
+        import official as OF
+        r = OF._sess.get(f"{OF.BASE}/pay", params={"hd": date}, timeout=30)
+        r.encoding = "utf-8"
+        if r.status_code != 200:
+            return None
+        return parse_pay(r.text) or None
+    except Exception:
+        return None
+
+
 def rawmap(rawdir, date):
     """その日の確定オッズ。(jcd,rno) -> 120個のリスト。取れなければ None。
 
@@ -202,6 +247,7 @@ def main():
     # ★Kファイルは翌朝に出る。前日ぶんが未確定なのは普通。
     #   2日以上前が残っていたら、取り込みのどこかが止まっている
     cutoff = (datetime.date.today() - datetime.timedelta(days=2)).strftime("%Y%m%d")
+    today = datetime.date.today().strftime("%Y%m%d")
     for day in h.get("days") or []:
         pend = [p for p in day.get("picks") or [] if p.get("hit") is None]
         # 目減りだけまだ入っていないレースも拾う（結果が先に入った場合）
@@ -228,6 +274,10 @@ def main():
         if not pend and not apend and not hpend:
             continue
         km = kmap(args.kfile, day["date"])
+        if km is None and day["date"] <= today:
+            km = official_kmap(day["date"])          # Kファイルが無い日は公式の払戻金一覧で
+            if km:
+                print(f"  {day['date']} Kファイルが無いので、公式の払戻金一覧で結果を入れます（{len(km)}レース）")
         if km is None:
             waiting += len(pend) + len(apend)
             print(f"  {day['date']} Kファイルがまだありません"
