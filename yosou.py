@@ -98,6 +98,21 @@ def _save(path, obj):
 SNAP_DIR = "snap"
 
 
+def snap_inputs(date, jcd, rno, lanes, meta):
+    """判定の入力（出走表・今節・展示・気象。オッズ以外の全部）を snap/YYYYMMDD_inputs.jsonl に1行足す。
+
+    ★late.py（band_howto.md §38）が、締切直前のオッズで本番と同じ判定を影でやるために使う。
+      git には入れない（翌朝 snap_pack が odds_snap/ にまとめる）。失敗しても予想は止めない。
+    """
+    try:
+        os.makedirs(SNAP_DIR, exist_ok=True)
+        row = {"jcd": int(jcd), "rno": int(rno), "lanes": lanes, "meta": meta}
+        with open(f"{SNAP_DIR}/{date}_inputs.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False, separators=(",", ":"), default=str) + "\n")
+    except (OSError, TypeError, ValueError) as e:
+        print(f"  (判定の入力の記録に失敗: {e})")
+
+
 def snap_odds(date, jcd, rno, left, odds, done=False):
     """判定に使ったオッズ120個を snap/YYYYMMDD.jsonl に1行足す。
 
@@ -840,6 +855,8 @@ def main():
         #   壊れ検知は load_motor（空・3日以上古い）と motor.yml（500人未満で失敗）
         #   の二段で足りている。個別レースのガードは節初日を弾いていただけ。
         nmot = sum(1 for x in lanes if x.get("mot_pure") is not None)
+        if not args.dry:
+            snap_inputs(date, jcd, rno, lanes, meta)        # late.py が締切直前に同じ判定をするため
         # 4. オッズ
         if time.time() - t0 > args.budget + 60:
             print(f"  {tag} 持ち時間を大きく超えたので中止")

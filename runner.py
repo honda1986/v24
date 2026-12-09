@@ -613,7 +613,8 @@ class Task:
         return f"motor+settle: {now_jst():%Y%m%d}"
 
 
-TASKS = {"yosou": 600, "prefetch": 1500, "motor": 3000}    # 打ち切りの秒数
+TASKS = {"yosou": 600, "prefetch": 1500, "motor": 3000,    # 打ち切りの秒数
+         "late": 17 * 3600}       # ★締切直前の判定を影でやる（late.py、band_howto.md §38）。朝から夜まで回り続ける
 
 
 # --------------------------------------------------------------------------
@@ -668,6 +669,12 @@ def main(argv=None):
         log(f"=== {args.task} 開始 ===")
         task = Task(repo, python=args.python, v22=os.path.abspath(args.v22),
                     dry=args.dry, timeout=timeout, log=log)
+        # ★late は git に触らない（記録は snap/ に書き、翌朝 motor の snap_pack が上げる）。
+        #   一日中回るので、ここで取り込み・push をすると3分おきの yosou とぶつかる
+        if args.task == "late":
+            task.run_py("late.py", check=False)
+            log(f"=== {args.task} 終わり ===")
+            return 0
         onto_remote(repo, log)              # 予備運転のぶんを取り込む
         touch_alive(repo, args.host)
         # ★GitHub が予備運転しているあいだは予想しない（二重通知・二重投票を防ぐ）。
