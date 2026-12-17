@@ -612,8 +612,10 @@ class Task:
         self.run_py("snap_pack.py", check=False)
         # ★v23 の勝負を v24 の見立てで間引いたらの記録（h3.py、band_howto.md §39-3。測るだけ）。
         #   snap_pack のあと（前日の判定の入力とオッズが odds_snap/ にそろってから）。v23 の clone は v23pc.py と同じ ../v23
-        self.run_py("h3.py", "--v23", os.path.join(os.path.dirname(os.path.abspath(self.repo)),
-                                                   "v23", "yosou", "days"), check=False)
+        v23_days = os.path.join(os.path.dirname(os.path.abspath(self.repo)), "v23", "yosou", "days")
+        self.run_py("h3.py", "--v23", v23_days, check=False)
+        # ★v24 の帯を v23 の見立てで絞ったらの記録（h1.py、§39-4。測るだけ）。settle のあと（結果が入ってから）
+        self.run_py("h1.py", "--v23", v23_days, check=False)
         today = now_jst().date()
         for k in (3, 2, 1):
             d = (today - timedelta(days=k)).strftime("%Y%m%d")
