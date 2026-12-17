@@ -428,6 +428,9 @@ class TestTaskArgs(unittest.TestCase):
         h3 = t.calls[names.index("h3.py")]
         self.assertEqual(h3[1], "--v23")
         self.assertEqual(h3[2], os.path.join(os.path.dirname(os.path.abspath(t.repo)), "v23", "yosou", "days"))
+        # ★h1.py（§39-4）は settle のあとに、同じ ../v23 の記録で
+        self.assertLess(names.index("settle.py"), names.index("h1.py"))
+        self.assertEqual(t.calls[names.index("h1.py")][1:], h3[1:])
 
     def test_モーター純度が少なければ止める(self):
         t = self.Fake(v22="/boat/v22")
