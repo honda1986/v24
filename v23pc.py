@@ -136,6 +136,19 @@ def _run(v24_repo, v22_dir, python, log, log_dir, started, git, push):
     if due(st, "motor", MOTOR_EVERY_MIN, now):
         py("motor.py", "--kfile", os.path.join(v22_dir, "kfile"), "--days", "400", timeout=120)
         st["motor"] = now.isoformat(timespec="seconds")
+    # ★v22 の Kファイルは 11/17 で止まっている（置き場が 403）。v24 は公式の出走表と直前情報から
+    #   モーター純度を作り直している（kfile24.py）ので、そちらのほうが新しければ v23 もそれを使う。
+    #   motor.py は v24 と v23 で同じもの
+    try:
+        src = os.path.join(os.path.abspath(v24_repo), "motor", "latest.json")
+        dst = os.path.join(d, "motor", "latest.json")
+        a, b = _load(src, {}) or {}, _load(dst, {}) or {}
+        if a.get("values") and str(a.get("date") or "") > str(b.get("date") or ""):
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            _save(dst, a)
+            log(f"  v23 のモーター純度を v24 のもの（{a.get('date')}）にしました")
+    except Exception as e:
+        log(f"  ★v24 のモーター純度を写せず: {type(e).__name__}")
     left = TASK_LIMIT - (time.time() - started) - 60
     py("yosou.py", timeout=max(60, left))
     st["yosou"] = now.isoformat(timespec="seconds")          # 始めた時刻で数える

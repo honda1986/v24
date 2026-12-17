@@ -115,8 +115,10 @@ def parse(html):
             d["l_win"], d["l_2ren"] = loc[0], loc[1] / 100.0
         if len(mot) == 3:
             d["m_2ren"] = mot[1] / 100.0      # mot[0] はモーター番号
+            d["motor"] = int(mot[0])          # ★kfile24.py（モーター純度）が使う
         if len(boat) == 3:
             d["b_2ren"] = boat[1] / 100.0     # boat[0] はボート番号
+            d["boat"] = int(boat[0])
         out.append(d)
     return out
 

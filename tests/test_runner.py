@@ -386,6 +386,9 @@ class TestTaskArgs(unittest.TestCase):
         def recover_kfile(self):
             return None
 
+        def build_kfile24(self, kfile, max_days=5):
+            return 0
+
     def test_yosouはbudget150(self):
         t = self.Fake()
         msg = t.yosou()

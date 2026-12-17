@@ -45,7 +45,7 @@ JST = timezone(timedelta(hours=9), "JST")
 
 # 取り込みと保存で面倒を見るもの。yosou.yml / motor.yml / prefetch.yml と同じ
 DATA_DIRS = ("state", "cache", "motor", "before", "odds_snap", "stats", "oddsx",
-             "raw24", "tokuten24")
+             "raw24", "tokuten24", "kfile24")
 DATA_FILES = ("history.json",)
 
 # ★PC と GitHub の引き継ぎ（2026-11-04、pc/README.md §5）
@@ -447,12 +447,12 @@ class Task:
         save_json(mark, {"t": time.time()})
         self.log(f"--- モーター純度が {age}日前なので、Kファイルを取りに行きます ---")
         kfile, _ = self.pull_v22()
-        added = self.fetch_kfile(timeout=360)
+        added = self.fetch_kfile(timeout=360)       # kfile24 は motor・prefetch で作る（ここは10分で切られる）
         rep = load_json(os.path.join(self.repo, "state", "kfile_pc.json"), {}) or {}
         refused = not added and any("HTTP 403" in x for x in rep.get("kfile_out") or [])
         save_json(mark, {"t": time.time(), "refused": refused})
         if added:
-            self.run_py("motor.py", "--kfile", kfile, "--days", "400",
+            self.run_py("motor.py", "--kfile", kfile, "--days", "400", "--kfile2", "kfile24",
                         "--out", "motor/latest.json", check=False)
 
     def yosou(self):
@@ -548,6 +548,21 @@ class Task:
             time.sleep(5)
         return len(added)
 
+    def build_kfile24(self, kfile, max_days=5):
+        """Kファイルが無い日のモーター純度の材料を、公式の出走表と直前情報から作る（kfile24.py）。
+        新しい順に max_days 日まで。作った日数を返す。★1回目だけ、Kファイルのある日（11/17）と突き合わせる"""
+        if self.dry:
+            return 0
+        if not os.path.exists(os.path.join(self.repo, "state", "kfile24_check.json")) \
+                and os.path.exists(os.path.join(kfile, "20261117.json.gz")):
+            self.run_py("kfile24.py", "--check", "20261117", "--kfile", kfile, check=False)
+        before = set(os.listdir(os.path.join(self.repo, "kfile24"))) \
+            if os.path.isdir(os.path.join(self.repo, "kfile24")) else set()
+        self.run_py("kfile24.py", "--kfile", kfile, "--days", "30", "--max-days", str(max_days), check=False)
+        after = set(os.listdir(os.path.join(self.repo, "kfile24"))) \
+            if os.path.isdir(os.path.join(self.repo, "kfile24")) else set()
+        return len(after - before)
+
     # prefetch.yml: python prefetch.py || true
     def prefetch(self):
         self.run_py("prefetch.py", check=False)
@@ -558,8 +573,8 @@ class Task:
         #   埋めるので、何度回しても同じ結果になる。
         kfile, raw = self.pull_v22()
         # ★Kファイルは PC で取る（fetch_kfile）。朝の motor より後に足せた日は、ここでモーター純度も作り直す
-        if self.fetch_kfile():
-            self.run_py("motor.py", "--kfile", kfile, "--days", "400",
+        if self.fetch_kfile() + self.build_kfile24(kfile):
+            self.run_py("motor.py", "--kfile", kfile, "--days", "400", "--kfile2", "kfile24",
                         "--out", "motor/latest.json", check=False)
         self.run_py("settle.py", "--kfile", kfile, "--raw", raw, check=False)
         self.run_py("calib.py", "--kfile", kfile, check=False)     # 予想の精度
@@ -573,9 +588,10 @@ class Task:
         #   前は motor.py の失敗や「500人未満」で例外を投げ、settle まで
         #   届かなかった。結果（的中・払戻）が入らない原因になる。
         bad = None
+        self.build_kfile24(kfile)
         try:
             self.run_py("motor.py", "--kfile", kfile, "--days", "400",
-                        "--out", "motor/latest.json")
+                        "--kfile2", "kfile24", "--out", "motor/latest.json")
             # motor.yml と同じ検算。500人に満たなければ止める
             j = load_json(os.path.join(self.repo, "motor/latest.json"), {})
             n = len(j.get("values") or {})

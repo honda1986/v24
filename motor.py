@@ -15,9 +15,15 @@ from collections import defaultdict, deque
 MAXLEN, MINRUN, RACER_LEN = 10, 5, 100
 
 
-def load(kdir, days):
-    """直近days日ぶんのKファイルを新しい順に読み、古い順で返す"""
-    ps = sorted(glob.glob(f"{kdir}/*.json.gz"))[-days:]
+def load(kdir, days, kdir2=None):
+    """直近days日ぶんのKファイルを新しい順に読み、古い順で返す。
+
+    ★kdir2（kfile24/）は Kファイルが無い日の代わり（2026-11-18〜、Kファイル置き場が 403）。
+      公式の出走表と直前情報から作った「枠・登録番号・モーター番号・展示タイム」だけのもの（kfile24.py）。
+      同じ日が両方にあれば Kファイルを使う"""
+    by = {os.path.basename(p)[:8]: p for p in glob.glob(f"{kdir2}/*.json.gz")} if kdir2 else {}
+    by.update({os.path.basename(p)[:8]: p for p in glob.glob(f"{kdir}/*.json.gz")})
+    ps = [by[d] for d in sorted(by)][-days:]
     recs = []
     for p in ps:
         d = os.path.basename(p)[:8]
@@ -73,9 +79,10 @@ def main():
     ap.add_argument("--kfile", default="kfile")
     ap.add_argument("--out", default="motor/latest.json")
     ap.add_argument("--days", type=int, default=400)
+    ap.add_argument("--kfile2", default=None, help="Kファイルが無い日の代わり（kfile24/）")
     args = ap.parse_args()
 
-    recs = load(args.kfile, args.days)
+    recs = load(args.kfile, args.days, args.kfile2)
     if not recs:
         print("Kファイルがありません")
         return
