@@ -59,8 +59,10 @@ def load_inputs(date):
     return out
 
 
-def judge(lanes, meta, odds, model, feats, m2, m3):
-    """yosou.py の main と同じ判定。買っていた組（MAXR1 で見送ったぶんは held）を返す"""
+def probs(lanes, meta, odds, model, feats, m2, m3):
+    """yosou.py の main と同じ見立て。(q, q1, p1, 3連単120組の確率) か {"err": 理由}
+
+    ★h3.py（band_howto.md §39-3）も同じ見立てを使う。ここ1か所で作る"""
     q, q1 = F.market_probs(odds)
     if q is None:
         return {"err": "オッズが読めない"}
@@ -73,7 +75,15 @@ def judge(lanes, meta, odds, model, feats, m2, m3):
     qa = np.asarray(q, float)
     g = SEC.gmatrix(m2, lanes, meta, qa, F.FIRST, Y.SEC_IDX)
     cpg = cp * g[F.FIRST, Y.SEC_IDX] * THI.hvector(m3, lanes, meta, qa, F.FIRST, Y.SEC_IDX, Y.THI_IDX)
-    cpg = cpg / cpg.sum()
+    return q, q1, p1, cpg / cpg.sum()
+
+
+def judge(lanes, meta, odds, model, feats, m2, m3):
+    """yosou.py の main と同じ判定。買っていた組（MAXR1 で見送ったぶんは held）を返す"""
+    got = probs(lanes, meta, odds, model, feats, m2, m3)
+    if isinstance(got, dict):
+        return got
+    q, q1, p1, cpg = got
     buy = SR.pick(q, cpg, SR.PQ_MIN_GH)
     r1_pass, r1 = SR.r1_ok(p1, q1)
     rec = {"r1": round(float(r1), 4),
