@@ -422,6 +422,12 @@ class TestTaskArgs(unittest.TestCase):
         self.assertIn("kfile", t.calls[1][2])
         self.assertIn("raw", t.calls[1][4])
         self.assertTrue(msg.startswith("motor+settle: "))
+        # ★h3.py（§39-3）は snap_pack のあとに、v23pc.py と同じ ../v23 の記録で
+        names = [c[0] for c in t.calls]
+        self.assertLess(names.index("snap_pack.py"), names.index("h3.py"))
+        h3 = t.calls[names.index("h3.py")]
+        self.assertEqual(h3[1], "--v23")
+        self.assertEqual(h3[2], os.path.join(os.path.dirname(os.path.abspath(t.repo)), "v23", "yosou", "days"))
 
     def test_モーター純度が少なければ止める(self):
         t = self.Fake(v22="/boat/v22")
