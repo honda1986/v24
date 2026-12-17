@@ -33,6 +33,7 @@ class TestParse(unittest.TestCase):
         self.assertAlmostEqual(x["l_2ren"], 0.3611)
         self.assertAlmostEqual(x["m_2ren"], 0.3495)
         self.assertAlmostEqual(x["b_2ren"], 0.3661)
+        self.assertEqual((x["motor"], x["boat"]), (52, 64))       # kfile24.py（モーター純度）が使う
 
     def test_平均STが無い新人でも列がずれない(self):
         x = self.rc[5]
