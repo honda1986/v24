@@ -30,7 +30,10 @@ MOTOR_EVERY_MIN = 60      # モーター純度を作り直す間隔（前日の 
 TASK_LIMIT = 600          # boat_yosou のタスクの打ち切り（register_tasks.ps1 の10分）
 MIN_LEFT = 240            # 残りがこれより短ければ、この回は回さない
 FILES = ("yosou/data.json", "yosou/days", "yosou/history.json", "yosou/races.json",
-         "yosou/pc_alive.json")
+         "yosou/pc_alive.json",
+         # ★v24 が作った純度と前節・今節の成績も commit する。GitHub の夜の回（PC が止まる0時すぎに
+         #   その日の予想を作る）もこれを読めるように（band_howto.md §44-3）
+         "motor/pc.json", "form/latest.json")
 
 
 def now_jst():
@@ -56,6 +59,16 @@ def minutes_since(iso, now):
         return (now - datetime.fromisoformat(iso)).total_seconds() / 60
     except (TypeError, ValueError):
         return None
+
+
+def copy_newer(src, dst, key):
+    """src（v24）の "date" が dst（v23）より新しく、key の中身があれば写す。写したら True"""
+    a, b = _load(src, {}) or {}, _load(dst, {}) or {}
+    if a.get(key) and str(a.get("date") or "") > str(b.get("date") or ""):
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        _save(dst, a)
+        return True
+    return False
 
 
 def due(state, key, every, now):
@@ -139,16 +152,15 @@ def _run(v24_repo, v22_dir, python, log, log_dir, started, git, push):
     # ★v22 の Kファイルは 11/17 で止まっている（置き場が 403）。v24 は公式の出走表と直前情報から
     #   モーター純度を作り直している（kfile24.py）ので、そちらのほうが新しければ v23 もそれを使う。
     #   motor.py は v24 と v23 で同じもの
-    try:
-        src = os.path.join(os.path.abspath(v24_repo), "motor", "latest.json")
-        dst = os.path.join(d, "motor", "latest.json")
-        a, b = _load(src, {}) or {}, _load(dst, {}) or {}
-        if a.get("values") and str(a.get("date") or "") > str(b.get("date") or ""):
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            _save(dst, a)
-            log(f"  v23 のモーター純度を v24 のもの（{a.get('date')}）にしました")
-    except Exception as e:
-        log(f"  ★v24 のモーター純度を写せず: {type(e).__name__}")
+    for src_rel, dst_rel, key, what in (
+            ("motor/latest.json", "motor/latest.json", "values", "モーター純度"),
+            ("motor/latest.json", "motor/pc.json", "values", "モーター純度（commit 用）"),
+            ("form/latest.json", "form/latest.json", "racers", "前節・今節の成績")):
+        try:
+            if copy_newer(os.path.join(os.path.abspath(v24_repo), src_rel), os.path.join(d, dst_rel), key):
+                log(f"  v23 の{what}を v24 のものにしました（{dst_rel}）")
+        except Exception as e:
+            log(f"  ★v24 の{what}を写せず: {type(e).__name__}")
     left = TASK_LIMIT - (time.time() - started) - 60
     py("yosou.py", timeout=max(60, left))
     st["yosou"] = now.isoformat(timespec="seconds")          # 始めた時刻で数える

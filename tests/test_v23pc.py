@@ -64,6 +64,30 @@ class TestMaybeRun(unittest.TestCase):
         with open(os.path.join(self.v24, "state", "v23_pc.json")) as f:
             self.assertEqual(json.load(f)["result"], "push")      # 結果は v24 の state に残る
 
+
+    def test_純度と前節の成績を写して_commit(self):
+        """v24 の motor/latest.json → v23 の motor/latest.json と motor/pc.json、form/latest.json も（§44-3）"""
+        for rel, key in (("motor/latest.json", "values"), ("form/latest.json", "racers")):
+            p = os.path.join(self.v24, rel)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "w") as f:
+                json.dump({"date": "20261221", key: {"4001": 1}}, f)
+        self.assertEqual(self.run_once(), "push")
+        for rel in ("motor/latest.json", "motor/pc.json", "form/latest.json"):
+            with open(os.path.join(self.v23, rel)) as f:
+                self.assertEqual(json.load(f)["date"], "20261221")
+        added = [a[1] for a in self.calls if a and a[0] == "add"]
+        self.assertIn("motor/pc.json", added)
+        self.assertIn("form/latest.json", added)
+
+    def test_copy_newer(self):
+        a, b = os.path.join(self.tmp, "a.json"), os.path.join(self.tmp, "x", "b.json")
+        V._save(a, {"date": "20261220", "values": {"1": 1}})
+        self.assertTrue(V.copy_newer(a, b, "values"))
+        self.assertFalse(V.copy_newer(a, b, "values"))             # 同じ日付なら写さない
+        V._save(a, {"date": "20261221", "values": {}})
+        self.assertFalse(V.copy_newer(a, b, "values"))             # 中身が空なら写さない
+
     def test_commit_できなければそこで止める(self):
         def git(repo, *args, timeout=None):
             self.calls.append(args)
