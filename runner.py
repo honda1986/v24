@@ -45,7 +45,7 @@ JST = timezone(timedelta(hours=9), "JST")
 
 # 取り込みと保存で面倒を見るもの。yosou.yml / motor.yml / prefetch.yml と同じ
 DATA_DIRS = ("state", "cache", "motor", "before", "odds_snap", "stats", "oddsx",
-             "raw24", "tokuten24", "kfile24")
+             "raw24", "tokuten24", "kfile24", "res24", "form")
 DATA_FILES = ("history.json",)
 
 # ★PC と GitHub の引き継ぎ（2026-11-04、pc/README.md §5）
@@ -563,6 +563,15 @@ class Task:
             if os.path.isdir(os.path.join(self.repo, "kfile24")) else set()
         return len(after - before)
 
+    def build_form(self, kfile, raw, max_days=4):
+        """v23 の §44 の補正の材料（band_howto.md §44-3）。失敗しても止めない。
+        Kファイルが無い日（11/18〜）の登録番号・組・確定オッズを公式から（res24.py、新しい順に max_days 日まで）、
+        それと Kファイル＋raw から選手ごとの節の成績（form.py → form/latest.json。v23pc.py が v23 に写す）"""
+        if self.dry:
+            return
+        self.run_py("res24.py", "--max-days", str(max_days), check=False)
+        self.run_py("form.py", "--kfile", kfile, "--raw", raw, check=False)
+
     # prefetch.yml: python prefetch.py || true
     def prefetch(self):
         self.run_py("prefetch.py", check=False)
@@ -578,6 +587,7 @@ class Task:
                         "--out", "motor/latest.json", check=False)
         self.run_py("settle.py", "--kfile", kfile, "--raw", raw, check=False)
         self.run_py("calib.py", "--kfile", kfile, check=False)     # 予想の精度
+        self.build_form(kfile, raw)                                 # ★前節・今節の成績（§44-3）
         return f"prefetch: {now_jst():%Y%m%d-%H%M}"
 
     # motor.yml: v22 を取り込む → motor.py → settle.py
@@ -604,6 +614,7 @@ class Task:
         self.run_py("settle.py", "--kfile", kfile, "--raw", raw, check=False)
         # ★予想の精度（stats/calib.json）。内訳は14日で消えるので毎朝集計して残す
         self.run_py("calib.py", "--kfile", kfile, check=False)
+        self.build_form(kfile, raw)                                 # ★前節・今節の成績（§44-3）
         # ★検証用の記録（2026-09-25）。どちらも失敗しても本体は止めない。
         #   ・判定時オッズ（yosou が snap/ に貯めた分）を1日1ファイルに
         #   ・前日〜3日前の直前情報（展示進入・展示ST・風向）を before/ に。
