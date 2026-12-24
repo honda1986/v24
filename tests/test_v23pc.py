@@ -88,6 +88,21 @@ class TestMaybeRun(unittest.TestCase):
         V._save(a, {"date": "20261221", "values": {}})
         self.assertFalse(V.copy_newer(a, b, "values"))             # 中身が空なら写さない
 
+    def test_copy_newer_同じ日付でも作り直したものは写す(self):
+        """12/24 に、10:22 に作り直した form（cover 400）が同じ日付の 7:31 の form（cover 34）を置き換えなかった"""
+        a, b = os.path.join(self.tmp, "a.json"), os.path.join(self.tmp, "x", "b.json")
+        new = {"date": "20261223", "made": "2026-12-24T10:22:39+09:00", "cover": 400, "racers": {"1": []}}
+        old = dict(new, made="2026-12-24T07:31:32+09:00", cover=34)
+        V._save(b, old)
+        V._save(a, new)
+        self.assertTrue(V.copy_newer(a, b, "racers"))
+        self.assertEqual(V._load(b, {})["cover"], 400)
+        self.assertFalse(V.copy_newer(a, b, "racers"))             # 同じものは写さない
+        V._save(a, old)
+        self.assertFalse(V.copy_newer(a, b, "racers"))             # 古いもので上書きしない
+        V._save(a, dict(old, date="20261222", made="2026-12-24T11:00:00+09:00"))
+        self.assertFalse(V.copy_newer(a, b, "racers"))             # 日付が古ければ、作った時刻が新しくても写さない
+
     def test_commit_できなければそこで止める(self):
         def git(repo, *args, timeout=None):
             self.calls.append(args)
