@@ -62,9 +62,12 @@ def minutes_since(iso, now):
 
 
 def copy_newer(src, dst, key):
-    """src（v24）の "date" が dst（v23）より新しく、key の中身があれば写す。写したら True"""
+    """src（v24）の "date" が dst（v23）より新しく、key の中身があれば写す。写したら True。
+    ★"date" が同じでも、作った時刻（"made"。form だけが持つ）が新しければ写す。同じ日のうちに材料が
+      そろって作り直した form が写らず、欠けた方が v23 に残って §44 の補正が掛からなかった（2026-12-24）"""
     a, b = _load(src, {}) or {}, _load(dst, {}) or {}
-    if a.get(key) and str(a.get("date") or "") > str(b.get("date") or ""):
+    ver = lambda j: (str(j.get("date") or ""), str(j.get("made") or ""))
+    if a.get(key) and ver(a) > ver(b):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         _save(dst, a)
         return True
