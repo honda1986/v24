@@ -67,6 +67,30 @@ class TestRuns(unittest.TestCase):
         self.assertEqual([r[2] for r in got], [1, 1, 0, 0, 0, 1])
 
 
+class TestStyles(unittest.TestCase):
+    """§48 スロー・ダッシュ別（直近365日の 3着内 − コースの平均）"""
+    def test_split(self):
+        c = FM.COURSE3
+        dr = {20261220: [(4001, 5, 1, 0.5, 1), (4001, 5, 0, None, 4), (4002, 5, None, None, 2)],   # オッズが無くても数える・F は数えない
+              20261219: [(4001, 5, 1, 0.5, 6), (4001, 5, 1, 0.5, 0)],                              # 進入が分からない走は数えない
+              20251221: [(4001, 5, 1, 0.5, 3)],                                                    # 365日のいちばん古い日
+              20251220: [(4001, 5, 1, 0.5, 3)]}                                                    # 外
+        sd, nd = FM.styles(dr)
+        self.assertEqual(nd, 3)
+        self.assertEqual(sd["4001"][0::2], [2, 2])
+        self.assertAlmostEqual(sd["4001"][1], (1 - c[0]) + (1 - c[2]), places=3)
+        self.assertAlmostEqual(sd["4001"][3], (0 - c[3]) + (1 - c[5]), places=3)
+        self.assertNotIn("4002", sd)
+        self.assertEqual(FM.styles({}), ({}, 0))
+
+    def test_course(self):
+        kd = {"races": [{"jcd": 5, "rno": 1, "entries": [{"lane": 6, "toban": 4001, "chaku": "02", "course": 3},
+                                                         {"lane": 1, "toban": 4002, "chaku": "01"}]}]}
+        self.assertEqual([r[4] for r in FM.runs_kfile(kd, {})], [3, 0])      # 枠でなく進入
+        rd = {"races": [{"jcd": 5, "rno": 1, "toban": [1, 2, 3, 4, 5, 6], "hit": "2-1-6", "odds": None}]}
+        self.assertEqual([r[4] for r in FM.runs_res24(rd)], [1, 2, 3, 4, 5, 6])
+
+
 class TestBlocks(unittest.TestCase):
     def test_split(self):
         dr = {20261201: [(4001, 5, 1, 0.5)], 20261202: [(4001, 5, 0, 0.5)],
