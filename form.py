@@ -12,8 +12,11 @@
            オッズの無いレースは数えない。
 
   form/latest.json  {"date": 入れた最後の日, "made": 作った時刻, "cover": 最後の日から切れ目なくそろっている日数,
-                     "racers": {登録番号: [[場, 初日, 最終日, 走数, 合計], ...]}}
+                     "racers": {登録番号: [[場, 初日, 最終日, 走数, 合計], ...]},
+                     "sd": {登録番号: [スローの走数, 合計, ダッシュの走数, 合計]}, "sd_days": sd に入れた日数}
                     節は古い順に直近 KEEP 個。合計は (3着内 − 市場の3着内確率) の和
+                    ★sd は §48（スロー・ダッシュ別の得意）: 直近 SD_WIN 日の (3着内 − 進入コースの平均) の和。
+                      スロー = 1〜3コース、ダッシュ = 4〜6コース。res24 は進入が分からないので枠で代える（98% は同じ）
 
   python form.py --kfile ../v22/kfile --raw ../v22/raw          # 昨日までの DAYS 日ぶん
 """
@@ -33,6 +36,8 @@ RES24 = "res24"
 DAYS = 400                 # さかのぼる日数（長く休んだ選手の前2節もおさまるように。motor.py と同じ）
 KEEP = 3                   # 選手ごとに残す節の数（今節＋前2節）
 GAP = 2                    # 同じ場でこの日数以内の間なら同じ節
+SD_WIN = 365               # §48 スロー・ダッシュ別の成績に入れる日数
+COURSE3 = (0.8238, 0.5794, 0.5526, 0.4823, 0.3776, 0.2227)   # コースごとの3着内率（Kファイル 2024/03〜2026/11。検証と同じ値）
 JST = timezone(timedelta(hours=9))
 CIDX = np.array([[int(x) - 1 for x in c.split("-")] for c in F.COMBOS])
 
@@ -64,7 +69,7 @@ def _gz(path):
 
 
 def runs_kfile(kd, raw):
-    """Kファイル1日ぶん → [(登録番号, 場, 3着内 or None, 市場の3着内確率 or None)]。
+    """Kファイル1日ぶん → [(登録番号, 場, 3着内 or None, 市場の3着内確率 or None, 進入コース or 0)]。
     3着内が None の走（F・L・失格・欠場）とオッズの無い走は、節の区切りにだけ使う"""
     od = {}
     for r in (raw or {}).get("races") or []:
@@ -82,12 +87,12 @@ def runs_kfile(kd, raw):
             lane = int(e["lane"])
             out.append((int(e["toban"]), int(r["jcd"]),
                         None if fin is None else int(fin <= 3),
-                        None if q3 is None else float(q3[lane - 1])))
+                        None if q3 is None else float(q3[lane - 1]), int(e.get("course") or 0)))
     return out
 
 
 def runs_res24(rd):
-    """res24 1日ぶん → runs_kfile と同じ形。3着内は3連単の組から"""
+    """res24 1日ぶん → runs_kfile と同じ形。3着内は3連単の組から、進入は枠で代える"""
     out = []
     for r in (rd or {}).get("races") or []:
         tb = r.get("toban") or []
@@ -99,7 +104,7 @@ def runs_res24(rd):
         for b in range(6):
             if tb[b]:
                 out.append((int(tb[b]), int(r["jcd"]), int((b + 1) in top),
-                            None if q3 is None else float(q3[b])))
+                            None if q3 is None else float(q3[b]), b + 1))
     return out
 
 
@@ -126,7 +131,7 @@ def blocks(day_runs, keep=KEEP):
     """{日付: runs} → {登録番号: [[場, 初日, 最終日, 走数, 合計], ...]}（古い順に直近 keep 個）"""
     per = {}
     for d in sorted(day_runs):
-        for tb, j, top, q in day_runs[d]:
+        for tb, j, top, q in (x[:4] for x in day_runs[d]):
             bl = per.setdefault(tb, [])
             if not bl or bl[-1][0] != j or _ord(d) - _ord(bl[-1][2]) > GAP:
                 bl.append([j, d, d, 0, 0.0])
@@ -138,13 +143,34 @@ def blocks(day_runs, keep=KEEP):
     return {str(tb): [[j, s, e, n, round(x, 4)] for j, s, e, n, x in bl[-keep:]] for tb, bl in per.items()}
 
 
+def styles(day_runs, win=SD_WIN):
+    """{日付: runs} → ({登録番号: [スローの走数, 合計, ダッシュの走数, 合計]}, 入れた日数)。最後の日から win 日ぶん（§48）"""
+    if not day_runs:
+        return {}, 0
+    last, per, nd = _ord(max(day_runs)), {}, 0
+    for d, runs in day_runs.items():
+        if last - _ord(d) >= win:
+            continue
+        nd += 1
+        for r in runs:
+            c = r[4] if len(r) > 4 else 0
+            if r[2] is None or not 1 <= c <= 6:
+                continue
+            v = per.setdefault(r[0], [0, 0.0, 0, 0.0])
+            k = 0 if c <= 3 else 2
+            v[k] += 1
+            v[k + 1] += r[2] - COURSE3[c - 1]
+    return {str(tb): [a, round(x, 3), b, round(y, 3)] for tb, (a, x, b, y) in per.items()}, nd
+
+
 def build(kfile_dir, raw_dir, res_dir=RES24, end=None, days=DAYS):
     end = end or (datetime.now(JST).date() - timedelta(days=1))
     dr = load_days(kfile_dir, raw_dir, res_dir, end, days)
     if not dr:
         return None
+    sd, nd = styles(dr)
     return {"date": str(max(dr)), "made": datetime.now(JST).isoformat(timespec="seconds"),
-            "days": len(dr), "cover": cover(dr), "racers": blocks(dr)}
+            "days": len(dr), "cover": cover(dr), "racers": blocks(dr), "sd": sd, "sd_days": nd}
 
 
 def cover(day_runs):
