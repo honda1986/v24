@@ -32,6 +32,8 @@ import os
 import urllib.error
 import urllib.request
 
+import history_io as HIO
+
 SITE = "history.json"
 BET_YEN = 100
 PQ_MIN = 1.05          # select_rule と同じ。補正なしで買ったときの基準
@@ -235,10 +237,8 @@ def main():
     ap.add_argument("--raw", default="../v22/raw")
     args = ap.parse_args()
 
-    try:
-        with open(SITE, encoding="utf-8") as f:
-            h = json.load(f)
-    except (OSError, ValueError):
+    h = HIO.read(SITE)
+    if not h:
         print(f"{SITE} がありません。まだ1件も通知が出ていません")
         return
 
@@ -325,8 +325,7 @@ def main():
             hd["hit"] = combo in hd["buys"]
             hd["ret"] = pay if hd["hit"] else 0.0
 
-    with open(SITE, "w", encoding="utf-8") as f:
-        json.dump(h, f, ensure_ascii=False)
+    HIO.write(SITE, h)
 
     if stale:
         print()

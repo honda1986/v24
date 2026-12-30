@@ -17,6 +17,8 @@ import json
 import re
 import sys
 
+import history_io as HIO
+
 
 def load(p):
     try:
@@ -88,7 +90,8 @@ def merge_day(base, mine):
 def main():
     if len(sys.argv) != 3:
         sys.exit("使い方: merge_history.py 自分の.json 出力先.json")
-    mine, out = load(sys.argv[1]), load(sys.argv[2])
+    # ★出力先（リモートの版）が壊れていたら、git の直近の正常な版を土台にする（2026-12-30。空を土台にすると過去が消える）
+    mine, out = load(sys.argv[1]), HIO.read(sys.argv[2], wait=1.0)
     days = {d["date"]: d for d in (out.get("days") or [])}
     added = merged = 0
     for d in mine.get("days") or []:
@@ -102,8 +105,7 @@ def main():
     up = [x for x in (mine.get("updated"), out.get("updated")) if x]
     if up:
         out["updated"] = max(up)
-    with open(sys.argv[2], "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False)
+    HIO.write(sys.argv[2], out)
     tot = sum(len(d.get("picks") or []) for d in out["days"])
     ana = sum(len(d.get("ana") or []) for d in out["days"])
     print(f"  history.json 統合: {merged}日を突き合わせ / {added}日を追加 / "

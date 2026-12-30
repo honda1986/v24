@@ -69,6 +69,7 @@ class Base(unittest.TestCase):
         sh(path, "git", "config", "user.email", f"{name}@test")
         # merge_history.py を使うので、本物を置いておく
         shutil.copy2(os.path.join(V24, "merge_history.py"), path)
+        shutil.copy2(os.path.join(V24, "history_io.py"), path)
         if not os.path.exists(os.path.join(path, "history.json")):
             write(os.path.join(path, "history.json"), {"days": []})
             os.makedirs(os.path.join(path, "state"), exist_ok=True)
