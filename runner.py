@@ -41,6 +41,8 @@ import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 
+import history_io as HIO
+
 JST = timezone(timedelta(hours=9), "JST")
 
 # 取り込みと保存で面倒を見るもの。yosou.yml / motor.yml / prefetch.yml と同じ
@@ -268,6 +270,28 @@ def onto_remote(repo, log=print):
     return True
 
 
+def guard_history(repo, log=print):
+    """壊れた・日数が減った history.json を commit しない（2026-12-30）。直前の版に無くした日を足し戻す。
+    ふだんは何もしない。onto_remote のすぐ後に呼ぶので、直前の版 = リモートの版"""
+    for name in DATA_FILES:
+        path = os.path.join(repo, name)
+        now = load_json(path, None)
+        old, rev = HIO.from_git(path)
+        if old is None or (isinstance(now, dict) and HIO.ndays(now) >= HIO.ndays(old)):
+            continue
+        log(f"  ★{name} の日数が減っています（{HIO.ndays(old)}日 → "
+            f"{HIO.ndays(now) if isinstance(now, dict) else '読めない'}）。{rev[:9]} の版に足し戻します")
+        with tempfile.TemporaryDirectory(prefix="runner-") as tmp:
+            mine = os.path.join(tmp, name)
+            save_json(mine, now if isinstance(now, dict) else {})
+            HIO.write(path, old)
+            p = subprocess.run([sys.executable, "merge_history.py", mine, path], cwd=repo, capture_output=True,
+                               text=True, encoding="utf-8", errors="replace")
+            if p.returncode != 0:
+                log(f"  ★足し戻せず、直前の版のままにします: {(p.stderr or '').strip()[:120]}")
+                HIO.write(path, old)
+
+
 def save(repo, message, log=print, push=True):
     """リモートを取り込んでから、変更を commit して push する
 
@@ -276,6 +300,7 @@ def save(repo, message, log=print, push=True):
     ensure_identity(repo)
     onto_remote(repo, log)
     br = branch(repo)
+    guard_history(repo, log)
     for p in (*DATA_DIRS, *DATA_FILES):
         if os.path.exists(os.path.join(repo, p)):
             git(repo, "add", "-A", p)

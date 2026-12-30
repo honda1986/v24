@@ -31,6 +31,7 @@ from datetime import datetime
 import numpy as np
 
 import features as F
+import history_io as HIO
 import official as OF
 import beforeinfo as BI
 import racecard as RC
@@ -321,7 +322,7 @@ def site_log(date, place, jcd, rno, close, buys, cp, q, odds, wave, wind, skippe
     ★1レース通知するたびに書いて commit する。まとめて最後に書くと、
       途中で落ちた回のぶんが残らない（state と同じ理由）。
     """
-    h = _load(SITE, {}) or {}
+    h = HIO.read(SITE)
     days = h.get("days") or []
     day = next((d for d in days if d["date"] == date), None)
     if day is None:
@@ -372,7 +373,7 @@ def site_log(date, place, jcd, rno, close, buys, cp, q, odds, wave, wind, skippe
             })
     h["days"] = sorted(days, key=lambda d: d["date"])
     h["updated"] = datetime.now(OF.JST).isoformat(timespec="seconds")
-    _save(SITE, h)
+    HIO.write(SITE, h)
 
 
 def site_ana(date, place, jcd, rno, close, buy, cp, q, odds, wave, wind,
@@ -382,7 +383,7 @@ def site_ana(date, place, jcd, rno, close, buy, cp, q, odds, wave, wind,
     帯の成績と混ざると、どちらが効いているのか分からなくなる。
     集計・回収率・通知、すべて別勘定で持つ。
     """
-    h = _load(SITE, {}) or {}
+    h = HIO.read(SITE)
     days = h.get("days") or []
     day = next((d for d in days if d["date"] == date), None)
     if day is None:
@@ -413,7 +414,7 @@ def site_ana(date, place, jcd, rno, close, buy, cp, q, odds, wave, wind,
     })
     h["days"] = sorted(days, key=lambda d: d["date"])
     h["updated"] = datetime.now(OF.JST).isoformat(timespec="seconds")
-    _save(SITE, h)
+    HIO.write(SITE, h)
 
 
 KEEP_DETAIL_DAYS = 14      # 全レースの内訳を残す日数（履歴が膨らむので）
@@ -431,7 +432,7 @@ def site_race(date, place, jcd, rno, close, status, wave, wind,
       その場合は理由と気象だけ。これは仕組み上の限界で、全レースで
       モデルを回すには全レースのオッズが要り、10分に収まらない。
     """
-    h = _load(SITE, {}) or {}
+    h = HIO.read(SITE)
     days = h.get("days") or []
     day = next((d for d in days if d["date"] == date), None)
     if day is None:
@@ -504,7 +505,7 @@ def site_race(date, place, jcd, rno, close, status, wave, wind,
 
     h["days"] = sorted(days, key=lambda d: d["date"])
     h["updated"] = datetime.now(OF.JST).isoformat(timespec="seconds")
-    _save(SITE, h)
+    HIO.write(SITE, h)
 
 
 def site_run(date):
@@ -514,7 +515,7 @@ def site_run(date):
       「動いていない」のか「動いたが対象が無かった」のか区別できなかった。
       daily.py の誤報の原因。
     """
-    h = _load(SITE, {}) or {}
+    h = HIO.read(SITE)
     days = h.get("days") or []
     day = next((d for d in days if d["date"] == date), None)
     if day is None:
@@ -524,7 +525,7 @@ def site_run(date):
     day["last_run"] = datetime.now(OF.JST).strftime("%H:%M")
     h["days"] = sorted(days, key=lambda d: d["date"])
     h["updated"] = datetime.now(OF.JST).isoformat(timespec="seconds")
-    _save(SITE, h)
+    HIO.write(SITE, h)
 
 
 def racecard(date, jcd, rno, official=True):
